@@ -1,0 +1,181 @@
+{
+ "pilot": "data/pilot_grid_v22.csv",
+ "checks": {
+  "errors == 0": {
+   "pass": true,
+   "detail": "manifest errors=0"
+  },
+  "generator sha": {
+   "pass": true,
+   "detail": "cad1829ba011 vs expected cad1829b"
+  },
+  "manifest effective FiO2": {
+   "pass": true,
+   "detail": "elso_effective.patient_fio2=0.3"
+  },
+  "patient_fio2 column": {
+   "pass": true,
+   "detail": "unique [np.float64(0.3)]"
+  },
+  "delivered FiO2 read-back": {
+   "pass": true,
+   "detail": "min 0.300000 max 0.300000"
+  },
+  "gas-off refresh 60 s": {
+   "pass": true,
+   "detail": "unique [np.float64(60.0)]"
+  },
+  "seed and grid": {
+   "pass": true,
+   "detail": "seed 20261010 grid [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4]"
+  },
+  "one-to-one pairing with v2.1": {
+   "pass": true,
+   "detail": "200 paired of 200 / 200"
+  },
+  "off-sweep PaO2 higher than room air in every pair": {
+   "pass": true,
+   "detail": "paired delta median 19.35, range 7.09..45.34"
+  },
+  "off-sweep PaO2 below the alveolar ceiling": {
+   "pass": true,
+   "detail": "max PaO2 - ceiling -27.3"
+  },
+  "full-support PaO2 higher than room air": {
+   "pass": true,
+   "detail": "min delta 12.11"
+  },
+  "trial_120 - trial_60 PaO2 <= 0.5": {
+   "pass": false,
+   "detail": "range -0.137..0.697"
+  },
+  "|trial_120 - baseline| PaO2 <= 3 (baseline near steady state)": {
+   "pass": false,
+   "detail": "median 1.75, range 0.69..3.29 (v2.1 room air: -0.13..+1.40)"
+  },
+  "|final - trial_120| PaO2 <= 0.2": {
+   "pass": false,
+   "detail": "range -0.223..0.052"
+  },
+  "gas-off outlet = venous PO2 (<= 0.02)": {
+   "pass": false,
+   "detail": "max 0.0440"
+  },
+  "all patients complete the protocol": {
+   "pass": true,
+   "detail": "{'completed': 200}"
+  },
+  "every failure is off-sweep PaO2": {
+   "pass": true,
+   "detail": "61 failures; other reasons: []"
+  },
+  "off-sweep pH >= 7.35 and RR <= 25": {
+   "pass": true,
+   "detail": "min pH 7.371, max RR 22.6"
+  }
+ },
+ "all_pass": false,
+ "success_overall": 0.695,
+ "success_sev_ge_0.30": 0.18666666666666668,
+ "success_by_severity": {
+  "0.05": 1.0,
+  "0.10": 1.0,
+  "0.15": 1.0,
+  "0.20": 1.0,
+  "0.25": 1.0,
+  "0.30": 0.28,
+  "0.35": 0.28,
+  "0.40": 0.0
+ },
+ "response_surface": {
+  "0.05|copd=0": {
+   "n": 17.0,
+   "success": 1.0,
+   "pao2": 131.203
+  },
+  "0.05|copd=1": {
+   "n": 8.0,
+   "success": 1.0,
+   "pao2": 91.861
+  },
+  "0.10|copd=0": {
+   "n": 19.0,
+   "success": 1.0,
+   "pao2": 123.98
+  },
+  "0.10|copd=1": {
+   "n": 6.0,
+   "success": 1.0,
+   "pao2": 93.46
+  },
+  "0.15|copd=0": {
+   "n": 19.0,
+   "success": 1.0,
+   "pao2": 112.639
+  },
+  "0.15|copd=1": {
+   "n": 6.0,
+   "success": 1.0,
+   "pao2": 90.249
+  },
+  "0.20|copd=0": {
+   "n": 21.0,
+   "success": 1.0,
+   "pao2": 101.242
+  },
+  "0.20|copd=1": {
+   "n": 4.0,
+   "success": 1.0,
+   "pao2": 88.336
+  },
+  "0.25|copd=0": {
+   "n": 16.0,
+   "success": 1.0,
+   "pao2": 87.62
+  },
+  "0.25|copd=1": {
+   "n": 9.0,
+   "success": 1.0,
+   "pao2": 81.619
+  },
+  "0.30|copd=0": {
+   "n": 16.0,
+   "success": 0.438,
+   "pao2": 69.521
+  },
+  "0.30|copd=1": {
+   "n": 9.0,
+   "success": 0.0,
+   "pao2": 64.372
+  },
+  "0.35|copd=0": {
+   "n": 18.0,
+   "success": 0.389,
+   "pao2": 69.148
+  },
+  "0.35|copd=1": {
+   "n": 7.0,
+   "success": 0.0,
+   "pao2": 64.163
+  },
+  "0.40|copd=0": {
+   "n": 14.0,
+   "success": 0.0,
+   "pao2": 68.3
+  },
+  "0.40|copd=1": {
+   "n": 11.0,
+   "success": 0.0,
+   "pao2": 63.759
+  }
+ },
+ "paired_delta_offsweep_pao2": {
+  "median": 19.347448327244585,
+  "min": 7.08512683573192,
+  "max": 45.34087693450428
+ },
+ "paired_flips": {
+  "fail_to_wean": 52,
+  "wean_to_fail": 0
+ }
+}

@@ -1,0 +1,205 @@
+{
+  "v1_file": "/Users/yamanalrifai/ecmo-weaning-system/simulations/generate_labeled_dataset.py.bak-v1",
+  "v2_file": "/Users/yamanalrifai/ecmo-weaning-system/simulations/generate_labeled_dataset.py",
+  "a_O2_CONCENTRATION_MAP": {
+    "lines": "161-167",
+    "values_mg_per_mL": {
+      "1.0": 0.3,
+      "0.75": 0.27,
+      "0.5": 0.24,
+      "0.25": 0.21,
+      "0.0": 0.18
+    }
+  },
+  "a_CO2_CONCENTRATION_MAP": {
+    "lines": "169-175",
+    "values_mg_per_mL": {
+      "1.0": 0.01,
+      "0.75": 0.05,
+      "0.5": 0.12,
+      "0.25": 0.22,
+      "0.0": 0.4
+    }
+  },
+  "a_map_comment_lines": [
+    "159: # Blood O2 content ~0.20-0.30 mg/mL; post-membrane blood is highly oxygenated",
+    "160: # Blood CO2 content ~0.35-0.45 mg/mL; post-membrane blood is nearly CO2-free"
+  ],
+  "b_attach_ecmo": {
+    "lines": "678-704",
+    "sets_cannulation": [
+      "689: settings.set_inflow_location(eECMO_CannulationLocation.InternalJugular)",
+      "690: settings.set_outflow_location(eECMO_CannulationLocation.InternalJugular)"
+    ],
+    "sets_flow": [
+      "694: settings.get_transfusion_flow().set_value(flow_mL_s, VolumePerTimeUnit.mL_Per_s)"
+    ],
+    "sets_compound": [
+      "695: settings.set_substance_compound(\"Saline\")"
+    ],
+    "process_action": [
+      "697: self.engine.process_action(self._ecmo_cfg)"
+    ],
+    "n_substance_concentration_calls": 0
+  },
+  "c_set_sweep_gas_level": {
+    "lines": "733-771",
+    "concentration_sets": [
+      "756: o2_conc = self.ecmo_settings.get_o2_concentration()",
+      "757: co2_conc = self.ecmo_settings.get_co2_concentration()",
+      "759: settings.get_substance_concentration(\"Oxygen\").get_concentration().set_value(",
+      "762: settings.get_substance_concentration(\"CarbonDioxide\").get_concentration().set_value("
+    ]
+  },
+  "d_configure_trial_off": {
+    "lines": "881-923",
+    "fio2_bookkeeping": [
+      "895: self.fio2 = 0.30"
+    ],
+    "prescribed": [
+      "907: flow_mL_s = (2.0 * 1000) / 60",
+      "912: self.ecmo_settings.O2_CONCENTRATION_MAP[0.0], MassPerVolumeUnit.mg_Per_mL",
+      "915: self.ecmo_settings.CO2_CONCENTRATION_MAP[0.0], MassPerVolumeUnit.mg_Per_mL"
+    ],
+    "prescribed_O2_mg_per_mL": 0.18,
+    "prescribed_CO2_mg_per_mL": 0.4
+  },
+  "e_set_fdo2": {
+    "lines": "773-820",
+    "bugfix_comment_lines": "798-803",
+    "bugfix_comment": [
+      "# BUGFIX: this previously used the per-step ratio (fdo2 / old_fdo2),",
+      "# which resets the absolute concentration to base x step-ratio on every",
+      "# call instead of compounding. The FdO2 sweep 1.0 -> 0.21 therefore only",
+      "# ever reached ~70% of baseline O2, never room air. get_o2_concentration()",
+      "# depends on sweep level (not FdO2), so multiplying it by fdo2 directly",
+      "# gives the intended absolute setting."
+    ],
+    "current_scaling_lines": [
+      "788: old_fdo2 = self.ecmo_settings.fdo2",
+      "798: # BUGFIX: this previously used the per-step ratio (fdo2 / old_fdo2),",
+      "804: base_o2 = self.ecmo_settings.get_o2_concentration()",
+      "805: scaled_o2 = base_o2 * fdo2"
+    ]
+  },
+  "f_trial_checkpoints": {
+    "simulated": "2017: trial_checkpoints = [3, 6, 10, 15]",
+    "column_keys": "2281: all_trial_checkpoints = [15, 30, 60, 120]",
+    "mapping_by_index": [
+      "2339: trial_key = f\"trial_{all_trial_checkpoints[i]}min\""
+    ],
+    "docstring_claim": [
+      "1774: 5. Trial off (2 hours with monitoring at 15, 30, 60, 120 min)"
+    ],
+    "reduced_comment": [
+      "2016: # Monitor at 3, 6, 10, 15 minutes (reduced from 15, 30, 60, 120 for faster generation)"
+    ]
+  },
+  "g_fio2_assignments_all": [
+    "543: self.fio2 = 0.5",
+    "841: self.fio2 = fio2                       # keep P/F/shunt bookkeeping consistent",
+    "895: self.fio2 = 0.30",
+    "1794: simulator.fio2 = 0.9",
+    "1826: simulator.fio2 = 0.5",
+    "2090: simulator.fio2 = 0.4"
+  ],
+  "g_fio2_assignments_in_generate_single_example": [
+    "1794: simulator.fio2 = 0.9",
+    "1826: simulator.fio2 = 0.5",
+    "2090: simulator.fio2 = 0.4"
+  ],
+  "g_pf_ratio_lines": [
+    "1069: pf_ratio = pao2 / self.fio2 if self.fio2 > 0 else 0",
+    "2047: pf_ratio = vitals['pao2'] / simulator.fio2 if PULSE_AVAILABLE else vitals['pf_ratio']"
+  ],
+  "g_ventilator_call_sites_anywhere": [
+    "865: return self.set_ventilator(fio2=0.5, peep_cmH2O=12.0,",
+    "878: return self.set_ventilator(fio2=0.45, peep_cmH2O=10.0,"
+  ],
+  "g_ventilator_calls_inside_generate_single_example": [],
+  "g_generate_single_example_lines": "1762-2120",
+  "g_mechanical_ventilator_action_built_only_in": [
+    "848: pc = SEMechanicalVentilatorPressureControl()"
+  ],
+  "g_set_ventilator_lines": "836-860",
+  "v1_phase_order": [
+    "1792: # === PHASE 1: Pre-ECMO (Baseline) ===",
+    "1839: # === PHASE 2: BLOOD FLOW REDUCTION ===",
+    "1898: # === PHASE 3: SWEEP GAS REDUCTION ===",
+    "1956: # === PHASE 4: FdO2 REDUCTION ===",
+    "2014: # === PHASE 5: TRIAL OFF ECMO ===",
+    "2079: # === PHASE 6: POST-ECMO (DECANNULATION) ==="
+  ],
+  "v1_step_lists": [
+    "1841: flow_levels = [5.0, 4.5, 4.0, 3.5, 3.0, 2.5, 2.0]",
+    "1900: sweep_levels = [0.75, 0.50, 0.25, 0.0]",
+    "1958: fdo2_levels = [0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.21]",
+    "2017: trial_checkpoints = [3, 6, 10, 15]"
+  ],
+  "v2_fixes": {
+    "MEMBRANE_constants": [
+      "709: MEMBRANE_PCO2_MMHG = 35.0",
+      "710: MEMBRANE_PO2_SLOPE = 713.0",
+      "711: MEMBRANE_PO2_OFFSET = 40.0"
+    ],
+    "dissolved_gas_comment": [
+      "702: # v2 membrane model. Pulse's ECMO substance \"Concentration\" is DISSOLVED gas (arterial O2",
+      "703: # ~0.004 mg/mL, CO2 ~0.055 mg/mL at 40 mmHg), so the oxygenator outlet is specified by"
+    ],
+    "membrane_equations": [
+      "705: #   outlet PCO2 = PvCO2 - sweep * (PvCO2 - MEMBRANE_PCO2_MMHG)      sweep gas governs CO2",
+      "706: #   outlet PO2  = max(PvO2, MEMBRANE_PO2_SLOPE * FdO2 - MEMBRANE_PO2_OFFSET)   FdO2 governs O2"
+    ],
+    "_prescribe_relative": "719-738",
+    "_prescribe_relative_key_lines": [
+      "723: self._ref_k = (g['art_o2'] / max(g['pao2'], 1e-6), g['art_co2'] / max(g['paco2'], 1e-6))",
+      "726: po2, pco2 = g['pvo2'], g['pvco2']",
+      "728: pco2 = g['pvco2'] - sweep * (g['pvco2'] - self.MEMBRANE_PCO2_MMHG)",
+      "729: po2 = max(g['pvo2'], self.MEMBRANE_PO2_SLOPE * fdo2 - self.MEMBRANE_PO2_OFFSET)"
+    ],
+    "attach_ecmo": "842-878",
+    "attach_ecmo_v2_branch": [
+      "861: if self.ecmo_actuation == 'v2':",
+      "869: return self._prescribe_relative(1.0, 1.0, flow)"
+    ],
+    "set_sweep_gas_level": "907-947",
+    "set_sweep_gas_level_v2_branch": [
+      "924: return self._prescribe_relative(level, self.ecmo_settings.fdo2, self.current_flow)"
+    ],
+    "set_fdo2": "949-998",
+    "set_fdo2_v2_branch": [
+      "967: return self._prescribe_relative(self.ecmo_settings.sweep_gas_level, fdo2, self.current_flow)"
+    ],
+    "configure_trial_off": "1059-1103",
+    "configure_trial_off_v2_branch": [
+      "1082: return self._prescribe_relative(0.0, self.ecmo_settings.fdo2, 2.0)   # gas off"
+    ],
+    "actuation_comment": [
+      "691: # 'v1': attach pushes no gas concentrations (the circuit exchanges nothing until the",
+      "695: # 'v2': attach pushes the sweep-100% concentrations so the flow ramp runs on full support"
+    ],
+    "gas_content_requests": [
+      "680: \"VenaCava\", \"Oxygen\", \"Concentration\", unit=MassPerVolumeUnit.mg_Per_mL),          # 23",
+      "682: \"VenaCava\", \"CarbonDioxide\", \"Concentration\", unit=MassPerVolumeUnit.mg_Per_mL),   # 24",
+      "684: \"Aorta\", \"Oxygen\", \"Concentration\", unit=MassPerVolumeUnit.mg_Per_mL),             # 25",
+      "686: \"Aorta\", \"CarbonDioxide\", \"Concentration\", unit=MassPerVolumeUnit.mg_Per_mL),      # 26"
+    ]
+  },
+  "checks": {
+    "attach_ecmo_sets_no_gas_concentration": true,
+    "ventilator_never_called_in_generate_single_example": true,
+    "trial_checkpoints_simulated": [
+      3,
+      6,
+      10,
+      15
+    ],
+    "trial_columns_written": [
+      15,
+      30,
+      60,
+      120
+    ],
+    "fdo2_bugfix_present_in_bak_v1": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "patients_in_all": 199,
+ "settings_mL_each": [
+  5,
+  10,
+  25
+ ],
+ "circ5": {
+  "success": 0.7286432160804021,
+  "failures": 54,
+  "readback_ok": 199,
+  "ypiece_ml": 5.0,
+  "success_by_severity": {
+   "0.05": 0.92,
+   "0.10": 1.0,
+   "0.15": 0.96,
+   "0.20": 0.76,
+   "0.25": 0.76,
+   "0.30": 0.64,
+   "0.35": 0.375,
+   "0.40": 0.4
+  },
+  "baseline_paco2_median": 43.60199086842909,
+  "baseline_vt_ml_per_kg_pbw_median": 6.070059783764337
+ },
+ "circ10": {
+  "success": 0.6834170854271356,
+  "failures": 63,
+  "readback_ok": 199,
+  "ypiece_ml": 10.0,
+  "success_by_severity": {
+   "0.05": 0.92,
+   "0.10": 1.0,
+   "0.15": 0.92,
+   "0.20": 0.72,
+   "0.25": 0.6,
+   "0.30": 0.6,
+   "0.35": 0.3333333333333333,
+   "0.40": 0.36
+  },
+  "baseline_paco2_median": 44.03686250231961,
+  "baseline_vt_ml_per_kg_pbw_median": 6.082178274051848
+ },
+ "circ25": {
+  "success": 0.5527638190954773,
+  "failures": 89,
+  "readback_ok": 199,
+  "ypiece_ml": 25.0,
+  "success_by_severity": {
+   "0.05": 0.84,
+   "0.10": 0.96,
+   "0.15": 0.72,
+   "0.20": 0.6,
+   "0.25": 0.4,
+   "0.30": 0.44,
+   "0.35": 0.25,
+   "0.40": 0.2
+  },
+  "baseline_paco2_median": 45.53827766633548,
+  "baseline_vt_ml_per_kg_pbw_median": 6.103863002213115
+ },
+ "labels_5_vs_10": {
+  "changed": 9,
+  "wean_at_smaller_fail_at_larger": 9,
+  "fail_at_smaller_wean_at_larger": 0
+ },
+ "labels_10_vs_25": {
+  "changed": 26,
+  "wean_at_smaller_fail_at_larger": 26,
+  "fail_at_smaller_wean_at_larger": 0
+ },
+ "labels_5_vs_25": {
+  "changed": 35,
+  "wean_at_smaller_fail_at_larger": 35,
+  "fail_at_smaller_wean_at_larger": 0
+ }
+}

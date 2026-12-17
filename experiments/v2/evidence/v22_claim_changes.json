@@ -1,0 +1,300 @@
+{
+ "what": "Claim-by-claim review of the methods paper and FACTS.md section 7 against v2.2 results (workflow wf_e7a79a54-943, 2026-10-21). Numbers come from v22_claim_diff.json (written by the same agent).",
+ "summary": "I wrote and ran /Users/yamanalrifai/ecmo-weaning-system/experiments/v2/evidence/v22_claim_diff.py (backend/.venv, 370 s). Its results are in v22_claim_diff.json, with stdout saved as v22_claim_diff.stdout, both next to the script. Every number in claim_changes comes from that JSON. Nothing ran in Pulse and nothing was simulated. FACTS.md, the paper sections and all v2 and v22 scripts and outputs are untouched: 47 input files hash identically before and after the run, and the script wrote nothing into experiments/v2 or experiments/v22.\n\nWhat the script does:\n- Recomputes E2 to E8 on v2.2 with the same seeds, splits and models, plus E3, E5 (all 20 seeds) and E6 on v2.\n- Recomputes every C1 after-value, figure number and C2 value reported to this step.\n- Adds new analyses: the AUC ceiling under label flips, seed 3010's held-out rank, per-seed DeLong tests with Holm correction, noise sweeps without demographics, how far demographics determine entry severity, a one-variable threshold rule, label flips from label-reading noise, v2 vs v2.2 labels on the same patients, a fibrosis-with-COPD check, Pilot A OLS, dose-response, and the paired pilots.\n\nMismatches: 815 reported-vs-recomputed checks, 0 mismatches.\n\nClaims that still hold on v2.2:\n- One observed reading nearly determines the label (PaO2 after the FdO2 wean, AUC 0.9987; a single cut-off reproduces 98.4% of labels).\n- Every vital block ties the deployed set, and observing full support is already enough.\n- Noise barely matters for the deployed model.\n- Reserve-perturbed patients cause most errors (71.8%).\n- Logistic regression ties the tree ensembles (within 0.004 over 20 seeds).\n- Demographics are strong by construction (R^2 0.86 for entry severity), but this now runs mainly through the Berlin class.\n- Only the PaO2 part of the label binds (pH at least 7.372, RR at most 23.4).\n- Fibrosis is inert with COPD (-0.1 mmHg, 95% CI -0.7 to +0.4, in slow-class patients).\n\nClaims that change:\n- Seed 3010 is 6th of 20 for CV but 1st of 20 for the held-out split.\n- 'k-NN and the MLP are significantly worse' no longer holds: k-NN p = 0.23, and nothing survives Holm.\n- The coefficients change completely (19 of 29 signs flip, BSA among them).\n- In Pilot A, the COPD and fibrosis effects roughly double and the COPD effect depends strongly on severity.\n- The PaO2 ranges change, and v2's 'lower values only at baseline and final' no longer holds.\n- Every 'v2.1' label should become v2.2, and every statement that the patient breathes room air must be rewritten for FiO2 0.30.\n\nWhat a hostile reviewer would attack:\n- **Reserve band is arithmetic:** with independent flips, the model sits within 0.002 of the perfect-ranker bound (a+b)/2 at every rho, and v2's 0.923 vs v2.2's 0.926 is just the change in success rate.\n- **Headline set by flip count:** the held-out headline equals the perfect-ranker value for that test set, and the v2 and v2.2 held-out sets share only 203 of 1,000 patients.\n- **Trial response unmeasurable:** the sweep deltas alone drop to AUC 0.51 under the sourced noise at lambda 1.\n- **Labels carry no measurement error:** the same PaO2 error applied to the label reading would flip 11.4% of labels.\n- **Same success rate, different labels:** 550 labels (11.0%) differ between v2 and v2.2 on the same patients.\n- **Labels decided by construction or sub-mmHg margins:** every fast-class patient and every patient with mild ARDS weans; above severity 0.30, PaO2 without COPD plateaus just below 70 mmHg.\n- **Choices made after seeing pilots:** FiO2 0.30 and the fibrosis x severity term; the slow-class retirement fraction is clipped to 0; one acceptance check failed (gas-off deviation 0.052 against a 0.05 mmHg threshold in 3 patients) and was accepted.\n- **Heart rate as an engine readout:** full-support HR alone has AUC 0.998.\n\nCaveats:\n- The per-seed DeLong counts are descriptive, because all seeds share one held-out set.\n- The fibrosis check is observational: 266 COPD+fibrosis patients against only 20 slow-class COPD-only patients.",
+ "claim_changes": [
+  {
+   "where": "FACTS.md s7 Setup (l.425-427): seed 3010 favourability",
+   "v2_claim": "Seed 3010 is the most favourable of the 20 (CV AUC 0.931 vs 20-seed mean 0.923, range 0.917-0.931; flip rate 0.038). Lead with 20-seed values; state this when quoting held-out values.",
+   "v22_evidence": "CV (all 5,000): seed 3010 0.9303, rank 6 of 20 (mean 0.9263, range 0.9183-0.9347, best seed 3016); flip rate 0.0376 (same flip mask as v2). Held-out (n = 1,000): seed 3010 LR AUC 0.9510 is rank 1 of 20 (mean 0.9271, SD 0.0111, range 0.9097-0.9510, z = 2.15); its held-out set has 29 flipped labels, 2nd fewest of 20 (mean 38.6, range 28-48). In v2 it was CV rank 1 but held-out rank 2 (0.9385 vs mean 0.9226; 35 flips). Source: experiments/v2/evidence/v22_claim_diff.json N.N2_seed3010.",
+   "verdict": "CHANGES for CV (rank 1 -> 6); the caveat STILL HOLDS, more strongly, for every held-out value",
+   "proposed_wording": "Seed 3010 is an ordinary realisation for cross-validation (CV AUC 0.930, 6th of the 20 reserve seeds; 20-seed mean 0.926, range 0.918 to 0.935) but the most favourable one for the held-out split: only 29 of its 1,000 held-out labels are flipped (20-seed mean 38.6), and its held-out AUC (0.951) is the highest of the 20 (mean 0.927, SD 0.011). We lead with 20-seed values and treat every held-out value from seed 3010 as a single favourable realisation."
+  },
+  {
+   "where": "FACTS.md s7 Oracle ceiling, single variables (l.430-432); 05 Table II screens row (l.87)",
+   "v2_claim": "PaO2 after the FdO2 wean AUC 1.000 (0.9997); PaO2 at first sweep step 1.000 (0.9999); full-support PaO2 0.987; full-support PaCO2 0.914; entry severity (hidden) 0.990; fibrosis 0.806; COPD 0.599; age 0.502.",
+   "v22_evidence": "PaO2 after FdO2 wean 0.9987; PaO2 at first sweep step 0.9990; full-support PaO2 0.9938; full-support HR 0.9983; full-support PaCO2 0.8436; entry severity 0.9683; COPD 0.7110; fibrosis 0.6783; age 0.5236 (v22_claim_diff.json N.N6_single_variables.v22; reproduces c2_evidence_v22).",
+   "verdict": "HOLDS qualitatively (one observed reading nearly determines the label); details CHANGE: nothing reaches 1.000, full-support PaCO2 weakens to 0.844, the hidden entry severity (0.968) is now weaker than several observed readings, COPD overtakes fibrosis",
+   "proposed_wording": "A single observed reading nearly determines the label: PaO2 after the FdO2 wean has AUC 0.999 (0.9987), PaO2 at the first sweep step 0.999, and full-support PaO2 and heart rate 0.994 and 0.998. The hidden entry severity alone reaches 0.968. COPD (0.711) is now more informative than fibrosis (0.678); age is not informative (0.524)."
+  },
+  {
+   "where": "FACTS.md s7 (l.433-434): PaO2 after FdO2 wean vs off-sweep PaO2",
+   "v2_claim": "r = 0.9955, straight-line residual SD 0.87 mmHg; only 4.7% of patients predicted within one residual SD of 70 mmHg.",
+   "v22_evidence": "r = 0.9983; residual SD 1.09 mmHg; 4.1% (206) predicted within 1 SD of 70. One cut-off on this reading (84.4 mmHg) reproduces 98.4% of labels under 5-fold CV (78 errors; v2: 74.3 mmHg, 99.3%, 37 errors) (v22_claim_diff.json N.N6_single_variables.*.pao2_link).",
+   "verdict": "HOLDS (tighter correlation; residual SD slightly larger because PaO2 spans a wider range on FiO2 0.30)",
+   "proposed_wording": "PaO2 after the FdO2 wean predicts the label-defining off-sweep PaO2 almost exactly (r = 0.998; straight-line residual SD 1.1 mmHg); only 4.1% of patients are predicted within one residual SD of 70 mmHg, and a single cut-off on this one reading (84.4 mmHg) reproduces 98.4% of the labels under 5-fold cross-validation."
+  },
+  {
+   "where": "FACTS.md s7 E2 (l.435-438)",
+   "v2_claim": "Every observed block matches the deployed set: demographics 0.961/0.888; full support 0.999/0.922; after FdO2 wean 1.000/0.923; first sweep step 1.000/0.922; deltas 0.999/0.919; deployed 1.000/0.923 +/- 0.004.",
+   "v22_evidence": "demographics 0.969/0.902 +/- 0.005; full support 0.999/0.926 +/- 0.005; after FdO2 wean 1.000/0.926; first sweep step 1.000/0.926; deltas 0.999/0.921 +/- 0.006; deployed 1.000/0.926 +/- 0.005 (experiments/v22/e2_signal_location.csv, recomputed identically in v22_claim_diff.json recomputed.v22.e2). Every rho = 0.04 value equals 0.5 + 0.852 x (AUC_rho0 - 0.5) within 0.005 (N.N1_flip_ceiling.v22.affine_check_rho_0.04).",
+   "verdict": "HOLDS",
+   "proposed_wording": "Every block of observed vitals matches the deployed set: CV AUC 0.999 and 0.926 +/- 0.005 (rho = 0 and 0.04) for full-support vitals, 1.000 and 0.926 after the FdO2 wean, 1.000 and 0.926 at the first sweep step and 0.999 and 0.921 for the sweep deltas alone, against 1.000 and 0.926 +/- 0.005 for the 29 deployed features; demographics alone reach 0.969 and 0.902."
+  },
+  {
+   "where": "FACTS.md s7 E8 (l.439-442)",
+   "v2_claim": "Where the trial is cut does not matter, and observing full support is already enough.",
+   "v22_evidence": "rho 0.04 held-out: full support only 0.950 (20-seed 0.928 +/- 0.012), FdO2 wean 0.948 (0.928 +/- 0.011), deployed 0.951 (0.927 +/- 0.011); DeLong p 0.746 and 0.232. rho 0.10: 0.872 / 0.871 / 0.874 (p 0.490, 0.331). Paired over 20 seeds at rho 0.04, full support only minus deployed: mean +0.0007 (range -0.0041 to +0.0078), at or above deployed in 11 of 20 (experiments/v22/e8_boundary.csv; v22_claim_diff.json recomputed.v22.e8_per_seed).",
+   "verdict": "HOLDS",
+   "proposed_wording": "Where the trial is cut does not matter, and observing full support is already enough: with demographics and full-support vitals only, the held-out AUC is 0.950 (20-seed mean 0.928 +/- 0.012) against 0.951 (0.927 +/- 0.011) at the deployed first-sweep-step boundary (DeLong p = 0.75), and 0.948 (p = 0.23) after the FdO2 wean; at rho = 0.10 the three are 0.872, 0.871 and 0.874."
+  },
+  {
+   "where": "FACTS.md s7 (l.443-447): v1 design claim",
+   "v2_claim": "This overturns the v1 design claim that full-support vitals were weakly informative (v1: CV AUC 0.752 at rho 0, 0.683 at rho 0.04); design claims built on a generator inherit its defects.",
+   "v22_evidence": "Full-support vitals CV AUC 0.999 (rho 0) and 0.926 +/- 0.005 (rho 0.04) (experiments/v22/e2_signal_location.csv, recomputed in v22_claim_diff.json recomputed.v22.e2); v1 values unchanged.",
+   "verdict": "HOLDS",
+   "proposed_wording": "This overturns the v1 design claim that full-support vitals were weakly informative (v1: CV AUC 0.752 at rho = 0 and 0.683 at rho = 0.04; v2.2: 0.999 and 0.926): under v1 the circuit did no gas exchange during the flow ramp, which hid the native lung. Design claims built on a generator inherit its defects."
+  },
+  {
+   "where": "FACTS.md s7 E4 (l.449-457), 'noise barely matters'; Fig. fig_auc_vs_noise",
+   "v2_claim": "rho 0: 1.000 -> 0.992 at lambda = 2; rho 0.04: 0.923 -> 0.914.",
+   "v22_evidence": "Deployed: 0.9997 -> 0.9978 (lambda 1) -> 0.9944 (lambda 2) at rho 0; 0.9259 -> 0.9222 -> 0.9194 at rho 0.04 (experiments/v22/e4_noise_sweep.csv, recomputed identically). Without the noise-free demographics (21 trial features): 0.9996 -> 0.9947 -> 0.9867. Full-support vitals alone: 0.9995 -> 0.9941 -> 0.9797. Sweep deltas alone: 0.9992 -> 0.5140 (lambda 1) -> 0.5012 (v22_claim_diff.json N.N4_noise). Median first-step PaCO2 rise is 0.17 of the lambda-1 PaCO2 error SD (0.43 vs 2.55 mmHg; N.N7_near_threshold.v22).",
+   "verdict": "HOLDS for the deployed model (smaller drop than v2); NEW CAVEAT: the trial response itself is not measurable under the sourced noise",
+   "proposed_wording": "Sourced measurement noise barely moves the deployed model (CV AUC 0.9997 to 0.9944 at lambda = 2 for rho = 0; 0.926 to 0.919 for rho = 0.04). The robustness comes from redundant absolute readings, not from the noise-free demographics (without them: 0.9996 to 0.987) and not from the trial response: the seven sweep-step deltas alone fall from 0.999 to 0.514 at lambda = 1, because the response is far smaller than the measurement error (median PaCO2 rise 0.43 mmHg against an error SD of 2.55 mmHg)."
+  },
+  {
+   "where": "FACTS.md s7 E3 reserve band (l.459-464); Fig. fig_auc_vs_reserve",
+   "v2_claim": "rho 0: 1.000 [1.000]; 0.02: 0.959; 0.04: 0.923 +/- 0.004 [0.999]; 0.05: 0.906; 0.08: 0.861; 0.10: 0.833; 0.15: 0.771 [0.998]. Reserve is modelled as independent label flips.",
+   "v22_evidence": "1.000 [1.000]; 0.961 +/- 0.004; 0.926 +/- 0.005 [0.999]; 0.910; 0.865; 0.838; 0.776 +/- 0.007 [0.998] (experiments/v22/e3_reserve_band.csv, recomputed identically). Perfect-ranker value (a+b)/2 at prevalence 0.7924: 0.9612, 0.9260, 0.9096, 0.8643, 0.8370, 0.7767; model minus that value -0.0003 to +0.0014 at every rho (v2: -0.0010 to +0.0008). The v2 -> v2.2 change at rho 0.04 (0.923 -> 0.926) equals the perfect-ranker change 0.9233 -> 0.9260 caused by prevalence 0.8004 -> 0.7924 (v22_claim_diff.json N.N1_flip_ceiling).",
+   "verdict": "HOLDS numerically; NEEDS REFRAMING (hostile-reviewer point): the band is flip arithmetic, not model performance",
+   "proposed_wording": "Because reserve is modelled as label flips independent of the features, the band is fixed by arithmetic: a perfect ranker scores (a + b)/2, where a and b are the shares of observed weans and of observed failures whose labels are unflipped (0.926 at rho = 0.04 for a success rate of 0.792), and the deployed model is within 0.002 of this bound at every rho. Against unperturbed labels it stays at 0.998 to 1.000. The small rise from v2 (0.923) to v2.2 (0.926) reflects the change in success rate, not better prediction."
+  },
+  {
+   "where": "FACTS.md s7 E6 headline (l.466-468); Fig. fig_reliability caption",
+   "v2_claim": "AUC 0.938 (95% CI 0.913-0.962), Brier 0.046, accuracy 0.951 (Youden 0.731); recall wean 0.986, fail 0.822; TP 776, TN 175, FP 38, FN 11; ECE 0.049.",
+   "v22_evidence": "AUC 0.951 (95% CI 0.927-0.970), Brier 0.040, accuracy 0.961 (Youden 0.611), recall wean 0.985, fail 0.878; TP 767, TN 194, FP 27, FN 12; ECE 0.046; test positive rate 0.779 (experiments/v22/e6_headline.json, recomputed identically). Perfect ranker on this held-out set 0.947 (v2: 0.937); Bayes-ideal Brier given unperturbed labels 0.028 (v2: 0.034); reliability bins 2 and 3: predicted 0.150 vs observed 0.04, 0.704 vs 0.86 (v22_claim_diff.json recomputed.v22.e6).",
+   "verdict": "CHANGES (numbers); FLAG: the headline equals the perfect-ranker value of this test set, so it is set by its 29 flipped labels",
+   "proposed_wording": "On the held-out set (reserve seed 3010; n = 1,000; 77.9% positive) the deployed model reaches AUC 0.951 (95% CI 0.927 to 0.970), Brier 0.040 and accuracy 0.961 at threshold 0.5 (Youden threshold 0.611); recall is 0.985 for weans and 0.878 for failures (TP 767, TN 194, FP 27, FN 12), and the expected calibration error is 0.046. A perfect ranker would score 0.947 on this held-out set, so the value is set by its 29 flipped labels; the 20-seed held-out mean is 0.927 +/- 0.011."
+  },
+  {
+   "where": "FACTS.md s7 Error structure (l.470-472), 'reserve-perturbed patients cause most errors'",
+   "v2_claim": "Perturbed patients are 3.5% of the test set (35/1,000) but 69.4% of errors; error rate 97.1% vs 1.6%; false GO 38 = 17.8% of true failures, 24 perturbed; accuracy vs unperturbed labels 0.984.",
+   "v22_evidence": "29 of 1,000 (2.9%) perturbed; 28 of 39 errors (71.8%); error rate 96.6% vs 1.1% (11 of 971); false GO 27 = 12.2% of the 221 observed (perturbed-label) failures, 21 of them perturbed; against unperturbed labels 7 of 208 failures are predicted to wean (3.4%; v2: 15 of 200, 7.5%) and accuracy is 0.988 (experiments/v22/e6_headline.json; v22_claim_diff.json recomputed.v22.e6).",
+   "verdict": "HOLDS and STRENGTHENS. Wording fix: '% of true failures' divides by the perturbed-label failures, not the unperturbed ones",
+   "proposed_wording": "Reserve-perturbed patients are 2.9% of the held-out set (29 of 1,000) but cause 71.8% of its errors (28 of 39): the error rate is 96.6% among perturbed patients and 1.1% among the others. Of the 27 false GO decisions (12.2% of the 221 observed failures), 21 are perturbed patients. Against unperturbed labels the accuracy is 0.988, and 7 of the 208 unperturbed failures (3.4%) are predicted to wean."
+  },
+  {
+   "where": "FACTS.md s7 E5 interpretation (l.479), 'logistic regression ties the tree ensembles and SVM'",
+   "v2_claim": "Logistic regression ties the tree ensembles and SVM.",
+   "v22_evidence": "Seed 3010: LR 0.951 (highest of 10); RF 0.947 (DeLong p 0.518), ExtraTrees 0.946 (0.475), GB 0.946 (0.526), LightGBM 0.946 (0.496), XGBoost 0.945 (0.487), SVM 0.947 (0.656). 20-seed means: LR 0.927 (7th of 10); ExtraTrees 0.931, SVM 0.930, RF 0.930, XGBoost 0.929, LightGBM 0.929, GB 0.927. Paired per seed, tree ensembles and SVM minus LR: mean +0.0002 to +0.0040, above LR in 10-13 of 20 seeds, significantly better (DeLong p < 0.05) in at most 2 of 20; LR ranks first in 4 of 20 seeds (median rank 6). Brier at seed 3010: LR 0.040 vs 0.033-0.035 for the tree ensembles, 0.036 SVM (v22_claim_diff.json N.N3_e5.v22).",
+   "verdict": "HOLDS (all within 0.004); NUANCE: LR is first only at seed 3010 and is worse calibrated than the tree ensembles",
+   "proposed_wording": "Logistic regression ties the tree ensembles and the SVM. Over the 20 reserve seeds its mean held-out AUC (0.927) is within 0.004 of the best (extremely randomised trees, 0.931); the tree ensembles and the SVM exceed it by 0.000 to 0.004 on average and significantly (paired DeLong p < 0.05) in at most 2 of 20 seeds. Its first place at seed 3010 (0.951 against 0.945 to 0.947) is a property of that realisation (it is first in 4 of 20 seeds), and the tree ensembles have lower Brier scores (0.033 to 0.035 against 0.040)."
+  },
+  {
+   "where": "FACTS.md s7 E5 interpretation (l.479-480), 'k-NN and the MLP are significantly worse'",
+   "v2_claim": "k-NN and the MLP are significantly worse (DeLong p 0.009 and 0.002 at seed 3010).",
+   "v22_evidence": "Seed 3010: k-NN 0.944 (p 0.231), Gaussian NB 0.938 (p 0.024), MLP 0.928 (p 0.023); Holm-adjusted over the 9 comparisons: NB 0.209, MLP 0.209, k-NN 1.0. Over 20 seeds, significantly worse than LR (p < 0.05): MLP 4, NB 4, k-NN 0; below LR in 18 (MLP, mean -0.012), 16 (NB, -0.007) and 8 (k-NN, -0.0002) of 20. v2 for comparison: Holm at 3010 MLP 0.018, k-NN 0.072; over seeds MLP 4/20, k-NN 2/20, NB 2/20 (v22_claim_diff.json N.N3_e5). Seeds share one held-out set, so per-seed counts are descriptive.",
+   "verdict": "NO LONGER HOLDS as stated (k-NN is not worse; which models are 'significantly worse' depends on the realisation, in v2 as well)",
+   "proposed_wording": "Only the MLP is consistently weaker than logistic regression (20-seed mean 0.915 against 0.927; lower in 18 of 20 seeds). Pairwise significance depends on the realisation: at seed 3010 the MLP (0.928; DeLong p = 0.023) and Gaussian naive Bayes (0.938; p = 0.024) are nominally worse and k-NN is not (0.944; p = 0.23), none survives a Holm correction for nine comparisons, and across the 20 seeds the MLP and naive Bayes are significantly worse in 4 of 20 each and k-NN in none."
+  },
+  {
+   "where": "FACTS.md s7 E5 interpretation (l.480), seed SD vs spread",
+   "v2_claim": "The seed-to-seed SD (0.010-0.014) is as large as the spread among the top models.",
+   "v22_evidence": "Seed SD 0.009-0.013 over the 10 models; spread of 20-seed means among the 8 models other than NB and MLP 0.004 (0.927-0.931); seed-3010 held-out AUC among those 8: 0.944-0.951; SD of paired per-seed differences vs LR 0.006-0.011 (v22_claim_diff.json N.N3_e5.v22.per_seed._summary).",
+   "verdict": "HOLDS",
+   "proposed_wording": "The seed-to-seed SD of the held-out AUC (0.009 to 0.013) is larger than the spread of the 20-seed means among the top eight models (0.927 to 0.931); paired per-seed differences, the relevant yardstick because all seeds share one test set, have SDs of 0.006 to 0.011."
+  },
+  {
+   "where": "FACTS.md s7 E7 (l.482-485), 'demographics are strong by construction'; 06 Patients (l.108-113); 08 Construction choices (l.42-44)",
+   "v2_claim": "ARDS class included: 0.961 -> 1.000 (+0.039), 0.888 -> 0.923 (+0.035); excluded: 0.897 -> 1.000 (+0.103), 0.835 -> 0.923 (+0.088). Demographics are strong by construction (entry severity derived from a demographic recovery score).",
+   "v22_evidence": "Included: 0.969 -> 1.000 (+0.031), 0.902 -> 0.926 (+0.024); excluded: 0.868 -> 1.000 (+0.131), 0.812 -> 0.926 (+0.114) (experiments/v22/e7_ablation.csv, recomputed identically). Entry severity from the 8 demographics: CV R^2 0.857 (gradient boosting; v2 0.863); Berlin class alone 0.532 (v2 0.310); other 7 demographics 0.286 (v2 0.505). Univariate AUC: Berlin class 0.787 (v2 0.690), hidden recovery class 0.837 (v2 0.917). Fast class (2,375; 47.5%) and Berlin mild (737) wean in 100% in both versions. Demographics reach 94.3% of the perfect-ranker AUC above chance at rho 0.04 (v2 91.7%) (v22_claim_diff.json N.N5_construction, N.N1_flip_ceiling).",
+   "verdict": "HOLDS (stronger with the ARDS class); MECHANISM SHIFTS from the recovery score to the Berlin class",
+   "proposed_wording": "Demographics are strong by construction: the eight demographics predict the hidden entry severity with cross-validated R^2 = 0.86, because entry severity is an initial severity drawn within the range of the patient's Berlin class, reduced by a fraction set by a demographic recovery class; every fast-class patient (47.5%) and every patient with mild ARDS weans. In v2.2 the smaller reduction fractions move this dependence to the Berlin class (R^2 0.53 alone, against 0.31 in v2): without it the demographics-only AUC falls from 0.969 to 0.868 (rho = 0) and from 0.902 to 0.812 (rho = 0.04), and the trial response then adds 0.131 and 0.114."
+  },
+  {
+   "where": "FACTS.md s7 Deployed coefficients (l.487-489)",
+   "v2_claim": "delta SpO2 +1.67, HR before -1.29, HR at step -1.28, SpO2 at step +1.11, SpO2 before +0.97, delta PaCO2 +0.90, PaO2 before -0.87, delta pH -0.85, PaO2 at step -0.81, BSA +0.50 (correlated; do not over-interpret signs).",
+   "v22_evidence": "HR before -1.787, HR at step -1.777, PaO2 at step -1.139, PaO2 before -1.126, delta PaO2 -1.026, SpO2 at step +0.703, SpO2 before +0.682, ARDS class -0.584, BSA -0.548, COPD -0.462 (experiments/v22/e6_coefficients.csv, recomputed identically). 19 of 29 coefficients change sign v2 -> v2.2 (BSA +0.496 -> -0.548, delta PaO2, delta PaCO2, delta pH among them); 7 of the top 10 shared; Spearman of |coef| 0.67; design rank 22 of 29 in both (v22_claim_diff.json N.N13_coefficients).",
+   "verdict": "CHANGES completely; the caveat must become 'not interpretable'",
+   "proposed_wording": "We do not interpret individual coefficients: the 29 standardised features have rank 22 (the seven deltas are exact differences of the readings before and at the step), and between v2 and v2.2 19 of the 29 coefficients change sign, BSA among them (+0.50 to -0.55). The PaO2 coefficients are negative in both datasets although higher PaO2 means weaning (univariate AUC 0.999); the largest coefficients in v2.2 are heart rate before and at the first sweep step (-1.79 and -1.78)."
+  },
+  {
+   "where": "04 Table I caption (l.11-13) and header (l.26); 05 l.10, l.54, Table II header (l.73); 06 l.5-6 and Table V header (l.160); 08 'v2.1:' placeholders; 01 l.51, l.66, l.73",
+   "v2_claim": "'After' values are from the regenerated dataset v2.1; v2.1 fixes it and is the dataset used in Section VII; fixing it meant regenerating the dataset (v2.1).",
+   "v22_evidence": "The only regenerated full dataset is v2.2: 5,000 rows, generator cad1829b, driver 65fa008c, Pulse REL_4_3_2 e8a36497, 73 workers, 19.8 h (resumed once), 0 errors, hashes match the manifest (v22_claim_diff.json provenance.v22). v2.1 = generator af4d6edf plus a 200-patient room-air pilot (provenance.pilot_A_v21_room_air).",
+   "verdict": "CHANGES (naming and run figures)",
+   "proposed_wording": "Table I caption: 'After' values are from the regenerated dataset v2.2 (the v2.1 gas-off fix plus supplemental O2 at FiO2 0.30), except the replay check of residual F2, which is from an 8-patient replay of the v2.1 generator. Section VI: Version v2 contained a residual instance of F2. v2.1 fixed it and was run only as a 200-patient pilot; v2.2 adds supplemental O2 to v2.1 and is the dataset used in Section VII. Section V: Fixing it meant regenerating the dataset (v2.2: 5,000 patients, 19.8 h on 73 workers)."
+  },
+  {
+   "where": "04 Table I F1 'After' (l.33); Fig. 1a caption (l.65-66); F1 'Fix and after' (l.113-115); 05 Table II direction row (l.76)",
+   "v2_claim": "PaCO2 rises at the first sweep step in TBD (v2: 97.8%, 4,888 of 5,000; median +0.32 mmHg).",
+   "v22_evidence": "100.0% (5,000 of 5,000; 0 fall), median +0.430 mmHg (IQR 0.364-0.500; range 0.023-1.324); RR rises in 100%, pH falls in 100%. The 112 v2 fallers were all COPD-free weaners with mild injury (median entry severity 0.124 vs 0.173); in v2.2 the same patients rise by at least 0.25 mmHg. Paired room-air pilots: 99.5% rise with and without the gas-off fix, 100% on FiO2 0.30 (v22_claim_diff.json N.N14_c1_values.v22, N.N12_v2_paco2_fallers, N.N15_pilot_pairs).",
+   "verdict": "STRENGTHENS",
+   "proposed_wording": "In v2.2, PaCO2 rises at the first sweep step in 100.0% of patients (5,000 of 5,000; median +0.43 mmHg, IQR 0.36 to 0.50), RR rises in all and pH falls in all."
+  },
+  {
+   "where": "04 Table I F2 'After' (l.40); F2 'Fix and after' (l.160-162); 05 Table II range row (l.78); 06 Table V (l.171-172); DATASET_OF_RECORD v2 'lower values occur only at the pre-ECMO baseline and the post-decannulation reading'",
+   "v2_claim": "Full-support PaCO2 38.0-41.4 (median 40.2); PaO2 57.6-115.4 over the protocol steps (53.1 including post-decannulation); lower values occur only at baseline and post-decannulation.",
+   "v22_evidence": "Full-support PaCO2 38.43-41.05 (median 39.96; at 1 dp 38.4-41.0, 40.0); PaO2 59.73 (15 min off sweep) to 167.42 (full support) over the 13 protocol steps; lowest post-decannulation 59.82, lowest baseline 58.61; first-sweep-step PaO2 max 142.8, 0 of 5,000 above 700 (v22_claim_diff.json N.N14_c1_values.v22).",
+   "verdict": "CHANGES (numbers); 'lower values only at baseline and post-decannulation' NO LONGER HOLDS (only the baseline is lower)",
+   "proposed_wording": "In v2.2, full-support PaCO2 is 38.4 to 41.0 mmHg (median 40.0) and PaO2 spans 59.7 to 167.4 mmHg over the 13 protocol steps; only the pre-ECMO baseline is lower (58.6 mmHg). The upper end exceeds v2's 115.4 mmHg because the patient breathes FiO2 0.30, and no reading approaches the 700 mmHg reached in v1."
+  },
+  {
+   "where": "04 F3 'Fix and after' (l.192-195); FACTS.md s3 After (within-severity effects)",
+   "v2_claim": "In Pilot A v2 all 25 patients per severity are distinct; within a severity (OLS 0.15-0.35, n = 125, R^2 0.932) COPD lowers off-sweep PaO2 by 5.0 mmHg and fibrosis by 2.7 mmHg (BMI -0.24, age +0.06).",
+   "v22_evidence": "Pilot A v2.2 (same 200 seeds): 25 of 25 distinct at all 8 severities. Same OLS: COPD -10.21 (SE 0.98), fibrosis -6.07 (SE 1.13), BMI -0.275, age +0.090, R^2 0.924, residual SD 4.89 mmHg (v2: 2.20). Mean COPD minus no-COPD off-sweep PaO2 at severity 0.05/0.10/0.15/0.20/0.25/0.30/0.35/0.40: -39.3/-30.5/-22.4/-12.9/-6.0/-5.1/-5.0/-4.5 mmHg (Pilot A v2: -16.2 at 0.05 to -2.1 at 0.40) (v22_claim_diff.json N.N10_pilot_ols, N.N10_pilot_distinct).",
+   "verdict": "CHANGES (effects roughly double on FiO2 0.30 and depend strongly on severity, which a single additive coefficient hides)",
+   "proposed_wording": "In Pilot A of v2.2 all 25 patients per severity are distinct. COPD lowers off-sweep PaO2 by an amount that depends on injury, from 39.3 mmHg at entry severity 0.05 to 4.5 mmHg at 0.40; a linear model over severities 0.15 to 0.35 (n = 125, R^2 = 0.924) averages this to 10.2 mmHg and gives 6.1 mmHg for fibrosis."
+  },
+  {
+   "where": "04 F3 (l.195-196); 06 Patients (l.104-106); 08 Population (l.38-40); FACTS.md s3 caveat",
+   "v2_claim": "Fibrosis is inert when combined with COPD; patients with both get no fibrosis effect (266 of 5,000 in v2).",
+   "v22_evidence": "266 of 5,000 (same patients; COPD 1,435, fibrosis 904). Off-sweep PaO2 OLS with splines in left and right entry severity plus sex, age, BMI, slow class only (all 266 COPD+fibrosis patients are slow): fibrosis effect with COPD -0.145 mmHg (95% CI -0.722 to +0.431; 266 vs 20) against -5.542 (SE 0.172) without COPD; without the class restriction the COPD-stratum estimate is -0.60 (SE 0.10), confounded by recovery class (v22_claim_diff.json N.N9_fibrosis_effect.v22).",
+   "verdict": "HOLDS (consistent with the v2.2 data; observational check)",
+   "proposed_wording": "266 of the 5,000 v2.2 patients have both conditions, and the data agree with the engine probe: among slow-class COPD patients, fibrosis changes off-sweep PaO2 by -0.1 mmHg (95% CI -0.7 to +0.4), against -5.5 mmHg in slow-class patients without COPD."
+  },
+  {
+   "where": "04 Table I F3 'After' (l.47) and F3 (l.196-197); 05 Table II distinctness (l.82); 06 Table V (l.175)",
+   "v2_claim": "4,951 of 5,000 distinct off-sweep PaO2 values (4 decimals); Pilot A v2 25 of 25 per severity.",
+   "v22_evidence": "4,971 of 5,000 at 4 dp (5,000 unrounded); Pilot A v2.2 25 of 25 at all 8 severities (v22_claim_diff.json N.N14_c1_values.v22, N.N10_pilot_distinct.pilot_A_v22).",
+   "verdict": "HOLDS",
+   "proposed_wording": "In v2.2, 4,971 of the 5,000 off-sweep PaO2 values are distinct at four decimals (all 5,000 unrounded), and in Pilot A all 25 patients per severity are distinct."
+  },
+  {
+   "where": "04 Table I residual F2 'After' (l.54); 06 Physiology (l.88-93); 05 Table II conservation (l.79); 06 Table V gas-off row (l.174)",
+   "v2_claim": "With the 60 s refresh 'gas off' adds or removes almost nothing; outlet minus venous PO2 within 0.005 mmHg at 120 min (8 replayed patients).",
+   "v22_evidence": "At 120 min across 5,000: median 0.0026 mmHg (IQR -0.0004 to 0.0038), range -0.0192 to +0.0098, positive in 3,665 (73.3%); max |gap| over the 4 checkpoints 0.0519 (15 min, signed -0.0519); per-patient max |gap| median 0.0057, p99 0.031; 3 patients above 0.05 (off-sweep PaO2 91.75, 93.25, 98.44), so 1 of the 19 acceptance checks failed. The 8-patient v2.1 fix check gave -0.0035 to +0.0044 (v22_claim_diff.json N.N14_c1_values.v22, read_only_evidence.v21_gasoff_fix_check, read_only_evidence.check_full).",
+   "verdict": "HOLDS ('almost nothing'); the 'within 0.005 mmHg' range is true only for the 8 replayed patients",
+   "proposed_wording": "With the 60 s refresh, gas off adds or removes almost nothing: across the 5,000 v2.2 patients, outlet minus venous PO2 at 120 min has median 0.003 mmHg (range -0.019 to +0.010), and the largest deviation at any checkpoint is 0.052 mmHg. Three patients exceed our 0.05 mmHg acceptance threshold; all have off-sweep PaO2 above 90 mmHg, so no label depends on it."
+  },
+  {
+   "where": "04 Residual F2 (l.199-209): new evidence on the mechanism",
+   "v2_claim": "'Gas off' still added oxygen (outlet exceeded venous PO2 by a median 7.2 mmHg).",
+   "v22_evidence": "Paired room-air pilots that differ only in the gas-off refresh (same 200 seeds): at the sweep-off step PaCO2 rose in 89.0% without the fix and 100% with it (median +0.37 vs +0.70 mmHg); off-sweep PaO2 shift -5.07 mmHg (IQR -5.43 to -4.67), 35 wean -> fail, 0 fail -> wean; off-sweep PaCO2 +0.16 mmHg. Full data: PaCO2 rises at the sweep-off step in 78.3% (v2) vs 100% (v2.2) (v22_claim_diff.json N.N15_pilot_pairs.v2_vs_v21_gasoff_fix_only, N.N11_dose_response).",
+   "verdict": "STRENGTHENS (the stale prescription also kept removing CO2)",
+   "proposed_wording": "The stale prescription also kept clearing CO2: in paired room-air pilots that differ only in the gas-off refresh, PaCO2 rose when sweep was switched off in 89.0% of patients without the fix and in 100% with it (median +0.37 and +0.70 mmHg)."
+  },
+  {
+   "where": "04 Residual F2 'The success rate hid it' (l.220-223); 06 Calibration 'a matched rate is not evidence of correct physiology' (l.135-137)",
+   "v2_claim": "Calibration to 79% absorbed the bias at population level; a matched rate is not evidence of correct physiology.",
+   "v22_evidence": "Same 5,000 patients: success 0.8004 (v2) vs 0.7924 (v2.2), yet 550 labels (11.0%) differ: 295 wean -> fail (267 of them medium-class COPD patients) and 255 fail -> wean (235 slow-class); the 2,375 fast-class weans are unchanged (v22_claim_diff.json N.N8_paired_labels).",
+   "verdict": "HOLDS and STRENGTHENS",
+   "proposed_wording": "A matched rate says little about individual labels: on the same 5,000 patients v2 and v2.2 have nearly the same success rate (0.800 and 0.792), yet 550 labels (11.0%) differ, mostly medium-class COPD patients who now fail (267) and slow-class patients who now wean (235)."
+  },
+  {
+   "where": "04 Fig. 1 caption (l.62-73)",
+   "v2_claim": "(a) rose in 0.6% of v1 patients and in TBD; (b) 56.6% above 700, TBD with the corrected generator; (c) standard files vs own profile (Pilot A runs).",
+   "v22_evidence": "(a) 100.0% (5,000 of 5,000); (b) 0.0% (0 of 5,000; max 142.8 mmHg); v1 values reproduce (25 of 3,957; 2,239 of 3,957). (c) the standard-file pilot (data/pilot_grid.csv, generator c2ecaaf2) ran on room air (patient_fio2 0.21) with no gas-off refresh and no patient-model column: 2 distinct values per severity (16 in all); the own-profile series is v2.2 Pilot A (generator cad1829b, FiO2 read back 0.3): 25 of 25 per severity (v22_claim_diff.json N.N10_pilot_distinct, provenance, N.v1_cohort_figure_values).",
+   "verdict": "CHANGES (fill TBDs; panel (c) compares pilots from different generators and FiO2, so the caption must say so)",
+   "proposed_wording": "(a) It rose in 0.6% of v1 patients and in 100.0% with the corrected generator (v2.2). (b) 56.6% of v1 patients lie above it and 0.0% with the corrected generator. (c) Distinct off-sweep PaO2 values among 25 patients at each fixed entry severity, for patients built from the two standard files (a room-air pilot of the v2 development generator, before the gas-off fix) and from their own profiles (Pilot A of v2.2, FiO2 0.30)."
+  },
+  {
+   "where": "05 Statistical screens (l.32-39); 05 Table II screens row (l.87); FACTS.md s5",
+   "v2_claim": "These screens are cheap but weak: the v1 demographics-only AUC of 0.885 read as evidence that demographics mattered (v2: demographics 0.961; entry severity 0.990; fibrosis 0.806).",
+   "v22_evidence": "Demographics-only CV AUC 0.969; entry severity 0.968; COPD 0.711; fibrosis 0.678; best observed single reading 0.999; the 8 demographics predict the hidden entry severity with CV R^2 0.857 (experiments/v22/e2_signal_location.csv; v22_claim_diff.json N.N5_construction.v22, N.N6_single_variables.v22).",
+   "verdict": "STRENGTHENS",
+   "proposed_wording": "In v2.2, where demographics do reach the engine, the demographics-only AUC is even higher (0.969), and most of it is built in: the eight demographics predict the hidden entry severity with cross-validated R^2 = 0.86. A high demographics-only AUC cannot tell physiology from construction."
+  },
+  {
+   "where": "05 Table II 'Actuator dose-response' v2.1 cell (l.77); FACTS.md s5 v2 'as intended'",
+   "v2_claim": "TBD (v2: as intended, gas exchange from attachment).",
+   "v22_evidence": "Blood flow fixed at 4.0 L/min (only bf_4_0L populated), so the flow-ramp check is n/a. FdO2 wean lowers PaO2 at every step in 100%. Sweep wean: PaCO2 rises from full sweep to off in 100% (median +2.47 mmHg) and at every 1 L/min step in 93.6% (3 -> 2 L/min rises in 94.7%, 2 -> 1 in 98.9%; smallest step change -0.18 mmHg); v2: 71.6% at every step, sweep-off step 78.3% (v22_claim_diff.json N.N11_dose_response, N.N14_c1_values).",
+   "verdict": "NEW VALUE (dose-response holds in aggregate; small non-monotone sweep steps in 6.4% of patients)",
+   "proposed_wording": "Table cell: Flow fixed (n/a); FdO2 wean lowers PaO2 at every step in 100%; PaCO2 rises from full sweep to sweep off in 100% (median +2.5 mmHg) and at every 1 L/min step in 93.6%."
+  },
+  {
+   "where": "05 Table II v2.1 column, remaining cells (l.76-94)",
+   "v2_claim": "TBD placeholders.",
+   "v22_evidence": "Direction 100.0%; range PaO2 59.7-167.4, full-support PaCO2 38.4-41.0; conservation median 0.003 at 120 min (max 0.052); distinctness 25 of 25 (Pilot A v2.2), 4,971 of 5,000; round trip FiO2 read back 0.300000 in all 5,000, age 18-65, BMI 16.0-30.0 (profile and entry-severity reproduction 5,000 of 5,000 read from check_full); bookkeeping: patient_fio2 = read-back = 0.3, label equals the ELSO rule on the 120-min reading in all; screens demographics 0.969, entry severity 0.968; oracle 1.000 (CV 0.9997); errors 0 of 5,000; manifest CSV, generator and driver hashes match; replay 4 patients, max 2.5e-7, labels identical (v22_claim_diff.json N.N14_c1_values.v22, provenance, read_only_evidence).",
+   "verdict": "FILL (every check passes except the small gas-off threshold miss)",
+   "proposed_wording": "Direction: 100.0%. Range: PaO2 59.7 to 167.4 mmHg; full-support PaCO2 38.4 to 41.0 mmHg. Conservation: median 0.003 mmHg at 120 min (maximum 0.052). Distinctness: 25 of 25 (pilot); 4,971 of 5,000. Round trip: FiO2 0.30 read back in every patient; profiles reproduce from seeds. Bookkeeping: FiO2 recorded equals FiO2 delivered. Screens: demographics 0.969; entry severity 0.968. Oracle: 1.000. Errors: 0 of 5,000. Manifest: all hashes match. Replay: at most 2.5 x 10^-7; 4 of 4 labels identical."
+  },
+  {
+   "where": "05 Statistical screens (l.35-36): oracle ceiling",
+   "v2_claim": "The oracle ceiling, the AUC against unperturbed labels, bounds what any model can show.",
+   "v22_evidence": "Unperturbed CV AUC 1.000 (0.9997); under flips at rho 0.04 the perfect-ranker bound is 0.926 and the deployed model's 20-seed CV AUC is 0.926 (v22_claim_diff.json N.N1_flip_ceiling.v22).",
+   "verdict": "HOLDS; extend with the bound under label flips",
+   "proposed_wording": "The oracle ceiling, the AUC against unperturbed labels, bounds what any model can show; under independent label flips the bound is (a + b)/2 (0.926 at rho = 0.04 in v2.2), and the deployed model reaches it."
+  },
+  {
+   "where": "06 Protocol (l.23-25); 08 Construction choices (l.49-52); FACTS.md s0 (l.50-51): 'only the PaO2 part of the label binds'",
+   "v2_claim": "In v2, pH stayed within 7.387-7.436 and RR within 9.1-24.0/min at every step, so only the PaO2 part of the label ever bound.",
+   "v22_evidence": "13 protocol steps: pH 7.372-7.431, RR 9.55-23.44 (same range including baseline and final); 0 readings with pH < 7.25 or RR > 28; closest approach 0.122 pH units above 7.25 and 4.56/min below 28; label equals the PaO2 >= 70 rule alone in all 5,000; no failure at readiness, FdO2 wean or sweep steps (E1). v2 correction: RR max over protocol steps 22.56; 24.0 occurs only at baseline and final (v22_claim_diff.json N.N14_c1_values).",
+   "verdict": "HOLDS (correct the v2 RR range)",
+   "proposed_wording": "In v2.2, pH stays within 7.372 to 7.431 and RR within 9.6 to 23.4/min at every protocol step (v2: 7.387 to 7.436 and 9.1 to 22.6/min), so only the PaO2 part of the label ever binds; the closest approaches are 0.12 pH units above 7.25 and 4.6/min below 28."
+  },
+  {
+   "where": "Room-air statements: 06 Table IV 'Native lung gas' row (l.64); 06 Protocol (l.13-14); 08 Engine and device model (l.22); FACTS.md s5 bookkeeping v2 cell 'room air recorded'",
+   "v2_claim": "Native lung gas: room air, FiO2 0.21 (modeling choice); the simulated patient breathes room air spontaneously; FdO2 weaned to room-air concentration.",
+   "v22_evidence": "patient_fio2 = 0.3 in all 5,000; delivered ambient O2 fraction read back 0.300000 (min = max). Paired pilots (same 200 seeds, FiO2 the only change): off-sweep PaO2 higher in every patient (median +19.35 mmHg, range +7.09 to +45.34), 52 fail -> wean, 0 wean -> fail, success 0.435 -> 0.695; off-sweep PaCO2 +1.42 mmHg (v22_claim_diff.json N.N14_c1_values.v22, N.N15_pilot_pairs.v21_vs_v22_fio2_only).",
+   "verdict": "CHANGES (every statement that the patient breathes room air; FdO2 0.21 of the sweep gas is still air)",
+   "proposed_wording": "Table IV row: Patient gas | Supplemental O2, FiO2 0.30, whole protocol, as the engine's ambient O2 fraction (read back 0.300 in every patient; no device model) | n/a | T5 non-intubated readiness example (FiO2 <= 0.3 on high-flow nasal cannula), upper bound; using it through the off-sweep challenge is our reading; chosen after the room-air pilot. Section VI-A: the generator weans the oxygenator gas fraction (FdO2) to 0.21 while the patient breathes FiO2 0.30. Limitations: The simulated patient has no ventilator and breathes spontaneously on supplemental O2 at FiO2 0.30, modelled as an exact ambient O2 fraction."
+  },
+  {
+   "where": "06 Patients (l.108-113): entry severity by construction",
+   "v2_claim": "Entry severity depends on demographics by construction; demographics-only results partly reflect this construction and are not evidence about patients.",
+   "v22_evidence": "CV R^2 of entry severity from the 8 demographics 0.857 (v2 0.863); the slow-class retirement -0.18 is clipped to 0, so all 988 slow-class patients enter at their initial severity (v2: 38.9%); fast class always weans (max entry severity 0.293); success slow/medium/fast 0.485/0.677/1.000 (v2 0.249/0.844/1.000) (v22_claim_diff.json N.N5_construction).",
+   "verdict": "HOLDS and STRENGTHENS ('partly' understates it)",
+   "proposed_wording": "Entry severity depends on demographics by construction: the eight demographics explain 86% of its variance under cross-validation, every fast-class patient weans, and in v2.2 slow-class patients enter at their full initial severity. Demographics-only results therefore largely reflect this construction and are not evidence about patients."
+  },
+  {
+   "where": "06 Calibration (l.117-139)",
+   "v2_claim": "Default spacing would have given 93.2% (v2); outcome model OLS on Pilot A v2 (n = 125; R^2 0.932; rule 93.6%) is the only approximation; v2 offset -0.235; rehearsal 81.0/82.0; full 79.0/80.0; rule matched 96%.",
+   "v22_evidence": "Default spacing would give 97.7% (stratified model). Outcome model: COPD-stratified OLS with a fibrosis x severity term on Pilot A v2.2 + A2 (n = 300), CV rule accuracy 0.970. Offset -0.43: f = 0.37 / 0.12 / -0.18 (slow clipped to 0). Predicted 0.789 (rule 0.791), observed 0.7924; rehearsal predicted 0.786, observed 0.780; agreement with individual labels 96.8%; off-sweep PaO2 residual -0.45 +/- 2.12 mmHg (v22_claim_diff.json read_only_evidence.calibration, read_only_evidence.check_full).",
+   "verdict": "CHANGES (numbers, model and pilots); disclose the post-pilot refinements and the clipped value",
+   "proposed_wording": "For v2.2 the outcome model is stratified by COPD and includes a fibrosis x severity term, fitted on Pilot A and a finer pilot at severities 0.26 to 0.29 (n = 300; cross-validated rule accuracy 0.970); both refinements were made after the room-air pilot. The default spacing would have given 97.7% success. The fitted offset is -0.43 (f = 0.37 / 0.12 / -0.18; the slow-class value is clipped to 0, so these patients enter at their initial severity). Predicted success was 78.9% and observed 79.2% (rehearsal: 78.6% and 78.0%), and the rule matches 96.8% of individual labels."
+  },
+  {
+   "where": "06 Provenance (l.146-150); Table V replay row (l.179); 05 Table II replay cell (l.94)",
+   "v2_claim": "Cross-platform determinism was tested on v2 (3.4e-7, 8/8 labels identical); v2.1 TBD.",
+   "v22_evidence": "v2.2 replay: 4 patients (two nearest the threshold), max absolute difference 2.48e-7 across 572 numeric columns, labels identical; VV_3256 and VV_4217 fail with off-sweep PaO2 69.9952 and 69.9967 mmHg (v22_claim_diff.json read_only_evidence.replay, read from v22_replay_check.json).",
+   "verdict": "FILL (holds)",
+   "proposed_wording": "For v2.2, Pulse on Apple-silicon macOS reproduced 4 Linux/x86 rows, including the two patients closest to the threshold, to within 2.5 x 10^-7 in all 572 numeric columns, with identical labels; those two patients fail by less than 0.005 mmHg on both platforms."
+  },
+  {
+   "where": "08 Engine and device model (l.23-25): direction test rests on a small effect",
+   "v2_claim": "The CO2 response to sweep withdrawal is small (v2 median +0.32 mmHg), so the direction test rests on a small effect.",
+   "v22_evidence": "Median +0.43 mmHg (IQR 0.36-0.50), 0.17 of the lambda-1 PaCO2 error SD used in E4 (2.55 mmHg); sweep deltas alone: AUC 0.999 noise-free, 0.514 at lambda 1 (v22_claim_diff.json N.N7_near_threshold.v22, N.N4_noise).",
+   "verdict": "HOLDS (strengthen the caveat)",
+   "proposed_wording": "The CO2 response to sweep withdrawal is small (median +0.43 mmHg at the first sweep step in v2.2; +0.32 in v2), about a sixth of the PaCO2 measurement error used in Section VII, so the direction test rests on an effect that only noise-free simulation can see."
+  },
+  {
+   "where": "08 Determinism (l.27-33)",
+   "v2_claim": "Each label is a deterministic function of the sampled inputs; with no irreducible noise an unperturbed AUC describes the generator (v2.1 oracle ceiling: TBD).",
+   "v22_evidence": "Unperturbed CV AUC 1.000 (0.9997); one PaO2 cut-off reproduces 98.4% of labels; 236 patients (4.7%) end within 1 mmHg of 70 and 2 within 0.01 mmHg; the two near-threshold replay patients fail by < 0.005 mmHg on both platforms (v22_claim_diff.json N.N7_near_threshold.v22, N.N6_single_variables.v22, read_only_evidence.replay).",
+   "verdict": "HOLDS",
+   "proposed_wording": "(v2.2 oracle ceiling: 1.000.) Labels can hinge on hundredths of a mmHg: 4.7% of patients end within 1 mmHg of 70 mmHg, and two replayed patients fail by less than 0.005 mmHg on both platforms."
+  },
+  {
+   "where": "08 Construction choices (l.47-49): reserve as independent flips",
+   "v2_claim": "Reserve is modeled as independent label flips; if real unobserved reserve correlates with the observed state, our rho analysis does not capture that.",
+   "v22_evidence": "Perturbed AUC = 0.5 + k(AUC_0 - 0.5) with k = 0.852 at rho 0.04 (v2 0.847); observed E2/E7 values lie within 0.005 of this prediction. Labels carry no measurement error: the E4 PaO2 error model applied to the label reading would flip 11.4% of labels at lambda 1, 6.5% at 0.5, 3.3% at 0.25 (v2: 15.2%, 8.3%, 4.2%) (v22_claim_diff.json N.N1_flip_ceiling, N.N7_near_threshold).",
+   "verdict": "HOLDS and STRENGTHENS (state the arithmetic and the label-noise asymmetry)",
+   "proposed_wording": "Reserve is modelled as independent label flips. This makes the rho analysis arithmetic: the AUC against perturbed labels is 0.5 + k(AUC_0 - 0.5), with k fixed by rho and the success rate (0.852 at rho = 0.04), so it carries no information about the model beyond its unperturbed AUC, and if real reserve correlates with the observed state the analysis does not capture that. Labels are also read without measurement error while features are noised: the PaO2 error model of Section VII, applied to the label reading, would flip 11.4% of labels at lambda = 1 and 3.3% at lambda = 0.25."
+  },
+  {
+   "where": "FLAG (hostile reviewer): any v2 vs v2.2 held-out comparison (E5, E6, E8; Fig. reliability)",
+   "v2_claim": "(implicit) the v2.2 headline AUC (0.951) improves on v2 (0.938).",
+   "v22_evidence": "The stratified split depends on the labels: the v2 and v2.2 held-out sets share 203 of 1,000 patients. Seed 3010 flips 35 v2 and 29 v2.2 held-out labels; perfect-ranker held-out AUC 0.937 and 0.947; over 20 seeds LR minus perfect ranker averages -0.002 (range -0.014 to +0.008), and Spearman(flipped held-out labels, held-out AUC) = -0.51 (v22_claim_diff.json N.N8_paired_labels, N.N2_seed3010).",
+   "verdict": "FLAG",
+   "proposed_wording": "Do not compare held-out values between v2 and v2.2: the two held-out sets share only 203 of 1,000 patients, and the AUC difference (0.938 to 0.951) matches the difference in flipped held-out labels (35 to 29; perfect-ranker AUC 0.937 to 0.947)."
+  },
+  {
+   "where": "FLAG (hostile reviewer): label definition near 70 mmHg (06 Calibration; 08 Determinism)",
+   "v2_claim": "(not stated)",
+   "v22_evidence": "Pilot A v2.2 without COPD: mean off-sweep PaO2 69.5 / 69.1 / 68.3 mmHg at severity 0.30 / 0.35 / 0.40 with success 0.44 / 0.39 / 0; with COPD 64.4 / 64.2 / 63.8, success 0. Full data: 432 patients (8.6%) within 2 mmHg of 70, 236 (4.7%) within 1 mmHg (v22_claim_diff.json N.N10_pilot_ols.pilot_A_v22.per_severity, N.N7_near_threshold.v22).",
+   "verdict": "FLAG",
+   "proposed_wording": "Above entry severity 0.30 the off-sweep PaO2 of patients without COPD plateaus just below 70 mmHg (means 69.5, 69.1 and 68.3 mmHg at 0.30, 0.35 and 0.40 in Pilot A), so their labels are decided by sub-mmHg covariate effects; 8.6% of the 5,000 patients end within 2 mmHg of the threshold."
+  },
+  {
+   "where": "FLAG (hostile reviewer): post hoc choices and a failed acceptance check (06 Calibration and Provenance; 08)",
+   "v2_claim": "(not stated)",
+   "v22_evidence": "FiO2 0.30 was chosen after the v2.1 room-air pilot (FACTS.md s2); the fibrosis x severity term was added after Pilot A; check_full: 1 of 19 acceptance checks failed (gas-off <= 0.05 mmHg; max 0.0519 in 3 patients) and was judged benign; the slow-class retirement -0.18 is clipped to 0 for all 988 slow patients (v22_claim_diff.json read_only_evidence.check_full, N.N5_construction.v22).",
+   "verdict": "FLAG",
+   "proposed_wording": "In Section VI we disclose that the patient FiO2 (0.30) and the outcome model's fibrosis x severity term were chosen after the pilots, that the calibrated slow-class retirement fraction falls below its range and is clipped to 0, and that one of the 19 acceptance checks of the final dataset failed by a small margin (gas-off deviation 0.052 against a 0.05 mmHg threshold, 3 patients) and was accepted."
+  },
+  {
+   "where": "FLAG (hostile reviewer): heart rate as an engine readout of injury (E6 coefficients; single variables)",
+   "v2_claim": "(not stated)",
+   "v22_evidence": "Full-support HR univariate AUC 0.998; Spearman(full-support HR, entry severity) 0.92; median full-support HR 114.4 (fail) vs 68.5 bpm (wean); HR before and at the first sweep step carry the two largest coefficients (v22_claim_diff.json N.N6_single_variables.v22; experiments/v22/e6_coefficients.csv).",
+   "verdict": "FLAG",
+   "proposed_wording": "In Pulse, heart rate is a near-deterministic readout of lung injury (Spearman 0.92 with entry severity; full-support heart rate alone has AUC 0.998), so the model can predict weaning from heart rate; this is an engine property, not evidence about patients."
+  },
+  {
+   "where": "Unaffected: 04 F1/F2/F3 mechanisms, symptoms, why metrics missed them, controlled demonstration (l.79-188); bookkeeping table (l.239-276); residual F2 v2 quantification (l.201-223); 05 principle and check families (l.3-45); 08 in silico only, device-model choices, population limits, scope, application, v1 provenance; FACTS.md s7 setup (29 features, PaO2 included) and E3 anchors",
+   "v2_claim": "v1 and v2 facts (e.g. v1 PaCO2 fell in 99.4%; v2 outlet exceeded venous PO2 by 7.2 mmHg in all 5,000; 8-patient replay +5.1 mmHg, 3 of 8 flips; controlled demonstration under v2 actuation).",
+   "v22_evidence": "Not affected by v2.2; where re-checked they reproduce: v1 cohort 3,957, PaCO2 rise 25 of 3,957, PaO2 > 700 in 2,239; v2 gap at 120 min median 7.169, positive in all 5,000; v2 E3/E5/E6 values 81 of 81 (v22_claim_diff.json checks, N.v1_cohort_figure_values). PaO2 stays physiological in v2.2 (59.7-167.4), so keeping it as a feature remains justified.",
+   "verdict": "HOLDS (unaffected)",
+   "proposed_wording": "Keep as written, labelled as v1 or v2 results; for the controlled demonstration add (v2 generator, room air)."
+  }
+ ]
+}

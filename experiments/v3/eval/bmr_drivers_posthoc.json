@@ -1,0 +1,199 @@
+{
+ "patients": 4950,
+ "auc": {
+  "spontaneous": {
+   "entry_severity": {
+    "auc": 0.9765967619739825,
+    "direction": "higher fails"
+   },
+   "age": {
+    "auc": 0.5589167364738346,
+    "direction": "higher weans"
+   },
+   "pbw": {
+    "auc": 0.5239056186557602,
+    "direction": "higher fails"
+   },
+   "bmi": {
+    "auc": 0.5699768096481719,
+    "direction": "higher fails"
+   },
+   "weight_over_pbw": {
+    "auc": 0.5654607735044841,
+    "direction": "higher fails"
+   },
+   "weight": {
+    "auc": 0.5836896835271509,
+    "direction": "higher fails"
+   },
+   "height": {
+    "auc": 0.534195374864492,
+    "direction": "higher fails"
+   },
+   "sex": {
+    "auc": 0.5208751663053118,
+    "direction": "higher weans"
+   },
+   "has_copd": {
+    "auc": 0.5797711146151571,
+    "direction": "higher weans"
+   },
+   "has_pulmonary_fibrosis": {
+    "auc": 0.828947287375579,
+    "direction": "higher fails"
+   }
+  },
+  "fixed pressure": {
+   "entry_severity": {
+    "auc": 0.6821115729775917,
+    "direction": "higher fails"
+   },
+   "age": {
+    "auc": 0.5400713777298697,
+    "direction": "higher weans"
+   },
+   "pbw": {
+    "auc": 0.9168050163958312,
+    "direction": "higher fails"
+   },
+   "bmi": {
+    "auc": 0.5771809825300014,
+    "direction": "higher fails"
+   },
+   "weight_over_pbw": {
+    "auc": 0.5681723585053599,
+    "direction": "higher weans"
+   },
+   "weight": {
+    "auc": 0.8380355612298972,
+    "direction": "higher fails"
+   },
+   "height": {
+    "auc": 0.8951142135921526,
+    "direction": "higher fails"
+   },
+   "sex": {
+    "auc": 0.8411021906728156,
+    "direction": "higher fails"
+   },
+   "has_copd": {
+    "auc": 0.6067525900217638,
+    "direction": "higher fails"
+   },
+   "has_pulmonary_fibrosis": {
+    "auc": 0.5428432982475031,
+    "direction": "higher fails"
+   }
+  },
+  "pressure per patient": {
+   "entry_severity": {
+    "auc": 0.6107038547148117,
+    "direction": "higher fails"
+   },
+   "age": {
+    "auc": 0.7048137456155532,
+    "direction": "higher weans"
+   },
+   "pbw": {
+    "auc": 0.512309436134867,
+    "direction": "higher weans"
+   },
+   "bmi": {
+    "auc": 0.8932437538232719,
+    "direction": "higher fails"
+   },
+   "weight_over_pbw": {
+    "auc": 0.8295589679179296,
+    "direction": "higher fails"
+   },
+   "weight": {
+    "auc": 0.7818493540919504,
+    "direction": "higher fails"
+   },
+   "height": {
+    "auc": 0.5485709744909586,
+    "direction": "higher weans"
+   },
+   "sex": {
+    "auc": 0.6164377986864223,
+    "direction": "higher fails"
+   },
+   "has_copd": {
+    "auc": 0.5390899027925092,
+    "direction": "higher fails"
+   },
+   "has_pulmonary_fibrosis": {
+    "auc": 0.527154226289717,
+    "direction": "higher fails"
+   }
+  },
+  "metabolic rate from PBW": {
+   "entry_severity": {
+    "auc": 0.7353402702068949,
+    "direction": "higher fails"
+   },
+   "age": {
+    "auc": 0.9220924197819809,
+    "direction": "higher weans"
+   },
+   "pbw": {
+    "auc": 0.6464506033924223,
+    "direction": "higher fails"
+   },
+   "bmi": {
+    "auc": 0.6493722696201167,
+    "direction": "higher fails"
+   },
+   "weight_over_pbw": {
+    "auc": 0.5494988492257973,
+    "direction": "higher fails"
+   },
+   "weight": {
+    "auc": 0.6918803461546583,
+    "direction": "higher fails"
+   },
+   "height": {
+    "auc": 0.598562060124757,
+    "direction": "higher fails"
+   },
+   "sex": {
+    "auc": 0.7526380012202318,
+    "direction": "higher fails"
+   },
+   "has_copd": {
+    "auc": 0.5872065692481572,
+    "direction": "higher fails"
+   },
+   "has_pulmonary_fibrosis": {
+    "auc": 0.617587341594903,
+    "direction": "higher fails"
+   }
+  }
+ },
+ "run_c_success_by_age": {
+  "18-30": {
+   "n": 1299,
+   "success": 0.8568129330254042
+  },
+  "31-40": {
+   "n": 1078,
+   "success": 0.9972170686456401
+  },
+  "41-50": {
+   "n": 1037,
+   "success": 1.0
+  },
+  "51-60": {
+   "n": 1000,
+   "success": 1.0
+  },
+  "61-65": {
+   "n": 536,
+   "success": 1.0
+  }
+ },
+ "run_c_auc_set_metabolic_rate": {
+  "auc": 0.8047945776364176,
+  "direction": "higher fails"
+ }
+}

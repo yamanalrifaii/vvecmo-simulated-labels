@@ -1,0 +1,68 @@
+{
+ "fixed pressure": {
+  "n": 4973,
+  "severity_minus_pbw": {
+   "auc_a": 0.6825861050445742,
+   "auc_b": 0.9172638414008331,
+   "diff": -0.23467773635625888,
+   "se": 0.009476457962787774,
+   "ci95": [
+    -0.2532515939633229,
+    -0.21610387874919484
+   ],
+   "p": 2.1753376348453125e-135
+  }
+ },
+ "per-patient pressure": {
+  "n": 4973,
+  "severity_minus_pbw": {
+   "auc_a": 0.6103447492915689,
+   "auc_b": 0.5108454574043729,
+   "diff": 0.09949929188719597,
+   "se": 0.01284735717851745,
+   "ci95": [
+    0.07431847181730178,
+    0.12468011195709017
+   ],
+   "p": 9.578637726366965e-15
+  }
+ },
+ "holm_section_vi": [
+  {
+   "test": "E5 seed 3010, random forest vs logistic regression (per-patient pressure)",
+   "p_stored": 0.001,
+   "p_holm": 0.005,
+   "significant_after_holm": true
+  },
+  {
+   "test": "E8 full support vs first sweep step, spontaneous (medians)",
+   "p_stored": 0.03,
+   "p_holm": 0.069,
+   "significant_after_holm": false
+  },
+  {
+   "test": "E8 same, fixed pressure (medians)",
+   "p_stored": 0.002,
+   "p_holm": 0.008,
+   "significant_after_holm": true
+  },
+  {
+   "test": "E8 same, fixed pressure (single samples)",
+   "p_stored": 0.698,
+   "p_holm": 0.698,
+   "significant_after_holm": false
+  },
+  {
+   "test": "E8 same, per-patient pressure (medians)",
+   "p_stored": 0.0,
+   "p_holm": 0.003,
+   "significant_after_holm": true
+  },
+  {
+   "test": "E8 same, per-patient pressure (single samples)",
+   "p_stored": 0.023,
+   "p_holm": 0.069,
+   "significant_after_holm": false
+  }
+ ]
+}

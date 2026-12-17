@@ -1,0 +1,114 @@
+{
+ "dataset": "pilot_ext_v3.csv",
+ "config": {
+  "generator_sha256": "32ccde6d342b1ceeeb24bb23efaeba687241658ab75458067d6ed56381d65c37",
+  "profile_code_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+  "driver_sha256": "a803146d2317ac8c5689dd5d4507f1908d2a32c0d82b3197fedf77fc43b53762",
+  "local_patch_sha256": "6ec26abace099804a389502ae6ddbce55294d2e324939b7cc98ceb1e1add3150",
+  "v3_defaults": {
+   "pulse_release": "REL_4_4_0",
+   "pulse_commit": "5e29e5b13710a08cec90874be7d36ecb192ebcda",
+   "blood_flow_L_min": 4.0,
+   "sweep_full_L_min": 4.0,
+   "fdo2_steps": [
+    0.8,
+    0.6,
+    0.4,
+    0.21
+   ],
+   "sweep_steps_L_min": [
+    3.0,
+    2.0,
+    1.0
+   ],
+   "step_min": 5.0,
+   "sweep_step_min": 10.0,
+   "offsweep_min": 125,
+   "offsweep_readings_min": [
+    5,
+    20,
+    35,
+    65,
+    125
+   ],
+   "log_s": 30,
+   "sustain_n": 3,
+   "med_n": 5,
+   "label_rule_version": "v3.1-sustained",
+   "settle_s": 600,
+   "stabilize_s": 120,
+   "baseline_s": 120,
+   "ecmo_inlet": "InferiorVenaCava",
+   "ecmo_outlet": "RightAtrium",
+   "dl_o2_mL_min_mmHg": 0.53,
+   "dl_co2_mL_min_mmHg": 14.0,
+   "oxygenator_liquid_mL": 250,
+   "supply_pressure_mmHg": 0.0,
+   "spontaneous_fio2": 0.3,
+   "vent_fio2": 0.6,
+   "vent_peep_cmH2O": 10.0,
+   "vent_pip_cmH2O": 20.0,
+   "vent_backup_rr": 10.0,
+   "vent_ti_s": 1.0,
+   "vent_slope_s": 0.1,
+   "copd_bronchitis": 0.2,
+   "copd_emphysema": 0.3,
+   "fibrosis": 0.2
+  },
+  "seed": 20261010,
+  "start": 200,
+  "severity_grid": [
+   0.45,
+   0.5
+  ],
+  "entry_retire": null,
+  "arms": [
+   "spontaneous"
+  ]
+ },
+ "args": {
+  "arm": "spontaneous",
+  "seed": 20261010,
+  "n": 50,
+  "start": 200,
+  "severity_grid": "0.45,0.50",
+  "entry_retire": null,
+  "out": "/Users/yamanalrifai/ecmo-weaning-system/data/v3/pilot_ext_v3.csv",
+  "timeseries_dir": "/Users/yamanalrifai/ecmo-weaning-system/data/v3/pilot_ext_v3_ts",
+  "logs_dir": "/Users/yamanalrifai/ecmo-weaning-system/data/v3/pilot_ext_v3_logs",
+  "workers": 8,
+  "pulse_root": "/Users/yamanalrifai/pulse-install-4.4.0",
+  "resume": false,
+  "grid": [
+   0.45,
+   0.5
+  ],
+  "retire": null,
+  "arms": [
+   "spontaneous"
+  ]
+ },
+ "host": "Yamans-MacBook-Pro-2.local",
+ "platform": "macOS-15.5-arm64-arm-64bit",
+ "cpu_count": 10,
+ "workers": 8,
+ "seed_rule": "patient i (0-based, global) uses random.seed(seed+i) and np.random.seed(seed+i)",
+ "started": "2026-10-25T00:29:22",
+ "sessions": [
+  {
+   "started": "2026-10-25T00:29:22",
+   "rows_already_done": 0,
+   "workers": 8,
+   "finished": "2026-10-25T01:38:22",
+   "wall_s": 4139.8,
+   "rows_written": 50,
+   "errors": 0
+  }
+ ],
+ "finished": "2026-10-25T01:38:22",
+ "wall_s": 4139.8,
+ "rows_written": 50,
+ "errors": 0,
+ "errors_file": null,
+ "output_sha256": "69347ddfca995590c32c5a747f7709e8e6fff601c7b4b637d42746afa1a7efb1"
+}

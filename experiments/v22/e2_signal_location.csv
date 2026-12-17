@@ -1,0 +1,7 @@
+feature_set,n_features,auc_rho0,auc_rho004_mean,auc_rho004_sd
+Demographics only,8,0.969,0.902,0.005
+"Full-support vitals (flow 4.0, sweep 4 L/min, FdO2 1.0)",7,0.999,0.926,0.005
+After FdO2 wean to 0.21 (full sweep),7,1.0,0.926,0.005
+Values at first sweep step (3 L/min),7,1.0,0.926,0.005
+Sweep-step response deltas only,7,0.999,0.921,0.006
+Deployed set (29),29,1.0,0.926,0.005

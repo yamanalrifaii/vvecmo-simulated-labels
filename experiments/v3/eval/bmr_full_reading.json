@@ -1,0 +1,121 @@
+{
+ "population": {
+  "rows_this_run": 4971,
+  "initialised_in_all_earlier_arms": 4973,
+  "analysed": 4950,
+  "only_this_run": [
+   "VV_0174",
+   "VV_0511",
+   "VV_0590",
+   "VV_0909",
+   "VV_1802",
+   "VV_1829",
+   "VV_1873",
+   "VV_2083",
+   "VV_2475",
+   "VV_2495",
+   "VV_2531",
+   "VV_3061",
+   "VV_3347",
+   "VV_3581",
+   "VV_3674",
+   "VV_3713",
+   "VV_3816",
+   "VV_4025",
+   "VV_4091",
+   "VV_4275",
+   "VV_4660"
+  ],
+  "only_earlier_arms": [
+   "VV_0056",
+   "VV_0243",
+   "VV_0397",
+   "VV_0832",
+   "VV_0945",
+   "VV_1174",
+   "VV_1232",
+   "VV_1346",
+   "VV_1478",
+   "VV_1539",
+   "VV_1606",
+   "VV_2529",
+   "VV_2716",
+   "VV_2837",
+   "VV_3325",
+   "VV_3389",
+   "VV_3590",
+   "VV_3673",
+   "VV_3774",
+   "VV_3780",
+   "VV_4167",
+   "VV_4224",
+   "VV_4268"
+  ]
+ },
+ "q_a": {
+  "auc_bmi": 0.6493722696201167,
+  "direction_bmi": "higher fails",
+  "auc_bmi_comparator": 0.8932437538232719,
+  "diff_comparator_minus_this": 0.2438714842031552,
+  "bootstrap_ci95": [
+   0.20700450663252806,
+   0.2812039484057135
+  ],
+  "bootstrap_resamples": 2000
+ },
+ "q_b": {
+  "auc_entry_severity": 0.7353402702068949,
+  "auc_bmi": 0.6493722696201167,
+  "delong_p": 0.0008209059243498878
+ },
+ "reading": {
+  "q_a": "M1: BMI AUC 0.649 <= 0.65 and the drop from 0.893 is significant: the weight-for-height effect comes from the metabolic rate computed from actual weight",
+  "q_b": "S1: entry severity 0.735 > BMI 0.649 (p 0.00082): the label tracks lung injury more than weight for height"
+ },
+ "descriptive": {
+  "n": 4950,
+  "success": 0.9618181818181818,
+  "failures": 189,
+  "first_criteria": {
+   "RR > 28": 189
+  },
+  "success_by_entry_severity": {
+   "[0.0, 0.15)": 1.0,
+   "[0.15, 0.2)": 0.996265172735761,
+   "[0.2, 0.25)": 0.9687255668491008,
+   "[0.25, 0.3)": 0.9324796274738067,
+   "[0.3, 0.35)": 0.925035360678925,
+   "[0.35, 0.4)": 0.9220183486238532
+  },
+  "auc_pbw": 0.6464506033924223,
+  "auc_weight_over_pbw": 0.5494988492257973,
+  "comparator": {
+   "success": 0.7438383838383839,
+   "failures": 1268,
+   "auc_entry_severity": 0.6107038547148117
+  },
+  "labels_vs_comparator": {
+   "changed": 1137,
+   "fail_to_wean": 1108,
+   "wean_to_fail": 29
+  },
+  "bmr_readback_ratio": {
+   "min": 1.0,
+   "max": 1.0
+  },
+  "vt_ratio": {
+   "min": 0.9911173211683012,
+   "median": 1.0131940274732623,
+   "max": 1.052660154604573,
+   "share_within_10pct": 1.0
+  },
+  "readbacks_ok": 4950,
+  "copd_coef": {
+   "coef": -0.496819175240275,
+   "ci95": [
+    -0.8043888640236057,
+    -0.18924948645694445
+   ]
+  }
+ }
+}

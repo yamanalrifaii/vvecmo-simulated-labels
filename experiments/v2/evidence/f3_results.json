@@ -1,0 +1,713 @@
+{
+  "A_pilot_grid_file_based": {
+    "n": 200,
+    "n_per_severity": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "severities": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "n_distinct_sex_per_severity": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "success_rate_per_severity": {
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.15": 1.0,
+      "0.2": 1.0,
+      "0.25": 1.0,
+      "0.3": 0.0,
+      "0.35": 0.0,
+      "0.4": 0.0
+    },
+    "distinct_counts_per_severity": {
+      "nd_bf_4_0L_hr": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_bf_4_0L_paco2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_bf_4_0L_map": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_fdo2_21pct_pao2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_fdo2_21pct_rr": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_sg_75pct_paco2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_sg_75pct_rr": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_sg_0pct_pao2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_trial_120min_pao2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_trial_120min_hr": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_final_pao2": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "nd_full_vital_vector": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "all_distinct_counts_equal_n_sex": true,
+    "pulse_patient_model_column": false,
+    "max_within_cell_sd": {
+      "bf_4_0L_hr": 0.0,
+      "bf_4_0L_paco2": 0.0,
+      "bf_4_0L_map": 0.0,
+      "fdo2_21pct_pao2": 0.0,
+      "fdo2_21pct_rr": 0.0,
+      "sg_75pct_paco2": 0.0,
+      "sg_75pct_rr": 0.0,
+      "sg_0pct_pao2": 0.0,
+      "trial_120min_pao2": 0.0,
+      "trial_120min_hr": 0.0,
+      "final_pao2": 0.0
+    },
+    "cv_auc_lr_deployed_rho0": 1.0,
+    "n_features_deployed": 29,
+    "cv_auc_lr_demographics_only": 0.5476,
+    "cv_auc_lr_vitals_only": 1.0,
+    "n_success": 125
+  },
+  "B_pilot_grid_v2_profile_based": {
+    "n": 200,
+    "severities": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "pulse_patient_model_values": {
+      "profile": 200
+    },
+    "n_copd_condition": 60,
+    "n_fibrosis_condition": 31,
+    "success_rate_per_severity": {
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.15": 1.0,
+      "0.2": 1.0,
+      "0.25": 0.88,
+      "0.3": 0.0,
+      "0.35": 0.0,
+      "0.4": 0.0
+    },
+    "distinct_counts_per_severity": {
+      "nd_bf_4_0L_hr": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_bf_4_0L_paco2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_bf_4_0L_map": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_fdo2_21pct_pao2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_fdo2_21pct_rr": [
+        21,
+        20,
+        15,
+        10,
+        9,
+        13,
+        16,
+        13
+      ],
+      "nd_sg_75pct_paco2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_sg_75pct_rr": [
+        19,
+        16,
+        14,
+        8,
+        8,
+        15,
+        16,
+        20
+      ],
+      "nd_sg_0pct_pao2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_trial_120min_pao2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_trial_120min_hr": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_final_pao2": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "nd_full_vital_vector": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "trial_120min_pao2_spread": [
+      {
+        "entry_severity": 0.05,
+        "n": 25,
+        "min": 74.43,
+        "median": 91.62,
+        "max": 94.33,
+        "range": 19.89,
+        "success_rate": 1.0
+      },
+      {
+        "entry_severity": 0.1,
+        "n": 25,
+        "min": 73.91,
+        "median": 88.85,
+        "max": 92.55,
+        "range": 18.64,
+        "success_rate": 1.0
+      },
+      {
+        "entry_severity": 0.15,
+        "n": 25,
+        "min": 70.52,
+        "median": 84.78,
+        "max": 87.38,
+        "range": 16.86,
+        "success_rate": 1.0
+      },
+      {
+        "entry_severity": 0.2,
+        "n": 25,
+        "min": 72.27,
+        "median": 80.27,
+        "max": 82.32,
+        "range": 10.05,
+        "success_rate": 1.0
+      },
+      {
+        "entry_severity": 0.25,
+        "n": 25,
+        "min": 69.29,
+        "median": 72.87,
+        "max": 75.7,
+        "range": 6.41,
+        "success_rate": 0.88
+      },
+      {
+        "entry_severity": 0.3,
+        "n": 25,
+        "min": 59.27,
+        "median": 64.25,
+        "max": 68.1,
+        "range": 8.83,
+        "success_rate": 0.0
+      },
+      {
+        "entry_severity": 0.35,
+        "n": 25,
+        "min": 60.89,
+        "median": 63.6,
+        "max": 67.71,
+        "range": 6.82,
+        "success_rate": 0.0
+      },
+      {
+        "entry_severity": 0.4,
+        "n": 25,
+        "min": 59.28,
+        "median": 62.18,
+        "max": 64.37,
+        "range": 5.09,
+        "success_rate": 0.0
+      }
+    ],
+    "file_based_trial_120min_pao2_range_per_severity": {
+      "0.05": 1.45,
+      "0.1": 1.53,
+      "0.15": 1.45,
+      "0.2": 1.33,
+      "0.25": 1.04,
+      "0.3": 1.17,
+      "0.35": 0.75,
+      "0.4": 0.38
+    },
+    "ols_trial120_pao2": {
+      "n": 125,
+      "severities": [
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35
+      ],
+      "r2": 0.9317,
+      "adj_r2": 0.9283,
+      "resid_sd_mmHg": 2.199,
+      "coef": {
+        "intercept": {
+          "beta": 103.481,
+          "se": 1.6837,
+          "p": 1.8616409828393933e-91
+        },
+        "entry_severity_override": {
+          "beta": -102.7535,
+          "se": 2.8763,
+          "p": 4.067783159908267e-65
+        },
+        "sex": {
+          "beta": -0.3345,
+          "se": 0.4122,
+          "p": 0.4187423223109623
+        },
+        "age": {
+          "beta": 0.0589,
+          "se": 0.0144,
+          "p": 7.516721850983653e-05
+        },
+        "bmi": {
+          "beta": -0.2407,
+          "se": 0.0612,
+          "p": 0.00014021866363101904
+        },
+        "pulse_copd_condition": {
+          "beta": -5.0461,
+          "se": 0.4412,
+          "p": 7.664348021500239e-21
+        },
+        "pulse_fibrosis_condition": {
+          "beta": -2.7216,
+          "se": 0.5099,
+          "p": 4.6219752498112696e-07
+        }
+      },
+      "units": "severity per 1.0 (multiply by 0.05 for one grid step); sex 1=male (pilot coding); age per yr; BMI per kg/m^2",
+      "sex_coding_check": {
+        "0": 65.2,
+        "1": 77.65
+      },
+      "r2_severity_only": 0.8186,
+      "r2_severity_sex": 0.8214
+    },
+    "cv_auc_lr_deployed_rho0": 1.0,
+    "n_success": 122
+  },
+  "C_v1_first_step": {
+    "n": 5000,
+    "first_step_ards_equals_initial": true,
+    "initial_ards_severity_range": [
+      0.1775,
+      0.5485
+    ],
+    "n_distinct_initial_ards_severity": 660,
+    "stored_severity_note": "only the mean of left/right initial severity is stored (initial_ards_severity); Pulse received left and right separately, so (sex, mean) does not fully identify the engine input and caps the attainable R^2",
+    "results": [
+      {
+        "dataset": "v1 bf_5_0L (n=5000)",
+        "column": "bf_5_0L_paco2",
+        "n": 5000,
+        "sd": 32.6539,
+        "cv_r2_gbr_sex_sev": 0.9992,
+        "cv_r2_knn_sex_sev": 0.9991,
+        "cv_r2_gbr_sex_sev_demo": 0.9991,
+        "resid_sd": 0.9043,
+        "cv_r2_resid_on_demo_gbr": -0.0428,
+        "cv_r2_resid_on_demo_linear": -0.004
+      },
+      {
+        "dataset": "v1 bf_5_0L (n=5000)",
+        "column": "bf_5_0L_pao2",
+        "n": 5000,
+        "sd": 6.2409,
+        "cv_r2_gbr_sex_sev": 0.9905,
+        "cv_r2_knn_sex_sev": 0.9882,
+        "cv_r2_gbr_sex_sev_demo": 0.9911,
+        "resid_sd": 0.6098,
+        "cv_r2_resid_on_demo_gbr": -0.0341,
+        "cv_r2_resid_on_demo_linear": -0.0023
+      },
+      {
+        "dataset": "v1 bf_5_0L (n=5000)",
+        "column": "bf_5_0L_hr",
+        "n": 5000,
+        "sd": 18.8537,
+        "cv_r2_gbr_sex_sev": 0.9659,
+        "cv_r2_knn_sex_sev": 0.9605,
+        "cv_r2_gbr_sex_sev_demo": 0.968,
+        "resid_sd": 3.4795,
+        "cv_r2_resid_on_demo_gbr": -0.0618,
+        "cv_r2_resid_on_demo_linear": -0.0043
+      },
+      {
+        "dataset": "v1 bf_5_0L (n=5000)",
+        "column": "bf_5_0L_map",
+        "n": 5000,
+        "sd": 3.546,
+        "cv_r2_gbr_sex_sev": 0.9467,
+        "cv_r2_knn_sex_sev": 0.932,
+        "cv_r2_gbr_sex_sev_demo": 0.9498,
+        "resid_sd": 0.8184,
+        "cv_r2_resid_on_demo_gbr": -0.0705,
+        "cv_r2_resid_on_demo_linear": -0.0028
+      }
+    ],
+    "dup_groups": {
+      "n_groups": 898,
+      "n_patients": 4731,
+      "within_group": {
+        "bf_5_0L_paco2": {
+          "median_within_group_range": 0.5285,
+          "max_within_group_range": 15.3613,
+          "frac_groups_identical_4dp": 0.0045,
+          "overall_sd": 32.6572
+        },
+        "bf_5_0L_pao2": {
+          "median_within_group_range": 0.1714,
+          "max_within_group_range": 6.1831,
+          "frac_groups_identical_4dp": 0.0045,
+          "overall_sd": 6.2415
+        },
+        "bf_5_0L_hr": {
+          "median_within_group_range": 0.0,
+          "max_within_group_range": 45.0389,
+          "frac_groups_identical_4dp": 0.7795,
+          "overall_sd": 18.8555
+        },
+        "bf_5_0L_map": {
+          "median_within_group_range": 1.0345,
+          "max_within_group_range": 12.345,
+          "frac_groups_identical_4dp": 0.0045,
+          "overall_sd": 3.5463
+        },
+        "age_median_within_group_range": 33.0
+      }
+    },
+    "modelling_cohort": {
+      "info": {
+        "flow": 45,
+        "sweep": 998,
+        "n": 3957
+      },
+      "results": [
+        {
+          "dataset": "v1 modelling cohort (n=3957)",
+          "column": "bf_5_0L_paco2",
+          "n": 3957,
+          "sd": 32.2046,
+          "cv_r2_gbr_sex_sev": 0.9991,
+          "cv_r2_knn_sex_sev": 0.9989,
+          "cv_r2_gbr_sex_sev_demo": 0.999,
+          "resid_sd": 0.991,
+          "cv_r2_resid_on_demo_gbr": -0.0859,
+          "cv_r2_resid_on_demo_linear": -0.0065
+        },
+        {
+          "dataset": "v1 modelling cohort (n=3957)",
+          "column": "bf_5_0L_pao2",
+          "n": 3957,
+          "sd": 6.1567,
+          "cv_r2_gbr_sex_sev": 0.9877,
+          "cv_r2_knn_sex_sev": 0.9849,
+          "cv_r2_gbr_sex_sev_demo": 0.9887,
+          "resid_sd": 0.6823,
+          "cv_r2_resid_on_demo_gbr": -0.0473,
+          "cv_r2_resid_on_demo_linear": -0.0023
+        },
+        {
+          "dataset": "v1 modelling cohort (n=3957)",
+          "column": "bf_5_0L_hr",
+          "n": 3957,
+          "sd": 17.5224,
+          "cv_r2_gbr_sex_sev": 0.9573,
+          "cv_r2_knn_sex_sev": 0.953,
+          "cv_r2_gbr_sex_sev_demo": 0.9625,
+          "resid_sd": 3.6212,
+          "cv_r2_resid_on_demo_gbr": -0.0601,
+          "cv_r2_resid_on_demo_linear": -0.0024
+        },
+        {
+          "dataset": "v1 modelling cohort (n=3957)",
+          "column": "bf_5_0L_map",
+          "n": 3957,
+          "sd": 3.362,
+          "cv_r2_gbr_sex_sev": 0.9527,
+          "cv_r2_knn_sex_sev": 0.9376,
+          "cv_r2_gbr_sex_sev_demo": 0.9537,
+          "resid_sd": 0.7309,
+          "cv_r2_resid_on_demo_gbr": -0.0462,
+          "cv_r2_resid_on_demo_linear": -0.0038
+        }
+      ]
+    },
+    "v2_contrast": {
+      "entry_ards_severity_left_eq_right": false,
+      "results": [
+        {
+          "dataset": "v2 (n=5000)",
+          "column": "bf_4_0L_paco2",
+          "n": 5000,
+          "sd": 0.6224,
+          "cv_r2_gbr_sex_sev": 0.8625,
+          "cv_r2_knn_sex_sev": 0.8244,
+          "cv_r2_gbr_sex_sev_demo": 0.9843,
+          "resid_sd": 0.2308,
+          "cv_r2_resid_on_demo_gbr": 0.5413,
+          "cv_r2_resid_on_demo_linear": 0.5027
+        },
+        {
+          "dataset": "v2 (n=5000)",
+          "column": "bf_4_0L_pao2",
+          "n": 5000,
+          "sd": 9.0354,
+          "cv_r2_gbr_sex_sev": 0.8375,
+          "cv_r2_knn_sex_sev": 0.7897,
+          "cv_r2_gbr_sex_sev_demo": 0.9967,
+          "resid_sd": 3.6421,
+          "cv_r2_resid_on_demo_gbr": 0.7131,
+          "cv_r2_resid_on_demo_linear": 0.6796
+        },
+        {
+          "dataset": "v2 (n=5000)",
+          "column": "bf_4_0L_hr",
+          "n": 5000,
+          "sd": 15.4976,
+          "cv_r2_gbr_sex_sev": 0.9422,
+          "cv_r2_knn_sex_sev": 0.9241,
+          "cv_r2_gbr_sex_sev_demo": 0.9891,
+          "resid_sd": 3.7252,
+          "cv_r2_resid_on_demo_gbr": 0.4467,
+          "cv_r2_resid_on_demo_linear": 0.407
+        },
+        {
+          "dataset": "v2 (n=5000)",
+          "column": "bf_4_0L_map",
+          "n": 5000,
+          "sd": 2.3496,
+          "cv_r2_gbr_sex_sev": 0.7632,
+          "cv_r2_knn_sex_sev": 0.6916,
+          "cv_r2_gbr_sex_sev_demo": 0.9123,
+          "resid_sd": 1.1434,
+          "cv_r2_resid_on_demo_gbr": 0.3827,
+          "cv_r2_resid_on_demo_linear": 0.3785
+        },
+        {
+          "dataset": "v2 (n=5000)",
+          "column": "trial_120min_pao2",
+          "n": 5000,
+          "sd": 9.1899,
+          "cv_r2_gbr_sex_sev": 0.8624,
+          "cv_r2_knn_sex_sev": 0.8251,
+          "cv_r2_gbr_sex_sev_demo": 0.9972,
+          "resid_sd": 3.4089,
+          "cv_r2_resid_on_demo_gbr": 0.6263,
+          "cv_r2_resid_on_demo_linear": 0.5946
+        }
+      ]
+    }
+  },
+  "D_distinct_values": {
+    "v2_n": 5000,
+    "v2_trial_120min_pao2_distinct_4dp": 4951,
+    "v2_final_pao2_distinct_4dp": 4949,
+    "v1_n": 5000,
+    "v1_final_pao2_distinct_4dp": 4484,
+    "v1_trial_120min_pao2_nonmissing": 3608,
+    "v1_trial_120min_pao2_distinct_4dp": 3601,
+    "v1_bf_5_0L_pao2_distinct_4dp": 4178,
+    "v1_initial_ards_severity_distinct": 660,
+    "v1_final_pao2_range": [
+      83.47,
+      5646.61
+    ],
+    "v2_trial_120min_pao2_range": [
+      57.69,
+      94.85
+    ],
+    "note": "v1 values are continuous because entry severity is continuous and the injury is rescheduled per step from the latent recovery rate; distinctness alone does not show patient individuality in v1 - section C does."
+  }
+}

@@ -1,0 +1,420 @@
+{
+ "patients_all_five": 4950,
+ "n_train": 3958,
+ "n_test": 992,
+ "readings": {
+  "loco": "L1: pooled >= mean single + 0.05 in 5 of 5 targets, never below the worst source: pooling helps",
+  "family_out": "F3: mixed (family-out AUC 0.210-0.705)"
+ },
+ "pooled": [
+  {
+   "target": "v2.2",
+   "family": "spontaneous",
+   "n_test": 992,
+   "in_domain_auc": 0.9997344301983745,
+   "single_mean_auc": 0.6834153202895328,
+   "single_min_auc": 0.32693186590577833,
+   "single_best_auc": 0.99272462264384,
+   "single_best_source": "v3 spontaneous",
+   "loco_sources": [
+    "v3 spontaneous",
+    "v3 ventilated",
+    "v3 ventilated, per-patient pressure",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "loco": {
+    "auc": 0.9092801205563379,
+    "acc_at_0_5": 0.2651209677419355,
+    "brier": 0.7043092576801955,
+    "mean_predicted": 0.06411914878928106,
+    "observed_success": 0.7923387096774194
+   },
+   "loco_minus_mean": 0.2258648002668051,
+   "loco_vs_best_delong_p": 2.711480481239216e-21,
+   "family_out_sources": [
+    "v3 ventilated",
+    "v3 ventilated, per-patient pressure",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "family_out": {
+    "auc": 0.5531942488697843,
+    "acc_at_0_5": 0.28225806451612906,
+    "brier": 0.6562491347238124,
+    "mean_predicted": 0.120589428943098,
+    "observed_success": 0.7923387096774194
+   }
+  },
+  {
+   "target": "v3 spontaneous",
+   "family": "spontaneous",
+   "n_test": 992,
+   "in_domain_auc": 0.9976533882783882,
+   "single_mean_auc": 0.6462912087912088,
+   "single_min_auc": 0.4188034188034188,
+   "single_best_auc": 0.9924641330891331,
+   "single_best_source": "v2.2",
+   "loco_sources": [
+    "v2.2",
+    "v3 ventilated",
+    "v3 ventilated, per-patient pressure",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "loco": {
+    "auc": 0.9056394993894994,
+    "acc_at_0_5": 0.844758064516129,
+    "brier": 0.12394489279016398,
+    "mean_predicted": 0.8093006166038279,
+    "observed_success": 0.9435483870967742
+   },
+   "loco_minus_mean": 0.25934829059829057,
+   "loco_vs_best_delong_p": 1.4259226531453724e-10,
+   "family_out_sources": [
+    "v3 ventilated",
+    "v3 ventilated, per-patient pressure",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "family_out": {
+    "auc": 0.20959249084249082,
+    "acc_at_0_5": 0.9435483870967742,
+    "brier": 0.056451608381658296,
+    "mean_predicted": 0.9999995183451191,
+    "observed_success": 0.9435483870967742
+   }
+  },
+  {
+   "target": "v3 ventilated",
+   "family": "ventilated",
+   "n_test": 992,
+   "in_domain_auc": 0.9960349412029061,
+   "single_mean_auc": 0.741758576136619,
+   "single_min_auc": 0.5230015541906974,
+   "single_best_auc": 0.9919247621900982,
+   "single_best_source": "v3 ventilated, per-patient pressure",
+   "loco_sources": [
+    "v2.2",
+    "v3 spontaneous",
+    "v3 ventilated, per-patient pressure",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "loco": {
+    "auc": 0.9794584675305221,
+    "acc_at_0_5": 0.9092741935483871,
+    "brier": 0.0618982890205433,
+    "mean_predicted": 0.7341712207290639,
+    "observed_success": 0.6814516129032258
+   },
+   "loco_minus_mean": 0.23769989139390313,
+   "loco_vs_best_delong_p": 3.3855151541632022e-06,
+   "family_out_sources": [
+    "v2.2",
+    "v3 spontaneous"
+   ],
+   "family_out": {
+    "auc": 0.6004653209497417,
+    "acc_at_0_5": 0.6814516129032258,
+    "brier": 0.3185483892368247,
+    "mean_predicted": 0.9999978317852679,
+    "observed_success": 0.6814516129032258
+   }
+  },
+  {
+   "target": "v3 ventilated, per-patient pressure",
+   "family": "ventilated",
+   "n_test": 992,
+   "in_domain_auc": 0.9816098420516305,
+   "single_mean_auc": 0.6834710162618887,
+   "single_min_auc": 0.4914524244225544,
+   "single_best_auc": 0.865563434103261,
+   "single_best_source": "v3 ventilated",
+   "loco_sources": [
+    "v2.2",
+    "v3 spontaneous",
+    "v3 ventilated",
+    "v3 ventilated, metabolic rate from PBW"
+   ],
+   "loco": {
+    "auc": 0.9446915336277173,
+    "acc_at_0_5": 0.876008064516129,
+    "brier": 0.08823391462843805,
+    "mean_predicted": 0.8000689862559828,
+    "observed_success": 0.7419354838709677
+   },
+   "loco_minus_mean": 0.26122051736582863,
+   "loco_vs_best_delong_p": 4.188882098764844e-21,
+   "family_out_sources": [
+    "v2.2",
+    "v3 spontaneous"
+   ],
+   "family_out": {
+    "auc": 0.5683912194293478,
+    "acc_at_0_5": 0.7409274193548387,
+    "brier": 0.2585941289178616,
+    "mean_predicted": 0.9990624316952855,
+    "observed_success": 0.7419354838709677
+   }
+  },
+  {
+   "target": "v3 ventilated, metabolic rate from PBW",
+   "family": "ventilated",
+   "n_test": 992,
+   "in_domain_auc": 0.9941268497858481,
+   "single_mean_auc": 0.7745793901156677,
+   "single_min_auc": 0.5819163396681285,
+   "single_best_auc": 0.9625554615167603,
+   "single_best_source": "v3 ventilated, per-patient pressure",
+   "loco_sources": [
+    "v2.2",
+    "v3 spontaneous",
+    "v3 ventilated",
+    "v3 ventilated, per-patient pressure"
+   ],
+   "loco": {
+    "auc": 0.9761739888692262,
+    "acc_at_0_5": 0.9375,
+    "brier": 0.04453506288841229,
+    "mean_predicted": 0.885023824256501,
+    "observed_success": 0.9586693548387096
+   },
+   "loco_minus_mean": 0.20159459875355856,
+   "loco_vs_best_delong_p": 0.008744396957265518,
+   "family_out_sources": [
+    "v2.2",
+    "v3 spontaneous"
+   ],
+   "family_out": {
+    "auc": 0.7054320227744865,
+    "acc_at_0_5": 0.9586693548387096,
+    "brier": 0.04133448907442481,
+    "mean_predicted": 0.9999183706589645,
+    "observed_success": 0.9586693548387096
+   }
+  }
+ ],
+ "single": [
+  {
+   "train": "v2.2",
+   "test": "v2.2",
+   "auc": 0.9997344301983745,
+   "acc_at_0_5": 0.9939516129032258,
+   "brier": 0.006214928790653347,
+   "mean_predicted": 0.7917689517293244,
+   "observed_success": 0.7923387096774194
+  },
+  {
+   "train": "v2.2",
+   "test": "v3 spontaneous",
+   "auc": 0.9924641330891331,
+   "acc_at_0_5": 0.7973790322580645,
+   "brier": 0.18407628595392894,
+   "mean_predicted": 0.7438437314268961,
+   "observed_success": 0.9435483870967742
+  },
+  {
+   "train": "v2.2",
+   "test": "v3 ventilated",
+   "auc": 0.5230015541906974,
+   "acc_at_0_5": 0.6229838709677419,
+   "brier": 0.37707588712649326,
+   "mean_predicted": 0.9395378439991622,
+   "observed_success": 0.6814516129032258
+  },
+  {
+   "train": "v2.2",
+   "test": "v3 ventilated, per-patient pressure",
+   "auc": 0.4914524244225544,
+   "acc_at_0_5": 0.6743951612903226,
+   "brier": 0.32281571275289145,
+   "mean_predicted": 0.93289964482951,
+   "observed_success": 0.7419354838709677
+  },
+  {
+   "train": "v2.2",
+   "test": "v3 ventilated, metabolic rate from PBW",
+   "auc": 0.6228616860301095,
+   "acc_at_0_5": 0.875,
+   "brier": 0.1206376277917726,
+   "mean_predicted": 0.9176219954378381,
+   "observed_success": 0.9586693548387096
+  },
+  {
+   "train": "v3 spontaneous",
+   "test": "v2.2",
+   "auc": 0.99272462264384,
+   "acc_at_0_5": 0.9546370967741935,
+   "brier": 0.03424533362409034,
+   "mean_predicted": 0.7921502830610229,
+   "observed_success": 0.7923387096774194
+  },
+  {
+   "train": "v3 spontaneous",
+   "test": "v3 spontaneous",
+   "auc": 0.9976533882783882,
+   "acc_at_0_5": 0.9889112903225806,
+   "brier": 0.008763287330784696,
+   "mean_predicted": 0.9422909618851664,
+   "observed_success": 0.9435483870967742
+  },
+  {
+   "train": "v3 spontaneous",
+   "test": "v3 ventilated",
+   "auc": 0.583156224252865,
+   "acc_at_0_5": 0.6582661290322581,
+   "brier": 0.3392735259158583,
+   "mean_predicted": 0.9774532701998745,
+   "observed_success": 0.6814516129032258
+  },
+  {
+   "train": "v3 spontaneous",
+   "test": "v3 ventilated, per-patient pressure",
+   "auc": 0.5409519361413043,
+   "acc_at_0_5": 0.719758064516129,
+   "brier": 0.2777212974412897,
+   "mean_predicted": 0.9785366917315467,
+   "observed_success": 0.7419354838709677
+  },
+  {
+   "train": "v3 spontaneous",
+   "test": "v3 ventilated, metabolic rate from PBW",
+   "auc": 0.5819163396681285,
+   "acc_at_0_5": 0.9243951612903226,
+   "brier": 0.07280522695630387,
+   "mean_predicted": 0.9657813251610106,
+   "observed_success": 0.9586693548387096
+  },
+  {
+   "train": "v3 ventilated",
+   "test": "v2.2",
+   "auc": 0.730934558660046,
+   "acc_at_0_5": 0.6814516129032258,
+   "brier": 0.25790122275276806,
+   "mean_predicted": 0.6609432580715067,
+   "observed_success": 0.7923387096774194
+  },
+  {
+   "train": "v3 ventilated",
+   "test": "v3 spontaneous",
+   "auc": 0.4588865995115995,
+   "acc_at_0_5": 0.9425403225806451,
+   "brier": 0.05710302223957626,
+   "mean_predicted": 0.9986804621068603,
+   "observed_success": 0.9435483870967742
+  },
+  {
+   "train": "v3 ventilated",
+   "test": "v3 ventilated",
+   "auc": 0.9960349412029061,
+   "acc_at_0_5": 0.9627016129032258,
+   "brier": 0.023539767108527693,
+   "mean_predicted": 0.6874638083180349,
+   "observed_success": 0.6814516129032258
+  },
+  {
+   "train": "v3 ventilated",
+   "test": "v3 ventilated, per-patient pressure",
+   "auc": 0.865563434103261,
+   "acc_at_0_5": 0.8155241935483871,
+   "brier": 0.16093997990348524,
+   "mean_predicted": 0.7251291225492545,
+   "observed_success": 0.7419354838709677
+  },
+  {
+   "train": "v3 ventilated",
+   "test": "v3 ventilated, metabolic rate from PBW",
+   "auc": 0.9309840732476724,
+   "acc_at_0_5": 0.813508064516129,
+   "brier": 0.15950973481433206,
+   "mean_predicted": 0.7750533049947163,
+   "observed_success": 0.9586693548387096
+  },
+  {
+   "train": "v3 ventilated, per-patient pressure",
+   "test": "v2.2",
+   "auc": 0.6830702339484671,
+   "acc_at_0_5": 0.21673387096774194,
+   "brier": 0.7752582551344948,
+   "mean_predicted": 0.011521784656888977,
+   "observed_success": 0.7923387096774194
+  },
+  {
+   "train": "v3 ventilated, per-patient pressure",
+   "test": "v3 spontaneous",
+   "auc": 0.7150106837606838,
+   "acc_at_0_5": 0.2772177419354839,
+   "brier": 0.6665281197358015,
+   "mean_predicted": 0.232977682821058,
+   "observed_success": 0.9435483870967742
+  },
+  {
+   "train": "v3 ventilated, per-patient pressure",
+   "test": "v3 ventilated",
+   "auc": 0.9919247621900982,
+   "acc_at_0_5": 0.9576612903225806,
+   "brier": 0.033405112796789045,
+   "mean_predicted": 0.69673349406144,
+   "observed_success": 0.6814516129032258
+  },
+  {
+   "train": "v3 ventilated, per-patient pressure",
+   "test": "v3 ventilated, per-patient pressure",
+   "auc": 0.9816098420516305,
+   "acc_at_0_5": 0.9445564516129032,
+   "brier": 0.044974170943231764,
+   "mean_predicted": 0.7376157157764679,
+   "observed_success": 0.7419354838709677
+  },
+  {
+   "train": "v3 ventilated, per-patient pressure",
+   "test": "v3 ventilated, metabolic rate from PBW",
+   "auc": 0.9625554615167603,
+   "acc_at_0_5": 0.9495967741935484,
+   "brier": 0.03586850710808015,
+   "mean_predicted": 0.938410213929075,
+   "observed_success": 0.9586693548387096
+  },
+  {
+   "train": "v3 ventilated, metabolic rate from PBW",
+   "test": "v2.2",
+   "auc": 0.32693186590577833,
+   "acc_at_0_5": 0.7923387096774194,
+   "brier": 0.20766197631318403,
+   "mean_predicted": 0.9999216745990581,
+   "observed_success": 0.7923387096774194
+  },
+  {
+   "train": "v3 ventilated, metabolic rate from PBW",
+   "test": "v3 spontaneous",
+   "auc": 0.4188034188034188,
+   "acc_at_0_5": 0.9435483870967742,
+   "brier": 0.056451612903225805,
+   "mean_predicted": 0.9999999999944944,
+   "observed_success": 0.9435483870967742
+  },
+  {
+   "train": "v3 ventilated, metabolic rate from PBW",
+   "test": "v3 ventilated",
+   "auc": 0.8689517639128155,
+   "acc_at_0_5": 0.7278225806451613,
+   "brier": 0.2534715598728433,
+   "mean_predicted": 0.9466037782882755,
+   "observed_success": 0.6814516129032258
+  },
+  {
+   "train": "v3 ventilated, metabolic rate from PBW",
+   "test": "v3 ventilated, per-patient pressure",
+   "auc": 0.8359162703804348,
+   "acc_at_0_5": 0.7600806451612904,
+   "brier": 0.221134727066246,
+   "mean_predicted": 0.95967347408586,
+   "observed_success": 0.7419354838709677
+  },
+  {
+   "train": "v3 ventilated, metabolic rate from PBW",
+   "test": "v3 ventilated, metabolic rate from PBW",
+   "auc": 0.9941268497858481,
+   "acc_at_0_5": 0.9848790322580645,
+   "brier": 0.011907346750335938,
+   "mean_predicted": 0.9557243229032976,
+   "observed_success": 0.9586693548387096
+  }
+ ]
+}

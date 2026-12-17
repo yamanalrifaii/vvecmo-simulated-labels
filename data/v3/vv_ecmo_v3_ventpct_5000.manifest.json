@@ -1,0 +1,146 @@
+{
+ "dataset": "vv_ecmo_v3_ventpct_5000.csv",
+ "config": {
+  "generator_sha256": "fde8280666c1ab414edfd409fc5d62ab5dd61c9c3a3146eda7a5453522d82f65",
+  "profile_code_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+  "driver_sha256": "b1067d98d0377d4d7ca66fc2a94d44a2d086a03398dd469f658c17bc3f8bd344",
+  "local_patch_sha256": "6ec26abace099804a389502ae6ddbce55294d2e324939b7cc98ceb1e1add3150",
+  "v3_defaults": {
+   "pulse_release": "REL_4_4_0",
+   "pulse_commit": "5e29e5b13710a08cec90874be7d36ecb192ebcda",
+   "blood_flow_L_min": 4.0,
+   "sweep_full_L_min": 4.0,
+   "fdo2_steps": [
+    0.8,
+    0.6,
+    0.4,
+    0.21
+   ],
+   "sweep_steps_L_min": [
+    3.0,
+    2.0,
+    1.0
+   ],
+   "step_min": 5.0,
+   "sweep_step_min": 10.0,
+   "offsweep_min": 125,
+   "offsweep_readings_min": [
+    5,
+    20,
+    35,
+    65,
+    125
+   ],
+   "log_s": 30,
+   "sustain_n": 3,
+   "med_n": 5,
+   "label_rule_version": "v3.1-sustained",
+   "settle_s": 600,
+   "stabilize_s": 120,
+   "baseline_s": 120,
+   "ecmo_inlet": "InferiorVenaCava",
+   "ecmo_outlet": "RightAtrium",
+   "dl_o2_mL_min_mmHg": 0.53,
+   "dl_co2_mL_min_mmHg": 14.0,
+   "oxygenator_liquid_mL": 250,
+   "supply_pressure_mmHg": 0.0,
+   "spontaneous_fio2": 0.3,
+   "vent_fio2": 0.6,
+   "vent_peep_cmH2O": 10.0,
+   "vent_pip_cmH2O": 20.0,
+   "vent_backup_rr": 10.0,
+   "vent_ti_s": 1.0,
+   "vent_slope_s": 0.1,
+   "vent_ypiece_mL": null,
+   "vent_connection_mL": null,
+   "vent_vt_ml_per_kg_pbw": null,
+   "vent_vc_flow_L_min": 50.0,
+   "vent_pc_vt_ml_per_kg_pbw": null,
+   "vent_pc_titrate_at_s": [
+    150,
+    300,
+    450
+   ],
+   "vent_pc_titrate_window_n": 3,
+   "vent_pc_dp_bounds_cmH2O": [
+    5.0,
+    40.0
+   ],
+   "copd_bronchitis": 0.2,
+   "copd_emphysema": 0.3,
+   "fibrosis": 0.2
+  },
+  "seed": 20261010,
+  "start": 0,
+  "severity_grid": null,
+  "entry_retire": {
+   "fast": 0.37,
+   "medium": 0.12,
+   "slow": -0.18
+  },
+  "arms": [
+   "ventilated"
+  ],
+  "overrides": {
+   "vent_ypiece_mL": 10.0,
+   "vent_connection_mL": 10.0,
+   "vent_pc_vt_ml_per_kg_pbw": 6.0
+  }
+ },
+ "args": {
+  "arm": "ventilated",
+  "seed": 20261010,
+  "n": 5000,
+  "start": 0,
+  "severity_grid": null,
+  "entry_retire": "0.37,0.12,-0.18",
+  "out": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v3_ventpct_5000.csv",
+  "timeseries_dir": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v3_ventpct_5000_ts",
+  "logs_dir": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v3_ventpct_5000_logs",
+  "workers": 60,
+  "pulse_root": "/root/pulse-install-4.4.0",
+  "resume": false,
+  "set": [
+   "vent_ypiece_mL=10",
+   "vent_connection_mL=10",
+   "vent_pc_vt_ml_per_kg_pbw=6"
+  ],
+  "overrides": {
+   "vent_ypiece_mL": 10.0,
+   "vent_connection_mL": 10.0,
+   "vent_pc_vt_ml_per_kg_pbw": 6.0
+  },
+  "grid": null,
+  "retire": {
+   "fast": 0.37,
+   "medium": 0.12,
+   "slow": -0.18
+  },
+  "arms": [
+   "ventilated"
+  ]
+ },
+ "host": "5961fe229032",
+ "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+ "cpu_count": 128,
+ "workers": 60,
+ "seed_rule": "patient i (0-based, global) uses random.seed(seed+i) and np.random.seed(seed+i)",
+ "started": "2026-11-01T23:02:54",
+ "sessions": [
+  {
+   "started": "2026-11-01T23:02:54",
+   "rows_already_done": 0,
+   "workers": 60,
+   "finished": "2026-11-03T13:19:35",
+   "wall_s": 137801.1,
+   "rows_written": 4973,
+   "errors": 27
+  }
+ ],
+ "finished": "2026-11-03T13:19:35",
+ "wall_s": 137801.1,
+ "rows_written": 4973,
+ "errors": 27,
+ "errors_file": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v3_ventpct_5000.errors.csv",
+ "output_sha256": "426e0e9c6f06e7c25d654ae4514d698d05a41ca8b2a6e8721368f6e2b268f5f4"
+}

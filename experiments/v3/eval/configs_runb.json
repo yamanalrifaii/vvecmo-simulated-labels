@@ -1,0 +1,38 @@
+{
+ "run_B": {
+  "patients": 4973,
+  "success": 0.7890609290166901,
+  "failures": 1049,
+  "agreement_with_v22": 0.9971847979087071,
+  "first_criteria": {
+   "PaO2 < 70": 1049
+  },
+  "minutes_to_failure_median": 1.5,
+  "copd_coef": {
+   "coef": -4.26954553639184,
+   "ci95": [
+    -4.702571406744322,
+    -3.836519666039359
+   ]
+  },
+  "auc": {
+   "entry_severity": 0.9691642397157042,
+   "pbw": 0.5356211536835722,
+   "bmi": 0.5274227238406755
+  }
+ },
+ "hr_vs_entry_severity_spearman": {
+  "v2.2": {
+   "bf_4_0L_hr": 0.9206,
+   "sg_75pct_hr": 0.9303
+  },
+  "run B": {
+   "fs_hr": 0.9197,
+   "sg_3_hr": 0.9293
+  },
+  "v3 spontaneous": {
+   "fs_hr": 0.9558,
+   "sg_3_hr": 0.9553
+  }
+ }
+}

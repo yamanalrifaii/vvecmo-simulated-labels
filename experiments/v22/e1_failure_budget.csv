@@ -1,0 +1,7 @@
+outcome,n,served_as
+Not ready (ELSO Table 5),0,observed
+Decompensates during FdO2 wean,0,observed
+Decompensates at first sweep step (4->3 L/min),0,observed
+Fails later in the sweep wean,0,predicted
+Fails the off-sweep challenge (ELSO step 4),1038,predicted
+Weans,3962,predicted

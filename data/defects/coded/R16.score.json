@@ -1,0 +1,87 @@
+{
+ "run": "R16.csv",
+ "n_rows": 71,
+ "n_completed": 71,
+ "errors_in_manifest": 29,
+ "checks": {
+  "C1 direction": {
+   "statistic": 1.0,
+   "flag": false,
+   "detail": "share with PaCO2 rise at first sweep step"
+  },
+  "C2 dose-response": {
+   "statistic": [
+    1.0,
+    1.0
+   ],
+   "flag": false,
+   "detail": "PaO2 falls at every FdO2 step; PaCO2 higher off sweep"
+  },
+  "C3 range": {
+   "statistic": [
+    61.38,
+    161.74,
+    38.91,
+    42.63
+   ],
+   "flag": false,
+   "detail": "PaO2 min/max over steps; full-support PaCO2 min/max"
+  },
+  "C4 conservation": {
+   "statistic": 0.0351,
+   "flag": false,
+   "detail": "max |outlet - venous PO2| with gas off (mmHg)"
+  },
+  "C5 distinctness": {
+   "statistic": {
+    "0.1": 18,
+    "0.2": 14,
+    "0.3": 19,
+    "0.4": 20
+   },
+   "flag": true,
+   "detail": "distinct final off-sweep PaO2 per severity (of about 25)"
+  },
+  "C10 settling": {
+   "statistic": 0.4205,
+   "flag": false,
+   "detail": "max |PaO2(120) - PaO2(60)| (mmHg)"
+  },
+  "C9 latent": {
+   "statistic": 0.1664,
+   "flag": false,
+   "detail": "CV R^2 of the recovery class from the 7 trial deltas"
+  },
+  "C6 round-trip": {
+   "statistic": [
+    true,
+    true,
+    true
+   ],
+   "flag": false,
+   "detail": "FiO2 read-back; comorbidity conditions; own-profile patient model"
+  },
+  "C7 bookkeeping": {
+   "statistic": [
+    true,
+    true
+   ],
+   "flag": false,
+   "detail": "stated schedule; label = rule on final reading"
+  },
+  "C8 errors": {
+   "statistic": 29,
+   "flag": true,
+   "detail": "engine or actuation errors"
+  }
+ },
+ "ml": {
+  "success_rate": 0.5211,
+  "cv_auc_reference_model": 0.9921,
+  "cv_auc_demographics": 0.5461,
+  "best_single_reading_auc": 1.0,
+  "ml_flag": false
+ },
+ "n_checks_flagging": 2,
+ "note": ""
+}

@@ -1,0 +1,61 @@
+{
+ "gates": {
+  "P1_vt_within_10pct_share": 1.0,
+  "P1_pass": true,
+  "P2_success_sev_005_010": 1.0,
+  "P2_pass": true,
+  "P3_pao2_first_share": 0.0,
+  "P3_pass": true,
+  "all_pass": true
+ },
+ "descriptive": {
+  "n": 199,
+  "success": 1.0,
+  "failures": 0,
+  "first_criteria": {},
+  "vt_ratio": {
+   "min": 1.0026253632346616,
+   "median": 1.0246765137712963,
+   "max": 1.062343980954506
+  },
+  "minutes_to_failure_median": null,
+  "success_by_severity": {
+   "0.05": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.92
+   },
+   "0.10": {
+    "this_pilot": 1.0,
+    "pc_10_10": 1.0
+   },
+   "0.15": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.92
+   },
+   "0.20": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.72
+   },
+   "0.25": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.6
+   },
+   "0.30": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.6
+   },
+   "0.35": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.3333333333333333
+   },
+   "0.40": {
+    "this_pilot": 1.0,
+    "pc_10_10": 0.36
+   }
+  },
+  "labels_changed_vs_pc": 63,
+  "auc_pbw": null,
+  "auc_severity_grid": null,
+  "errors_file_rows": 1
+ }
+}

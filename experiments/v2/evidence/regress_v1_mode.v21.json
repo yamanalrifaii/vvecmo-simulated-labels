@@ -1,0 +1,7 @@
+{
+ "v1_mode_identical_40_patients": true,
+ "n_mismatched_cells": 0,
+ "unexpected_new_columns": [],
+ "frozen_mode_single_severity": true,
+ "same_seed_same_profile_across_modes": true
+}

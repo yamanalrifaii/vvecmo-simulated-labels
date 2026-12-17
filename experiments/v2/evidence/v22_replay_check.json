@@ -1,0 +1,63 @@
+{
+ "generator_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+ "patients": {
+  "3255": {
+   "patient_id": "VV_3256",
+   "copd": 0,
+   "entry_severity": 0.3445,
+   "offsweep_pao2_box": 69.99522628806778,
+   "offsweep_pao2_local": 69.99522627853297,
+   "label_box": 0,
+   "label_local": 0,
+   "n_numeric_cols": 572,
+   "n_exact": 88,
+   "max_abs_diff": 2.4814579546728055e-07,
+   "argmax": "fdo2_40pct_pf_ratio",
+   "readback_local": 0.3
+  },
+  "4216": {
+   "patient_id": "VV_4217",
+   "copd": 1,
+   "entry_severity": 0.2855,
+   "offsweep_pao2_box": 69.99666166439229,
+   "offsweep_pao2_local": 69.99666167019605,
+   "label_box": 0,
+   "label_local": 0,
+   "n_numeric_cols": 572,
+   "n_exact": 103,
+   "max_abs_diff": 4.855166935158195e-08,
+   "argmax": "sg_75pct_pf_ratio",
+   "readback_local": 0.3
+  },
+  "4592": {
+   "patient_id": "VV_4593",
+   "copd": 0,
+   "entry_severity": 0.3985,
+   "offsweep_pao2_box": 64.00812216127252,
+   "offsweep_pao2_local": 64.00812216023377,
+   "label_box": 0,
+   "label_local": 0,
+   "n_numeric_cols": 572,
+   "n_exact": 104,
+   "max_abs_diff": 1.8873492990678642e-08,
+   "argmax": "fdo2_80pct_pf_ratio",
+   "readback_local": 0.3
+  },
+  "1533": {
+   "patient_id": "VV_1534",
+   "copd": 0,
+   "entry_severity": 0.0725,
+   "offsweep_pao2_box": 129.40881962664568,
+   "offsweep_pao2_local": 129.408819631664,
+   "label_box": 1,
+   "label_local": 1,
+   "n_numeric_cols": 572,
+   "n_exact": 101,
+   "max_abs_diff": 2.7762894205807243e-08,
+   "argmax": "sg_0pct_pf_ratio",
+   "readback_local": 0.3
+  }
+ },
+ "max_abs_diff_all": 2.4814579546728055e-07,
+ "labels_identical": true
+}

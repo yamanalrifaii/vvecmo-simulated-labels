@@ -1,0 +1,29 @@
+{
+ "rho": 0.04,
+ "reserve_seed": 3010,
+ "n_train": 4000,
+ "n_test": 1000,
+ "test_positive_rate": 0.779,
+ "cohort_positive_rate": 0.7924,
+ "auc": 0.951,
+ "auc_ci95": [
+  0.927,
+  0.97
+ ],
+ "brier": 0.04,
+ "acc_at_0_5": 0.961,
+ "youden_threshold": 0.611,
+ "recall_wean": 0.985,
+ "recall_fail": 0.878,
+ "TP": 767,
+ "TN": 194,
+ "FP": 27,
+ "FN": 12,
+ "false_go_share_of_true_failures": 0.122,
+ "n_perturbed_in_test": 29,
+ "share_of_errors_from_perturbed": 0.718,
+ "error_rate_perturbed": 0.966,
+ "error_rate_clean": 0.011,
+ "false_go_from_perturbed": 21,
+ "acc_vs_clean_labels": 0.988
+}

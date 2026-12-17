@@ -1,0 +1,297 @@
+{
+ "A_engines": {
+  "n": 4973,
+  "success_v22": 0.7919,
+  "success_v3": 0.9441,
+  "agreement": 0.8393,
+  "v22_fail_v3_wean": 778,
+  "v22_wean_v3_fail": 21,
+  "final_pao2_v3_minus_v22": {
+   "median": -7.2,
+   "q25": -15.98,
+   "q75": 2.68,
+   "share_higher": 0.325
+  },
+  "by_severity_v22": {
+   "[0.0, 0.1)": {
+    "n": 97,
+    "success": 1.0
+   },
+   "[0.1, 0.15)": {
+    "n": 503,
+    "success": 1.0
+   },
+   "[0.15, 0.2)": {
+    "n": 1085,
+    "success": 1.0
+   },
+   "[0.2, 0.25)": {
+    "n": 1282,
+    "success": 0.999
+   },
+   "[0.25, 0.3)": {
+    "n": 861,
+    "success": 0.832
+   },
+   "[0.3, 0.35)": {
+    "n": 709,
+    "success": 0.288
+   },
+   "[0.35, 0.4)": {
+    "n": 436,
+    "success": 0.119
+   }
+  },
+  "by_severity_v3": {
+   "[0.0, 0.1)": {
+    "n": 97,
+    "success": 1.0
+   },
+   "[0.1, 0.15)": {
+    "n": 503,
+    "success": 1.0
+   },
+   "[0.15, 0.2)": {
+    "n": 1085,
+    "success": 1.0
+   },
+   "[0.2, 0.25)": {
+    "n": 1282,
+    "success": 1.0
+   },
+   "[0.25, 0.3)": {
+    "n": 861,
+    "success": 1.0
+   },
+   "[0.3, 0.35)": {
+    "n": 709,
+    "success": 0.946
+   },
+   "[0.35, 0.4)": {
+    "n": 436,
+    "success": 0.45
+   }
+  }
+ },
+ "B_arms": {
+  "n": 4973,
+  "success_spont": 0.9441,
+  "success_vent": 0.6821,
+  "both_wean": 3248,
+  "spont_only": 1447,
+  "vent_only": 144,
+  "neither": 134,
+  "vent_by_severity": {
+   "[0.0, 0.1)": {
+    "n": 97,
+    "success": 0.979
+   },
+   "[0.1, 0.15)": {
+    "n": 503,
+    "success": 0.901
+   },
+   "[0.15, 0.2)": {
+    "n": 1085,
+    "success": 0.809
+   },
+   "[0.2, 0.25)": {
+    "n": 1282,
+    "success": 0.687
+   },
+   "[0.25, 0.3)": {
+    "n": 861,
+    "success": 0.58
+   },
+   "[0.3, 0.35)": {
+    "n": 709,
+    "success": 0.511
+   },
+   "[0.35, 0.4)": {
+    "n": 436,
+    "success": 0.514
+   }
+  },
+  "vent_failure_min_after_off": {
+   "median": 19.5,
+   "q25": 11.5,
+   "q75": 35.0
+  }
+ },
+ "C_copd": {
+  "v22_full": {
+   "copd_coef": -4.322,
+   "ci95": [
+    -4.758,
+    -3.887
+   ],
+   "success_copd": 0.551,
+   "success_no_copd": 0.89
+  },
+  "v3_spontaneous": {
+   "copd_coef": 2.25,
+   "ci95": [
+    1.773,
+    2.727
+   ],
+   "success_copd": 0.973,
+   "success_no_copd": 0.932
+  },
+  "v3_ventilated": {
+   "copd_coef": -0.712,
+   "ci95": [
+    -0.849,
+    -0.575
+   ],
+   "success_copd": 0.52,
+   "success_no_copd": 0.748
+  }
+ },
+ "D_init_failures": {
+  "n_fail": 27,
+  "has_copd": {
+   "fail": 0.259,
+   "rest": 0.287,
+   "perm_p": 0.836
+  },
+  "has_pulmonary_fibrosis": {
+   "fail": 0.185,
+   "rest": 0.181,
+   "perm_p": 1.0
+  },
+  "male": {
+   "fail": 0.593,
+   "rest": 0.503,
+   "perm_p": 0.4404
+  },
+  "bmi": {
+   "fail": 26.378,
+   "rest": 24.458,
+   "perm_p": 0.0532
+  },
+  "age": {
+   "fail": 42.0,
+   "rest": 41.0,
+   "perm_p": 1.0
+  },
+  "entry_ards_severity": {
+   "fail": 0.17,
+   "rest": 0.233,
+   "perm_p": 0.0019
+  },
+  "weaning_success": {
+   "fail": 0.889,
+   "rest": 0.792,
+   "perm_p": 0.2442
+  }
+ },
+ "E_paper1_lessons": {
+  "spontaneous": {
+   "top_single_readings_auc": [
+    [
+     "sg_1_pao2",
+     0.9978
+    ],
+    [
+     "sg_1_pao2_med",
+     0.9977
+    ],
+    [
+     "sg_3_hr_med",
+     0.9938
+    ],
+    [
+     "sg_3_hr",
+     0.9938
+    ],
+    [
+     "fdo2_21_hr_med",
+     0.9937
+    ]
+   ],
+   "best_reading_cutoff_accuracy_in_sample": [
+    "sg_1_pao2",
+    0.9871
+   ],
+   "first_sweep_step_delta_auc": {
+    "paco2": {
+     "clean": 0.7602,
+     "noisy_lambda1": 0.5246,
+     "median_delta": 0.828
+    },
+    "rr": {
+     "clean": 0.567,
+     "noisy_lambda1": 0.5105,
+     "median_delta": 1.257
+    },
+    "ph": {
+     "clean": 0.7357,
+     "noisy_lambda1": 0.5104,
+     "median_delta": -0.009
+    },
+    "pao2": {
+     "clean": 0.7556,
+     "noisy_lambda1": 0.5501,
+     "median_delta": 4.458
+    }
+   }
+  },
+  "ventilated": {
+   "top_single_readings_auc": [
+    [
+     "sg_1_paco2",
+     0.9994
+    ],
+    [
+     "sg_1_ph",
+     0.9994
+    ],
+    [
+     "sg_1_paco2_med",
+     0.9993
+    ],
+    [
+     "sg_1_ph_med",
+     0.9993
+    ],
+    [
+     "fs_ph_med",
+     0.994
+    ]
+   ],
+   "best_reading_cutoff_accuracy_in_sample": [
+    "sg_1_paco2",
+    0.9873
+   ],
+   "first_sweep_step_delta_auc": {
+    "paco2": {
+     "clean": 0.8686,
+     "noisy_lambda1": 0.5585,
+     "median_delta": 1.103
+    },
+    "rr": {
+     "clean": 0.51,
+     "noisy_lambda1": 0.5504,
+     "median_delta": 1.33
+    },
+    "ph": {
+     "clean": 0.8355,
+     "noisy_lambda1": 0.5614,
+     "median_delta": -0.012
+    },
+    "pao2": {
+     "clean": 0.8638,
+     "noisy_lambda1": 0.5599,
+     "median_delta": 5.19
+    }
+   }
+  }
+ },
+ "F_vent_sweep_wean": {
+  "n_fail_sweep_wean_med": 731,
+  "by_rr": 731,
+  "by_ph": 4,
+  "of_them_label_wean": 727,
+  "readiness_fail_med": 36,
+  "full_protocol_sustained_success": 0.5355
+ }
+}

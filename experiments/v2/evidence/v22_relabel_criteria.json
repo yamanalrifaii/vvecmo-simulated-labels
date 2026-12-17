@@ -1,0 +1,262 @@
+{
+ "script": "experiments/v2/evidence/v22_relabel_criteria.py",
+ "dataset": "data/vv_ecmo_pulse_v22_5000.csv",
+ "dataset_sha256": "5e2abb2578da23f30cf1c20f84f36c3deb9731f9cc2297c01e47de8da85b67bb",
+ "sources": {
+  "ecmo_free_2026": "ECMO-Free RCT protocol, e-Appendix 1 Sec. 3 (gannon2026ecmofree): trial fails on SpO2 < 88%, RR > 35/min, sustained HR increase or decrease > 20%, vasopressor increase > 5 mcg/min norepinephrine equivalent, pH < 7.30 on an arterial or venous gas (gases at 30 min and 4 h), respiratory distress. Flow 2 L/min for 5 min, then sweep 0 for up to 4 h; FiO2 raised to 0.60.",
+  "gannon_2021": "Feasibility study (gannon2021): SpO2 < 88%, RR > 35/min, sustained HR change >= 20%, SBP > 180 or < 90 mmHg, no spontaneous breathing after 3 min; 30 min off sweep.",
+  "lazzari_2022": "Lazzari 2022 physiological cohort (lazzari2022): success requires PaO2 >= 70 mmHg, arterial pH > 7.25, delta Pes <= 15 cmH2O, PaCO2 <= 60 mmHg, RR <= 30/min; ventilated patients.",
+  "worku_2026": "Worku et al. (worku2026): unsafe sweep gas-off trial on hypoxia (documented or desaturation < 90%), hypercapnia > 45 mmHg with a change to ventilation or acidosis (pH < 7.3), change from spontaneous to assisted ventilation, increased airway pressure, haemodynamic instability; ventilated patients."
+ },
+ "readings_minutes_after_switch_off": {
+  "sg_0pct": 5,
+  "trial_15min": 20,
+  "trial_30min": 35,
+  "trial_60min": 65,
+  "trial_120min": 125
+ },
+ "final_reading": "trial_120min",
+ "extremes_over_off_sweep_readings": {
+  "spo2_min": 91.38692641765634,
+  "spo2_min_among_elso_fails": 91.38692641765634,
+  "spo2_final_among_elso_fails": {
+   "median": 93.45180826380266,
+   "min": 91.38692641765634,
+   "max": 94.68443345062246
+  },
+  "rr_max": 23.437500000000032,
+  "rr_min": 13.57466063348414,
+  "paco2_max": 44.471634734486855,
+  "paco2_final": {
+   "median": 42.90021372890771,
+   "max": 44.471634734486855
+  },
+  "n_paco2_gt_45_any": 0,
+  "n_paco2_gt_45_final": 0,
+  "ph_min": 7.371770915807361,
+  "pao2_min": 59.73157095180824,
+  "hr_relative_change": {
+   "last_on_sweep_1Lmin": {
+    "max_abs_rel_change_any": 0.0960417572887348,
+    "p99_of_patient_max": 0.07838442124365586,
+    "median_of_patient_max": 0.03402563609303809,
+    "n_any_gt_20pct": 0,
+    "n_all_gt_20pct": 0,
+    "n_any_ge_20pct": 0,
+    "max_rel_increase": 0.05336528458661695,
+    "max_rel_decrease": -0.0960417572887348
+   },
+   "full_sweep_fdo2_021": {
+    "max_abs_rel_change_any": 0.11557671152607042,
+    "p99_of_patient_max": 0.10390681708357355,
+    "median_of_patient_max": 0.04800968247342734,
+    "n_any_gt_20pct": 0,
+    "n_all_gt_20pct": 0,
+    "n_any_ge_20pct": 0,
+    "max_rel_increase": 0.020664099142099816,
+    "max_rel_decrease": -0.11557671152607042
+   },
+   "full_support": {
+    "max_abs_rel_change_any": 0.0919325751623662,
+    "p99_of_patient_max": 0.08142896404608327,
+    "median_of_patient_max": 0.05538480296958688,
+    "n_any_gt_20pct": 0,
+    "n_all_gt_20pct": 0,
+    "n_any_ge_20pct": 0,
+    "max_rel_increase": 0.0919325751623662,
+    "max_rel_decrease": -0.059633994215046664
+   }
+  }
+ },
+ "criteria": {
+  "spo2_lt_88_any": {
+   "name": "SpO2 < 88% at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free; Gannon 2021"
+  },
+  "spo2_lt_90_any": {
+   "name": "SpO2 < 90% at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Worku desaturation"
+  },
+  "rr_gt_35_any": {
+   "name": "RR > 35/min at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free; Gannon 2021"
+  },
+  "rr_gt_30_final": {
+   "name": "RR > 30/min at the final reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Lazzari"
+  },
+  "rr_gt_30_any": {
+   "name": "RR > 30/min at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Lazzari (any)"
+  },
+  "hr_change_gt_20pct_strict": {
+   "name": "HR change > 20% vs 1 L/min reading at every off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free \"sustained\" (strict reading)"
+  },
+  "hr_change_gt_20pct_lenient": {
+   "name": "HR change > 20% vs any of three references at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free / Gannon 2021 (lenient reading)"
+  },
+  "ph_lt_7_30_gas_times": {
+   "name": "pH < 7.30 at 35 or 125 min",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free (gases at 30 min and 4 h)"
+  },
+  "ph_lt_7_30_any": {
+   "name": "pH < 7.30 at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "ECMO-Free (any reading)"
+  },
+  "ph_le_7_25_final": {
+   "name": "pH <= 7.25 at the final reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Lazzari requires pH > 7.25"
+  },
+  "paco2_gt_60_final": {
+   "name": "PaCO2 > 60 mmHg at the final reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Lazzari"
+  },
+  "paco2_gt_60_any": {
+   "name": "PaCO2 > 60 mmHg at any off-sweep reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Lazzari (any)"
+  },
+  "pao2_lt_70_final": {
+   "name": "PaO2 < 70 mmHg at the final reading",
+   "n_fires": 1038,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 1038,
+   "note": "ELSO and Lazzari"
+  },
+  "pao2_lt_70_any": {
+   "name": "PaO2 < 70 mmHg at any off-sweep reading",
+   "n_fires": 1058,
+   "n_fires_among_elso_weans": 20,
+   "n_fires_among_elso_fails": 1038,
+   "note": "ELSO / Lazzari applied at every reading"
+  },
+  "hypercapnia_acidosis_any": {
+   "name": "PaCO2 > 45 mmHg with pH < 7.3 at the same reading",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Worku"
+  },
+  "paco2_gt_45_any": {
+   "name": "PaCO2 > 45 mmHg at any reading (without the pH or ventilation condition)",
+   "n_fires": 0,
+   "n_fires_among_elso_weans": 0,
+   "n_fires_among_elso_fails": 0,
+   "note": "Worku hypercapnia, condition dropped (upper bound)"
+  }
+ },
+ "relabelled": {
+  "elso_v22_label": {
+   "name": "ELSO step 4 at 125 min (stored label)",
+   "success_rate": 0.7924,
+   "n_fail": 1038,
+   "differ_from_elso": 0,
+   "elso_fail_to_wean": 0,
+   "elso_wean_to_fail": 0,
+   "failures_by_criterion": {
+    "PaO2 < 70": 1038,
+    "pH < 7.25": 0,
+    "RR > 28": 0
+   }
+  },
+  "ecmo_free_style": {
+   "name": "ECMO-Free-style (evaluable criteria)",
+   "success_rate": 1.0,
+   "n_fail": 0,
+   "differ_from_elso": 1038,
+   "elso_fail_to_wean": 1038,
+   "elso_wean_to_fail": 0,
+   "failures_by_criterion": {
+    "SpO2 < 88%": 0,
+    "RR > 35": 0,
+    "HR change > 20% (lenient)": 0,
+    "pH < 7.30 (35/125 min)": 0
+   }
+  },
+  "gannon_2021_style": {
+   "name": "Gannon 2021-style (evaluable: SpO2, RR, HR; RR 0 = no spontaneous breathing)",
+   "success_rate": 1.0,
+   "n_fail": 0,
+   "differ_from_elso": 1038,
+   "elso_fail_to_wean": 1038,
+   "elso_wean_to_fail": 0,
+   "failures_by_criterion": {
+    "SpO2 < 88%": 0,
+    "RR > 35": 0,
+    "HR change > 20% (lenient)": 0,
+    "no breathing": 0
+   }
+  },
+  "lazzari_style_final": {
+   "name": "Lazzari-style at the final reading (evaluable: PaO2, pH, PaCO2, RR)",
+   "success_rate": 0.7924,
+   "n_fail": 1038,
+   "differ_from_elso": 0,
+   "elso_fail_to_wean": 0,
+   "elso_wean_to_fail": 0,
+   "failures_by_criterion": {
+    "PaO2 < 70": 1038,
+    "pH <= 7.25": 0,
+    "PaCO2 > 60": 0,
+    "RR > 30": 0
+   }
+  },
+  "worku_style": {
+   "name": "Worku-style (evaluable: desaturation < 90%, hypercapnia with acidosis)",
+   "success_rate": 1.0,
+   "n_fail": 0,
+   "differ_from_elso": 1038,
+   "elso_fail_to_wean": 1038,
+   "elso_wean_to_fail": 0,
+   "failures_by_criterion": {
+    "SpO2 < 90%": 0,
+    "PaCO2 > 45 with pH < 7.3": 0
+   }
+  }
+ },
+ "not_evaluable": [
+  "systolic BP (Gannon 2021, ECMO-Free safety screen): not logged",
+  "vasopressor requirement (ECMO-Free): no vasopressors in the simulation",
+  "signs of respiratory distress (ECMO-Free): not modelled",
+  "delta Pes <= 15 cmH2O (Lazzari): oesophageal pressure not logged",
+  "change to ventilation / assisted ventilation / airway pressure (Worku): patients are unassisted, no ventilator",
+  "haemodynamic instability (Worku): not defined numerically in the source"
+ ]
+}

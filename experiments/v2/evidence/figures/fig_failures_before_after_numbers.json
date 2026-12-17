@@ -1,0 +1,70 @@
+{
+ "v1_cohort_n": 3957,
+ "v1_cohort_info": {
+  "flow": 45,
+  "sweep": 998,
+  "n": 3957
+ },
+ "v2_n": 5000,
+ "a_v1_n": 3957,
+ "a_v2_n": 5000,
+ "a_v1_frac_rising": 0.006317917614354309,
+ "a_v2_frac_rising": 0.9776,
+ "a_v1_n_rising": 25,
+ "a_v2_n_rising": 4888,
+ "a_v1_median": -9.307393119346699,
+ "a_v2_median": 0.32107255120543243,
+ "b_v1_n": 3957,
+ "b_v2_n": 5000,
+ "b_v1_median": 788.752494469653,
+ "b_v2_median": 84.98510504261021,
+ "b_v1_max": 4433.814078527789,
+ "b_v2_max": 97.98675393156726,
+ "b_v1_frac_above_700": 0.565832701541572,
+ "b_v2_frac_above_700": 0.0,
+ "c_standard_files_distinct": {
+  "0.05": 2,
+  "0.1": 2,
+  "0.15": 2,
+  "0.2": 2,
+  "0.25": 2,
+  "0.3": 2,
+  "0.35": 2,
+  "0.4": 2
+ },
+ "c_profile_distinct": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "c_patients_per_severity_standard": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "c_standard_one_value_per_sex": true,
+ "c_patients_per_severity_profile": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "outputs": [
+  "/Users/yamanalrifai/ecmo-weaning-system/paper/methods/figures/fig_failures_before_after.pdf",
+  "/Users/yamanalrifai/ecmo-weaning-system/paper/methods/figures/fig_failures_before_after.png"
+ ]
+}

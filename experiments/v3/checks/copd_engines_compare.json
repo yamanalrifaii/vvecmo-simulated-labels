@@ -1,0 +1,114 @@
+{
+ "4.4.0 | 0.40": {
+  "off": {
+   "n": 25,
+   "median": 2.196064868063118,
+   "min": 1.9331426063747017,
+   "max": 3.3433356964917778,
+   "n_negative": 0,
+   "n_positive": 25,
+   "direction": "raises"
+  },
+  "base": {
+   "n": 25,
+   "median": 2.4619150206722367,
+   "min": 1.6026606056316126,
+   "max": 3.7760299030684195,
+   "n_negative": 0,
+   "n_positive": 25,
+   "direction": "raises"
+  },
+  "labels": {
+   "wean_with_copd": 5,
+   "wean_without_copd": 0,
+   "fail_to_wean_by_adding_copd": 5,
+   "wean_to_fail_by_adding_copd": 0
+  },
+  "n_originally_copd": 11
+ },
+ "4.3.2 | 0.40": {
+  "off": {
+   "n": 25,
+   "median": -5.382185087653838,
+   "min": -5.807405958721013,
+   "max": 0.5746903856187799,
+   "n_negative": 24,
+   "n_positive": 1,
+   "direction": "lowers"
+  },
+  "base": {
+   "n": 25,
+   "median": -5.306153454434622,
+   "min": -5.613481764417429,
+   "max": 0.2528505303042081,
+   "n_negative": 24,
+   "n_positive": 1,
+   "direction": "lowers"
+  },
+  "labels": {
+   "wean_with_copd": 0,
+   "wean_without_copd": 1,
+   "fail_to_wean_by_adding_copd": 0,
+   "wean_to_fail_by_adding_copd": 1
+  },
+  "n_originally_copd": 11
+ },
+ "4.4.0 | 0.20": {
+  "off": {
+   "n": 25,
+   "median": -3.2980733894096943,
+   "min": -3.5875449803987323,
+   "max": -1.5698295536086988,
+   "n_negative": 25,
+   "n_positive": 0,
+   "direction": "lowers"
+  },
+  "base": {
+   "n": 25,
+   "median": -3.1522875035785063,
+   "min": -3.430325396885621,
+   "max": -1.3787333184664163,
+   "n_negative": 25,
+   "n_positive": 0,
+   "direction": "lowers"
+  },
+  "labels": {
+   "wean_with_copd": 25,
+   "wean_without_copd": 25,
+   "fail_to_wean_by_adding_copd": 0,
+   "wean_to_fail_by_adding_copd": 0
+  },
+  "n_originally_copd": 4
+ },
+ "4.3.2 | 0.20": {
+  "off": {
+   "n": 25,
+   "median": -14.487231032594309,
+   "min": -15.108527447068553,
+   "max": -7.577898900009032,
+   "n_negative": 25,
+   "n_positive": 0,
+   "direction": "lowers"
+  },
+  "base": {
+   "n": 25,
+   "median": -14.294962117896318,
+   "min": -15.183323284229346,
+   "max": -7.38350155190021,
+   "n_negative": 25,
+   "n_positive": 0,
+   "direction": "lowers"
+  },
+  "labels": {
+   "wean_with_copd": 25,
+   "wean_without_copd": 25,
+   "fail_to_wean_by_adding_copd": 0,
+   "wean_to_fail_by_adding_copd": 0
+  },
+  "n_originally_copd": 4
+ },
+ "reading": {
+  "0.40": "rules 1-2: direction changed between engines (4.3.2 lowers, 4.4.0 raises); located in the patient model (opposite signs before ECMO too)",
+  "0.20": "rule 3: same direction on both engines (lowers); no engine reversal at this severity"
+ }
+}

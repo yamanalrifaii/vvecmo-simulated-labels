@@ -1,0 +1,251 @@
+{
+ "script": "experiments/v3/evidence/standalone_sources.py",
+ "values": {
+  "v22.perfect_ranker_rho0.04": {
+   "value": 0.9259923997464072,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N1_flip_ceiling.v22.rho_0.04.analytic.auc_perfect_ranker",
+   "printed": 0.926,
+   "matches": true
+  },
+  "v22.success_rate_5000": {
+   "value": 0.7924,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N1_flip_ceiling.v22.prevalence"
+  },
+  "v22.uni_auc.pao2_after_fdo2_wean": {
+   "value": 0.9987241511118633,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N6_single_variables.v22",
+   "printed": 0.999,
+   "matches": true
+  },
+  "v22.uni_auc.pao2_first_sweep_step": {
+   "value": 0.999025423605174,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N6_single_variables.v22",
+   "printed": 0.999,
+   "matches": true
+  },
+  "v22.one_cutoff_cv_accuracy_pao2_after_fdo2_wean": {
+   "value": 0.9844,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N6_single_variables.v22.pao2_link.best_threshold_rule.acc_cv5",
+   "printed": 0.984,
+   "matches": true
+  },
+  "v22.one_cutoff_threshold_mmHg": {
+   "value": 84.36509707345236,
+   "source": "experiments/v2/evidence/v22_claim_diff.json (same rule)"
+  },
+  "v22.spearman_fullsupport_hr_vs_entry_severity": {
+   "value": 0.9204795624275091,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N6_single_variables.v22",
+   "printed": 0.92,
+   "matches": true
+  },
+  "v22.label_flip_rate_lambda1": {
+   "value": 0.11403554992729426,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N7_near_threshold.v22.expected_label_flip_rate_lambda_1",
+   "printed": 0.114,
+   "matches": true
+  },
+  "v22.deltas_only_cv_auc_lambda0": {
+   "value": 0.9991827466908658,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N4_noise (sweep-step deltas only, rho 0)",
+   "printed": 0.999,
+   "matches": true
+  },
+  "v22.deltas_only_cv_auc_lambda1": {
+   "value": 0.5140192133553926,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N4_noise (sweep-step deltas only, rho 0)",
+   "printed": 0.514,
+   "matches": true
+  },
+  "v22.model_minus_perfect_ranker.min": {
+   "value": -0.0003244681212833944,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N1_flip_ceiling.v22 (rho 0.02-0.15)",
+   "printed": -0.0003,
+   "matches": true
+  },
+  "v22.model_minus_perfect_ranker.max": {
+   "value": 0.0014147995646807132,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N1_flip_ceiling.v22 (rho 0.02-0.15)",
+   "printed": 0.0014,
+   "matches": true
+  },
+  "v22.k_rho0.04": {
+   "value": 0.8519847994928144,
+   "source": "experiments/v2/evidence/v22_claim_diff.json N.N1_flip_ceiling.v22.rho_0.04.analytic.k",
+   "printed": 0.852,
+   "matches": true
+  },
+  "v22.reserve_mechanisms.model_minus_oracle.min": {
+   "value": -0.0022998240132829917,
+   "source": "experiments/v2/evidence/v22_reserve_variants.json (all mechanisms, both rho_eq)",
+   "printed": -0.0023,
+   "matches": true
+  },
+  "v22.reserve_mechanisms.model_minus_oracle.max": {
+   "value": 0.0006971235964632339,
+   "source": "experiments/v2/evidence/v22_reserve_variants.json (all mechanisms, both rho_eq)",
+   "printed": 0.0007,
+   "matches": true
+  },
+  "v22.n_failures_5000": {
+   "value": 1038,
+   "source": "data/vv_ecmo_pulse_v22_5000.csv weaning_success == 0"
+  },
+  "v22.failures_with_final_pao2_below_70": {
+   "value": 1038,
+   "source": "same, trial_120min_pao2 < 70"
+  },
+  "v22.any_patient_final_ph_below_7.25": {
+   "value": 0,
+   "source": "same, trial_120min_ph < 7.25",
+   "printed": 0,
+   "matches": true
+  },
+  "v22.any_patient_final_rr_above_28": {
+   "value": 0,
+   "source": "same, trial_120min_rr > 28",
+   "printed": 0,
+   "matches": true
+  },
+  "entry_severity.min.v22_5000": {
+   "value": 0.0725,
+   "source": "v22_5000 entry_ards_severity",
+   "printed": 0.0725,
+   "matches": true
+  },
+  "entry_severity.max.v22_5000": {
+   "value": 0.3985,
+   "source": "v22_5000 entry_ards_severity",
+   "printed": 0.3985,
+   "matches": true
+  },
+  "entry_severity.median.v22_5000": {
+   "value": 0.2324999999999999,
+   "source": "v22_5000 entry_ards_severity"
+  },
+  "entry_severity.min.v3_4973": {
+   "value": 0.0725,
+   "source": "v3_4973 entry_severity",
+   "printed": 0.0725,
+   "matches": true
+  },
+  "entry_severity.max.v3_4973": {
+   "value": 0.3985,
+   "source": "v3_4973 entry_severity",
+   "printed": 0.3985,
+   "matches": true
+  },
+  "entry_severity.median.v3_4973": {
+   "value": 0.2329999999999999,
+   "source": "v3_4973 entry_severity"
+  },
+  "v3.n_rows": {
+   "value": 4973,
+   "source": "data/v3/vv_ecmo_v3_spont_5000.csv",
+   "printed": 4973,
+   "matches": true
+  },
+  "v22.membrane_pco2_target_mmHg": {
+   "value": 35.0,
+   "source": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+   "printed": 35,
+   "matches": true
+  },
+  "v22.membrane_po2_slope": {
+   "value": 713.0,
+   "source": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+   "printed": 713,
+   "matches": true
+  },
+  "v22.membrane_po2_offset_mmHg": {
+   "value": 40.0,
+   "source": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+   "printed": 40,
+   "matches": true
+  },
+  "v22.gasoff_refresh_s": {
+   "value": 60.0,
+   "source": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+   "printed": 60,
+   "matches": true
+  },
+  "v22.step_minutes": {
+   "value": 5.0,
+   "source": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+   "printed": 5,
+   "matches": true
+  },
+  "v3.stabilize_s.3b6d6924": {
+   "value": 120.0,
+   "source": "simulations/generate_v3.v3_3b6d6924.py",
+   "printed": 120,
+   "matches": true
+  },
+  "v3.settle_s.3b6d6924": {
+   "value": 600.0,
+   "source": "simulations/generate_v3.v3_3b6d6924.py",
+   "printed": 600,
+   "matches": true
+  },
+  "v3.baseline_s.3b6d6924": {
+   "value": 120.0,
+   "source": "simulations/generate_v3.v3_3b6d6924.py",
+   "printed": 120,
+   "matches": true
+  },
+  "v3.stabilize_s.fde82806": {
+   "value": 120.0,
+   "source": "simulations/generate_v3.v3_fde82806.py",
+   "printed": 120,
+   "matches": true
+  },
+  "v3.settle_s.fde82806": {
+   "value": 600.0,
+   "source": "simulations/generate_v3.v3_fde82806.py",
+   "printed": 600,
+   "matches": true
+  },
+  "v3.baseline_s.fde82806": {
+   "value": 120.0,
+   "source": "simulations/generate_v3.v3_fde82806.py",
+   "printed": 120,
+   "matches": true
+  },
+  "eval.reserve_seeds": {
+   "value": [
+    "3000",
+    "3020"
+   ],
+   "source": "experiments/v2_experiments.py SEEDS (3000-3019)"
+  },
+  "eval.deployed_seed": {
+   "value": 3010.0,
+   "source": "experiments/v2_experiments.py",
+   "printed": 3010,
+   "matches": true
+  },
+  "eval.rhos": {
+   "value": "[0.0, 0.02, 0.04, 0.05, 0.08, 0.10, 0.15]",
+   "source": "experiments/v2_experiments.py"
+  },
+  "eval.lambdas": {
+   "value": "[0.0, 0.25, 0.5, 1.0, 1.5, 2.0]",
+   "source": "experiments/v2_experiments.py"
+  },
+  "eval.cv": {
+   "value": "5",
+   "source": "experiments/v2_experiments.py cv_auc (5-fold, shuffled, stratified)"
+  },
+  "eval.heldout_test_size": {
+   "value": 0.2,
+   "source": "experiments/v2_experiments.py",
+   "printed": 0.2,
+   "matches": true
+  },
+  "eval.noise_repetitions": {
+   "value": "5",
+   "source": "experiments/v2_experiments.py e4()"
+  }
+ },
+ "mismatches": []
+}

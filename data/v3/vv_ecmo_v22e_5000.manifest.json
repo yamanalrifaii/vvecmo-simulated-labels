@@ -1,0 +1,140 @@
+{
+ "dataset": "vv_ecmo_v22e_5000.csv",
+ "config": {
+  "generator_sha256": "fd3f2f8375f40c72c8b2b77940e472f63f7d81938ec15c537b67e86d6224db45",
+  "profile_code_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+  "driver_sha256": "b1067d98d0377d4d7ca66fc2a94d44a2d086a03398dd469f658c17bc3f8bd344",
+  "local_patch_sha256": null,
+  "v3_defaults": {
+   "pulse_release": "REL_4_3_2",
+   "pulse_commit": "e8a36497b8ba78e788dc201a6baf74e1c297c56f",
+   "blood_flow_L_min": 4.0,
+   "sweep_full_L_min": 4.0,
+   "fdo2_steps": [
+    0.8,
+    0.6,
+    0.4,
+    0.21
+   ],
+   "sweep_steps_L_min": [
+    3.0,
+    2.0,
+    1.0
+   ],
+   "step_min": 5.0,
+   "sweep_step_min": 10.0,
+   "offsweep_min": 125,
+   "offsweep_readings_min": [
+    5,
+    20,
+    35,
+    65,
+    125
+   ],
+   "log_s": 30,
+   "sustain_n": 3,
+   "med_n": 5,
+   "label_rule_version": "v3.1-sustained",
+   "settle_s": 600,
+   "stabilize_s": 120,
+   "baseline_s": 120,
+   "spontaneous_fio2": 0.3,
+   "vent_fio2": 0.6,
+   "vent_peep_cmH2O": 10.0,
+   "vent_pip_cmH2O": 20.0,
+   "vent_backup_rr": 10.0,
+   "vent_ti_s": 1.0,
+   "vent_slope_s": 0.1,
+   "vent_ypiece_mL": null,
+   "vent_connection_mL": null,
+   "vent_vt_ml_per_kg_pbw": null,
+   "vent_vc_flow_L_min": 50.0,
+   "vent_pc_vt_ml_per_kg_pbw": null,
+   "vent_pc_titrate_at_s": [
+    150,
+    300,
+    450
+   ],
+   "vent_pc_titrate_window_n": 3,
+   "vent_pc_dp_bounds_cmH2O": [
+    5.0,
+    40.0
+   ],
+   "bmr_from_pbw": null,
+   "copd_bronchitis": 0.2,
+   "copd_emphysema": 0.3,
+   "fibrosis": 0.2,
+   "membrane_pco2_mmHg": 35.0,
+   "membrane_po2_slope": 713.0,
+   "gasoff_refresh_s": 60.0,
+   "v22_schedule": 0
+  },
+  "seed": 20261010,
+  "start": 0,
+  "severity_grid": null,
+  "entry_retire": {
+   "fast": 0.37,
+   "medium": 0.12,
+   "slow": -0.18
+  },
+  "arms": [
+   "spontaneous"
+  ],
+  "overrides": {},
+  "generator_432_sha256": "15e8f1bcf9f896a2f969d57e2b54f3ee313dfae3fa910ac0e988e833e9c961c0",
+  "driver_432_sha256": "d9f4808a3b65d3ce7d029aa9129514a7ef06bdcee0af2bdeaf96f55aaca97429"
+ },
+ "args": {
+  "arm": "spontaneous",
+  "seed": 20261010,
+  "n": 5000,
+  "start": 0,
+  "severity_grid": null,
+  "entry_retire": "0.37,0.12,-0.18",
+  "out": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v22e_5000.csv",
+  "timeseries_dir": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v22e_5000_ts",
+  "logs_dir": "/root/ecmo-weaning-system/data/v3/vv_ecmo_v22e_5000_logs",
+  "workers": 32,
+  "pulse_root": "/root/pulse-build/install",
+  "resume": false,
+  "set": [],
+  "overrides": {},
+  "grid": null,
+  "retire": {
+   "fast": 0.37,
+   "medium": 0.12,
+   "slow": -0.18
+  },
+  "arms": [
+   "spontaneous"
+  ]
+ },
+ "host": "fc279a1d6253",
+ "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+ "cpu_count": 256,
+ "workers": 32,
+ "seed_rule": "patient i (0-based, global) uses random.seed(seed+i) and np.random.seed(seed+i)",
+ "started": "2026-11-06T14:29:59",
+ "sessions": [
+  {
+   "started": "2026-11-06T14:29:59",
+   "rows_already_done": 0,
+   "workers": 32
+  },
+  {
+   "started": "2026-11-08T13:42:22",
+   "rows_already_done": 3711,
+   "workers": 80,
+   "finished": "2026-11-08T20:40:31",
+   "wall_s": 25088.7,
+   "rows_written": 1289,
+   "errors": 0
+  }
+ ],
+ "finished": "2026-11-08T20:40:31",
+ "wall_s": 25088.7,
+ "rows_written": 1289,
+ "errors": 0,
+ "errors_file": null,
+ "output_sha256": "93e47a93d129675b6ae86467528f839b0dd5d13760db8a75d526f50084015801"
+}

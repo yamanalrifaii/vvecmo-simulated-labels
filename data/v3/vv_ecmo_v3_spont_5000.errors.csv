@@ -1,0 +1,233 @@
+patient_id,patient_index,arm,error,traceback
+VV_0082,81,spontaneous,RuntimeError('VV_0082: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0082: initialize_engine failed
+"
+VV_0174,173,spontaneous,RuntimeError('VV_0174: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0174: initialize_engine failed
+"
+VV_0174,173,spontaneous,RuntimeError('VV_0174: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0174: initialize_engine failed
+"
+VV_0082,81,spontaneous,RuntimeError('VV_0082: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0082: initialize_engine failed
+"
+VV_0511,510,spontaneous,RuntimeError('VV_0511: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0511: initialize_engine failed
+"
+VV_0590,589,spontaneous,RuntimeError('VV_0590: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0590: initialize_engine failed
+"
+VV_0909,908,spontaneous,RuntimeError('VV_0909: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0909: initialize_engine failed
+"
+VV_1802,1801,spontaneous,RuntimeError('VV_1802: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_1802: initialize_engine failed
+"
+VV_1829,1828,spontaneous,RuntimeError('VV_1829: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_1829: initialize_engine failed
+"
+VV_1873,1872,spontaneous,RuntimeError('VV_1873: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_1873: initialize_engine failed
+"
+VV_1901,1900,spontaneous,RuntimeError('VV_1901: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_1901: initialize_engine failed
+"
+VV_2083,2082,spontaneous,RuntimeError('VV_2083: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_2083: initialize_engine failed
+"
+VV_2347,2346,spontaneous,RuntimeError('VV_2347: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_2347: initialize_engine failed
+"
+VV_2475,2474,spontaneous,RuntimeError('VV_2475: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_2475: initialize_engine failed
+"
+VV_2495,2494,spontaneous,RuntimeError('VV_2495: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_2495: initialize_engine failed
+"
+VV_2531,2530,spontaneous,RuntimeError('VV_2531: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_2531: initialize_engine failed
+"
+VV_3061,3060,spontaneous,RuntimeError('VV_3061: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3061: initialize_engine failed
+"
+VV_3347,3346,spontaneous,RuntimeError('VV_3347: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3347: initialize_engine failed
+"
+VV_3349,3348,spontaneous,RuntimeError('VV_3349: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3349: initialize_engine failed
+"
+VV_3581,3580,spontaneous,RuntimeError('VV_3581: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3581: initialize_engine failed
+"
+VV_3674,3673,spontaneous,RuntimeError('VV_3674: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3674: initialize_engine failed
+"
+VV_3713,3712,spontaneous,RuntimeError('VV_3713: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3713: initialize_engine failed
+"
+VV_3787,3786,spontaneous,RuntimeError('VV_3787: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3787: initialize_engine failed
+"
+VV_3816,3815,spontaneous,RuntimeError('VV_3816: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_3816: initialize_engine failed
+"
+VV_4025,4024,spontaneous,RuntimeError('VV_4025: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_4025: initialize_engine failed
+"
+VV_4091,4090,spontaneous,RuntimeError('VV_4091: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_4091: initialize_engine failed
+"
+VV_4275,4274,spontaneous,RuntimeError('VV_4275: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_4275: initialize_engine failed
+"
+VV_4660,4659,spontaneous,RuntimeError('VV_4660: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_4660: initialize_engine failed
+"
+VV_4853,4852,spontaneous,RuntimeError('VV_4853: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/root/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/root/ecmo-weaning-system/simulations/generate_v3.py"", line 337, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_4853: initialize_engine failed
+"

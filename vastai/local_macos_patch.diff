@@ -1,0 +1,9 @@
+495c495,496
+<     // Destructing std::jthread objects in 'workers' vector automatically joins
+---
+>     // local macOS patch (Apple libc++ has no std::jthread): join explicitly
+>     for (auto& w : workers) if (w.joinable()) w.join();
+499c500
+<   std::vector<std::jthread> workers;
+---
+>   std::vector<std::thread> workers;

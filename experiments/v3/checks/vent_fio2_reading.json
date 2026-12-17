@@ -1,0 +1,131 @@
+{
+ "patients": 199,
+ "fio2_030": {
+  "n": 199,
+  "success": 0.6582914572864321,
+  "failures": 68,
+  "first_criteria": {
+   "RR > 28": 58,
+   "PaO2 < 70": 7,
+   "PaO2 < 70 + RR > 28": 3
+  },
+  "success_by_severity": {
+   "0.05": 0.92,
+   "0.10": 1.0,
+   "0.15": 0.92,
+   "0.20": 0.68,
+   "0.25": 0.52,
+   "0.30": 0.56,
+   "0.35": 0.2916666666666667,
+   "0.40": 0.36
+  },
+  "readiness_failures_med": 7,
+  "baseline_pao2_median": 79.59607710342326,
+  "off_125min_pao2_median": 78.6648623259419,
+  "fio2_readback_ok": 199
+ },
+ "fio2_060": {
+  "n": 199,
+  "success": 0.6834170854271356,
+  "failures": 63,
+  "first_criteria": {
+   "RR > 28": 63
+  },
+  "success_by_severity": {
+   "0.05": 0.92,
+   "0.10": 1.0,
+   "0.15": 0.92,
+   "0.20": 0.72,
+   "0.25": 0.6,
+   "0.30": 0.6,
+   "0.35": 0.3333333333333333,
+   "0.40": 0.36
+  },
+  "readiness_failures_med": 1,
+  "baseline_pao2_median": 137.1996163331313,
+  "off_125min_pao2_median": 154.7270483097842,
+  "fio2_readback_ok": 199
+ },
+ "labels_vs_fio2_060": {
+  "changed": 5,
+  "wean_at_060_fail_at_030": 5,
+  "fail_at_060_wean_at_030": 0
+ },
+ "pao2_first": {
+  "n": 10,
+  "share_of_failures": 0.14705882352941177
+ },
+ "reading": "F1: PaO2 first in 10 of 68 failures: oxygen starts failures at FiO2 0.30",
+ "descriptive_pao2_first_patients": [
+  {
+   "patient": "VV_0015",
+   "severity": 0.35,
+   "minutes": 3.0,
+   "with_rr": false,
+   "at_060": "fail, RR at 7.0 min"
+  },
+  {
+   "patient": "VV_0023",
+   "severity": 0.35,
+   "minutes": 0.5,
+   "with_rr": true,
+   "at_060": "fail, RR at 2.5 min"
+  },
+  {
+   "patient": "VV_0032",
+   "severity": 0.4,
+   "minutes": 1.5,
+   "with_rr": false,
+   "at_060": "fail, RR at 5.5 min"
+  },
+  {
+   "patient": "VV_0104",
+   "severity": 0.4,
+   "minutes": 6.5,
+   "with_rr": true,
+   "at_060": "fail, RR at 12.5 min"
+  },
+  {
+   "patient": "VV_0136",
+   "severity": 0.4,
+   "minutes": 1.5,
+   "with_rr": false,
+   "at_060": "fail, RR at 5.5 min"
+  },
+  {
+   "patient": "VV_0152",
+   "severity": 0.4,
+   "minutes": 3.0,
+   "with_rr": false,
+   "at_060": "fail, RR at 19.0 min"
+  },
+  {
+   "patient": "VV_0167",
+   "severity": 0.35,
+   "minutes": 2.0,
+   "with_rr": false,
+   "at_060": "fail, RR at 6.0 min"
+  },
+  {
+   "patient": "VV_0184",
+   "severity": 0.4,
+   "minutes": 0.5,
+   "with_rr": true,
+   "at_060": "fail, RR at 2.0 min"
+  },
+  {
+   "patient": "VV_0192",
+   "severity": 0.4,
+   "minutes": 2.0,
+   "with_rr": false,
+   "at_060": "fail, RR at 7.0 min"
+  },
+  {
+   "patient": "VV_0198",
+   "severity": 0.3,
+   "minutes": 1.0,
+   "with_rr": false,
+   "at_060": "fail, RR at 6.0 min"
+  }
+ ]
+}

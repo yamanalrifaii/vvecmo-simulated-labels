@@ -1,0 +1,9 @@
+patient_id,patient_index,arm,error,traceback
+VV_0083,82,ventilated,RuntimeError('VV_0083: initialize_engine failed'),"Traceback (most recent call last):
+  File ""/Users/yamanalrifai/ecmo-weaning-system/simulations/run_v3.py"", line 43, in task
+    row = G3.simulate_patient(
+          ^^^^^^^^^^^^^^^^^^^^
+  File ""/Users/yamanalrifai/ecmo-weaning-system/simulations/generate_v3.py"", line 375, in simulate_patient
+    raise RuntimeError(f'{pid}: initialize_engine failed')
+RuntimeError: VV_0083: initialize_engine failed
+"

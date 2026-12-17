@@ -1,0 +1,2941 @@
+{
+ "values": {
+  "e1.not_ready_elso_table_5.n": 0,
+  "e1.not_ready_elso_table_5.served_as": "observed",
+  "e1.decompensates_during_fdo2_wean.n": 0,
+  "e1.decompensates_during_fdo2_wean.served_as": "observed",
+  "e1.decompensates_at_first_sweep_step_4_3_l_min.n": 0,
+  "e1.decompensates_at_first_sweep_step_4_3_l_min.served_as": "observed",
+  "e1.fails_later_in_the_sweep_wean.n": 0,
+  "e1.fails_later_in_the_sweep_wean.served_as": "predicted",
+  "e1.fails_the_off_sweep_challenge_elso_step_4.n": 998,
+  "e1.fails_the_off_sweep_challenge_elso_step_4.served_as": "predicted",
+  "e1.weans.n": 4002,
+  "e1.weans.served_as": "predicted",
+  "e2.demographics_only.n_features": 8,
+  "e2.demographics_only.auc_rho0": 0.961,
+  "e2.demographics_only.auc_rho004_mean": 0.888,
+  "e2.demographics_only.auc_rho004_sd": 0.006,
+  "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.n_features": 7,
+  "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho0": 0.999,
+  "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho004_mean": 0.922,
+  "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho004_sd": 0.005,
+  "e2.after_fdo2_wean_to_0.21_full_sweep.n_features": 7,
+  "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho0": 1.0,
+  "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho004_mean": 0.923,
+  "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho004_sd": 0.005,
+  "e2.values_at_first_sweep_step_3_l_min.n_features": 7,
+  "e2.values_at_first_sweep_step_3_l_min.auc_rho0": 1.0,
+  "e2.values_at_first_sweep_step_3_l_min.auc_rho004_mean": 0.922,
+  "e2.values_at_first_sweep_step_3_l_min.auc_rho004_sd": 0.005,
+  "e2.sweep_step_response_deltas_only.n_features": 7,
+  "e2.sweep_step_response_deltas_only.auc_rho0": 0.999,
+  "e2.sweep_step_response_deltas_only.auc_rho004_mean": 0.919,
+  "e2.sweep_step_response_deltas_only.auc_rho004_sd": 0.006,
+  "e2.deployed_set_29.n_features": 29,
+  "e2.deployed_set_29.auc_rho0": 1.0,
+  "e2.deployed_set_29.auc_rho004_mean": 0.923,
+  "e2.deployed_set_29.auc_rho004_sd": 0.004,
+  "e3.rho0.induced_rate": 0.0,
+  "e3.rho0.cv_auc_mean": 1.0,
+  "e3.rho0.cv_auc_sd": 0.0,
+  "e3.rho0.auc_vs_clean_labels": 1.0,
+  "e3.rho0.02.induced_rate": 0.0196,
+  "e3.rho0.02.cv_auc_mean": 0.959,
+  "e3.rho0.02.cv_auc_sd": 0.004,
+  "e3.rho0.02.auc_vs_clean_labels": 0.999,
+  "e3.rho0.04.induced_rate": 0.0392,
+  "e3.rho0.04.cv_auc_mean": 0.923,
+  "e3.rho0.04.cv_auc_sd": 0.004,
+  "e3.rho0.04.auc_vs_clean_labels": 0.999,
+  "e3.rho0.05.induced_rate": 0.0497,
+  "e3.rho0.05.cv_auc_mean": 0.906,
+  "e3.rho0.05.cv_auc_sd": 0.005,
+  "e3.rho0.05.auc_vs_clean_labels": 0.999,
+  "e3.rho0.08.induced_rate": 0.079,
+  "e3.rho0.08.cv_auc_mean": 0.861,
+  "e3.rho0.08.cv_auc_sd": 0.007,
+  "e3.rho0.08.auc_vs_clean_labels": 0.998,
+  "e3.rho0.1.induced_rate": 0.0984,
+  "e3.rho0.1.cv_auc_mean": 0.833,
+  "e3.rho0.1.cv_auc_sd": 0.008,
+  "e3.rho0.1.auc_vs_clean_labels": 0.998,
+  "e3.rho0.15.induced_rate": 0.1486,
+  "e3.rho0.15.cv_auc_mean": 0.771,
+  "e3.rho0.15.cv_auc_sd": 0.007,
+  "e3.rho0.15.auc_vs_clean_labels": 0.998,
+  "e4.lam0.rho0.cv_auc_mean": 0.9998,
+  "e4.lam0.rho0.cv_auc_sd": 0.0,
+  "e4.lam0.rho0.04.cv_auc_mean": 0.9232,
+  "e4.lam0.rho0.04.cv_auc_sd": 0.0044,
+  "e4.lam0.25.rho0.cv_auc_mean": 0.9991,
+  "e4.lam0.25.rho0.cv_auc_sd": 0.0001,
+  "e4.lam0.25.rho0.04.cv_auc_mean": 0.9212,
+  "e4.lam0.25.rho0.04.cv_auc_sd": 0.0051,
+  "e4.lam0.5.rho0.cv_auc_mean": 0.9985,
+  "e4.lam0.5.rho0.cv_auc_sd": 0.0001,
+  "e4.lam0.5.rho0.04.cv_auc_mean": 0.9207,
+  "e4.lam0.5.rho0.04.cv_auc_sd": 0.0055,
+  "e4.lam1.rho0.cv_auc_mean": 0.9969,
+  "e4.lam1.rho0.cv_auc_sd": 0.0002,
+  "e4.lam1.rho0.04.cv_auc_mean": 0.9191,
+  "e4.lam1.rho0.04.cv_auc_sd": 0.006,
+  "e4.lam1.5.rho0.cv_auc_mean": 0.9945,
+  "e4.lam1.5.rho0.cv_auc_sd": 0.0002,
+  "e4.lam1.5.rho0.04.cv_auc_mean": 0.9167,
+  "e4.lam1.5.rho0.04.cv_auc_sd": 0.006,
+  "e4.lam2.rho0.cv_auc_mean": 0.9915,
+  "e4.lam2.rho0.cv_auc_sd": 0.0003,
+  "e4.lam2.rho0.04.cv_auc_mean": 0.9139,
+  "e4.lam2.rho0.04.cv_auc_sd": 0.0059,
+  "e5.extremely_randomized_trees.auc": 0.939,
+  "e5.extremely_randomized_trees.delong_p_vs_lr": 0.936,
+  "e5.extremely_randomized_trees.brier": 0.038,
+  "e5.extremely_randomized_trees.acc": 0.961,
+  "e5.extremely_randomized_trees.seed_mean": 0.924,
+  "e5.extremely_randomized_trees.seed_sd": 0.013,
+  "e5.random_forest.auc": 0.939,
+  "e5.random_forest.delong_p_vs_lr": 0.923,
+  "e5.random_forest.brier": 0.037,
+  "e5.random_forest.acc": 0.962,
+  "e5.random_forest.seed_mean": 0.925,
+  "e5.random_forest.seed_sd": 0.013,
+  "e5.logistic_reg._deployed.auc": 0.938,
+  "e5.logistic_reg._deployed.brier": 0.046,
+  "e5.logistic_reg._deployed.acc": 0.951,
+  "e5.logistic_reg._deployed.seed_mean": 0.923,
+  "e5.logistic_reg._deployed.seed_sd": 0.01,
+  "e5.xgboost.auc": 0.938,
+  "e5.xgboost.delong_p_vs_lr": 0.987,
+  "e5.xgboost.brier": 0.037,
+  "e5.xgboost.acc": 0.962,
+  "e5.xgboost.seed_mean": 0.923,
+  "e5.xgboost.seed_sd": 0.014,
+  "e5.gaussian_naive_bayes.auc": 0.935,
+  "e5.gaussian_naive_bayes.delong_p_vs_lr": 0.538,
+  "e5.gaussian_naive_bayes.brier": 0.105,
+  "e5.gaussian_naive_bayes.acc": 0.887,
+  "e5.gaussian_naive_bayes.seed_mean": 0.918,
+  "e5.gaussian_naive_bayes.seed_sd": 0.013,
+  "e5.svm_rbf.auc": 0.935,
+  "e5.svm_rbf.delong_p_vs_lr": 0.633,
+  "e5.svm_rbf.brier": 0.042,
+  "e5.svm_rbf.acc": 0.952,
+  "e5.svm_rbf.seed_mean": 0.925,
+  "e5.svm_rbf.seed_sd": 0.014,
+  "e5.gradient_boosting.auc": 0.933,
+  "e5.gradient_boosting.delong_p_vs_lr": 0.382,
+  "e5.gradient_boosting.brier": 0.039,
+  "e5.gradient_boosting.acc": 0.96,
+  "e5.gradient_boosting.seed_mean": 0.923,
+  "e5.gradient_boosting.seed_sd": 0.013,
+  "e5.lightgbm.auc": 0.927,
+  "e5.lightgbm.delong_p_vs_lr": 0.141,
+  "e5.lightgbm.brier": 0.037,
+  "e5.lightgbm.acc": 0.961,
+  "e5.lightgbm.seed_mean": 0.922,
+  "e5.lightgbm.seed_sd": 0.012,
+  "e5.k_nn_k_25.auc": 0.923,
+  "e5.k_nn_k_25.delong_p_vs_lr": 0.009,
+  "e5.k_nn_k_25.brier": 0.052,
+  "e5.k_nn_k_25.acc": 0.94,
+  "e5.k_nn_k_25.seed_mean": 0.917,
+  "e5.k_nn_k_25.seed_sd": 0.013,
+  "e5.mlp_64_32_16.auc": 0.911,
+  "e5.mlp_64_32_16.delong_p_vs_lr": 0.002,
+  "e5.mlp_64_32_16.brier": 0.063,
+  "e5.mlp_64_32_16.acc": 0.933,
+  "e5.mlp_64_32_16.seed_mean": 0.913,
+  "e5.mlp_64_32_16.seed_sd": 0.013,
+  "e5.majority_baseline.auc": 0.5,
+  "e5.majority_baseline.brier": 0.168,
+  "e5.majority_baseline.acc": 0.787,
+  "e6.rho": 0.04,
+  "e6.reserve_seed": 3010,
+  "e6.n_train": 4000,
+  "e6.n_test": 1000,
+  "e6.test_positive_rate": 0.787,
+  "e6.cohort_positive_rate": 0.8004,
+  "e6.auc": 0.938,
+  "e6.auc_ci95.lo": 0.913,
+  "e6.auc_ci95.hi": 0.962,
+  "e6.brier": 0.046,
+  "e6.acc_at_0_5": 0.951,
+  "e6.youden_threshold": 0.731,
+  "e6.recall_wean": 0.986,
+  "e6.recall_fail": 0.822,
+  "e6.TP": 776,
+  "e6.TN": 175,
+  "e6.FP": 38,
+  "e6.FN": 11,
+  "e6.false_go_share_of_true_failures": 0.178,
+  "e6.n_perturbed_in_test": 35,
+  "e6.share_of_errors_from_perturbed": 0.694,
+  "e6.error_rate_perturbed": 0.971,
+  "e6.error_rate_clean": 0.016,
+  "e6.false_go_from_perturbed": 24,
+  "e6.acc_vs_clean_labels": 0.984,
+  "e6.coef.d_spo2": 1.6705,
+  "e6.coef.pre_hr": -1.2889,
+  "e6.coef.sw_hr": -1.2807,
+  "e6.coef.sw_spo2": 1.1114,
+  "e6.coef.pre_spo2": 0.974,
+  "e6.coef.d_paco2": 0.9018,
+  "e6.coef.pre_pao2": -0.8654,
+  "e6.coef.d_ph": -0.8513,
+  "e6.coef.sw_pao2": -0.8086,
+  "e6.coef.bsa": 0.4964,
+  "e6.coef.d_pao2": 0.2905,
+  "e6.coef.sex": 0.2872,
+  "e6.coef.pre_paco2": -0.2846,
+  "e6.coef.pre_ph": 0.2277,
+  "e6.coef.d_hr": 0.1865,
+  "e6.coef.has_pulmonary_fibrosis": -0.1573,
+  "e6.coef.sw_rr": -0.1542,
+  "e6.coef.pre_rr": -0.1531,
+  "e6.coef.ards_severity": -0.124,
+  "e6.coef.days_on_ecmo": 0.0653,
+  "e6.coef.has_copd": 0.065,
+  "e6.coef.age": 0.0645,
+  "e6.coef.d_rr": -0.0452,
+  "e6.coef.sw_ph": -0.0451,
+  "e6.coef.etiology": -0.0227,
+  "e6.coef.d_map": 0.0211,
+  "e6.coef.pre_map": -0.0114,
+  "e6.coef.sw_map": -0.0077,
+  "e6.coef.sw_paco2": 0.0005,
+  "e7.ards_included.rho0.demographics_only": 0.961,
+  "e7.ards_included.rho0.plus_trial_response": 1.0,
+  "e7.ards_included.rho0.delta": 0.039,
+  "e7.ards_included.rho0.04.demographics_only": 0.888,
+  "e7.ards_included.rho0.04.plus_trial_response": 0.923,
+  "e7.ards_included.rho0.04.delta": 0.035,
+  "e7.ards_excluded.rho0.demographics_only": 0.897,
+  "e7.ards_excluded.rho0.plus_trial_response": 1.0,
+  "e7.ards_excluded.rho0.delta": 0.103,
+  "e7.ards_excluded.rho0.04.demographics_only": 0.835,
+  "e7.ards_excluded.rho0.04.plus_trial_response": 0.923,
+  "e7.ards_excluded.rho0.04.delta": 0.088,
+  "e8.rho0.full_support_only.held_out_auc": 1.0,
+  "e8.rho0.full_support_only.delong_p_vs_deployed": 0.79,
+  "e8.rho0.full_support_only.seed_mean": 1.0,
+  "e8.rho0.full_support_only.seed_sd": 0.0,
+  "e8.rho0.fdo2_wean.held_out_auc": 1.0,
+  "e8.rho0.fdo2_wean.delong_p_vs_deployed": 0.284,
+  "e8.rho0.fdo2_wean.seed_mean": 1.0,
+  "e8.rho0.fdo2_wean.seed_sd": 0.0,
+  "e8.rho0.first_sweep_step.held_out_auc": 1.0,
+  "e8.rho0.first_sweep_step.seed_mean": 1.0,
+  "e8.rho0.first_sweep_step.seed_sd": 0.0,
+  "e8.rho0.04.full_support_only.held_out_auc": 0.935,
+  "e8.rho0.04.full_support_only.delong_p_vs_deployed": 0.26,
+  "e8.rho0.04.full_support_only.seed_mean": 0.922,
+  "e8.rho0.04.full_support_only.seed_sd": 0.01,
+  "e8.rho0.04.fdo2_wean.held_out_auc": 0.935,
+  "e8.rho0.04.fdo2_wean.delong_p_vs_deployed": 0.307,
+  "e8.rho0.04.fdo2_wean.seed_mean": 0.923,
+  "e8.rho0.04.fdo2_wean.seed_sd": 0.01,
+  "e8.rho0.04.first_sweep_step.held_out_auc": 0.938,
+  "e8.rho0.04.first_sweep_step.seed_mean": 0.923,
+  "e8.rho0.04.first_sweep_step.seed_sd": 0.01,
+  "e8.rho0.1.full_support_only.held_out_auc": 0.839,
+  "e8.rho0.1.full_support_only.delong_p_vs_deployed": 0.692,
+  "e8.rho0.1.full_support_only.seed_mean": 0.828,
+  "e8.rho0.1.full_support_only.seed_sd": 0.014,
+  "e8.rho0.1.fdo2_wean.held_out_auc": 0.843,
+  "e8.rho0.1.fdo2_wean.delong_p_vs_deployed": 0.261,
+  "e8.rho0.1.fdo2_wean.seed_mean": 0.828,
+  "e8.rho0.1.fdo2_wean.seed_sd": 0.015,
+  "e8.rho0.1.first_sweep_step.held_out_auc": 0.837,
+  "e8.rho0.1.first_sweep_step.seed_mean": 0.829,
+  "e8.rho0.1.first_sweep_step.seed_sd": 0.013,
+  "check.deployed_n_features": 29,
+  "check.e2.full_support.rho0.cv_auc": 0.9994,
+  "check.e3.rho0.04.seed3010.induced_rate": 0.0376,
+  "check.e3.rho0.04.seed3010.cv_auc": 0.9313,
+  "check.e3.rho0.04.seed3010.cv_auc_6dp": 0.93132,
+  "check.e3.rho0.04.seed3010.rank_among_20_seeds(1=highest)": 1,
+  "check.e3.rho0.04.20seed.cv_auc_mean": 0.9231,
+  "check.e3.rho0.04.20seed.cv_auc_sd": 0.0039,
+  "check.e3.rho0.04.20seed.cv_auc_min": 0.9165,
+  "check.e3.rho0.04.20seed.cv_auc_max": 0.9313,
+  "check.e6.n_train": 4000,
+  "check.e6.n_test": 1000,
+  "check.e6.auc": 0.9385,
+  "check.e6.auc_6dp": 0.93846,
+  "check.e6.brier": 0.0462,
+  "check.e6.acc_at_0_5": 0.951,
+  "check.e6.TP": 776,
+  "check.e6.TN": 175,
+  "check.e6.FP": 38,
+  "check.e6.FN": 11,
+  "check.e6.recall_wean": 0.986,
+  "check.e6.recall_fail": 0.8216,
+  "check.e6.n_perturbed_in_test": 35,
+  "check.e6.test_positive_rate": 0.787,
+  "check.e6.acc_vs_clean_labels": 0.984,
+  "uni_auc.bf_4_0L_pao2": 0.9871,
+  "uni_auc_raw.bf_4_0L_pao2": 0.9871,
+  "uni_auc.fdo2_21pct_pao2": 0.9997,
+  "uni_auc_raw.fdo2_21pct_pao2": 0.9997,
+  "uni_auc.sg_75pct_pao2": 0.9999,
+  "uni_auc_raw.sg_75pct_pao2": 0.9999,
+  "uni_auc.entry_ards_severity": 0.9897,
+  "uni_auc_raw.entry_ards_severity": 0.0103,
+  "uni_auc.age": 0.5017,
+  "uni_auc_raw.age": 0.4983,
+  "uni_auc.pulse_copd_condition": 0.5993,
+  "uni_auc_raw.pulse_copd_condition": 0.4007,
+  "uni_auc.pulse_fibrosis_condition": 0.8058,
+  "uni_auc_raw.pulse_fibrosis_condition": 0.1942,
+  "uni_auc.bf_4_0L_paco2": 0.9139,
+  "uni_auc_raw.bf_4_0L_paco2": 0.0861,
+  "uni_auc.sg_75pct_paco2": 0.9259,
+  "uni_auc_raw.sg_75pct_paco2": 0.0741,
+  "pao2_link.n": 5000,
+  "pao2_link.pearson_r": 0.9955,
+  "pao2_link.slope": 1.1725,
+  "pao2_link.intercept": -16.939,
+  "pao2_link.resid_sd_mmHg": 0.874,
+  "pao2_link.resid_sd_ddof0_mmHg": 0.874,
+  "pao2_link.frac_pred_within_1sd_of_70": 0.047,
+  "pao2_link.n_pred_within_1sd_of_70": 235,
+  "pao2_link.frac_obs_within_1sd_of_70": 0.0456,
+  "pao2_link.fdo2_21pct_pao2_threshold_for_70": 74.15,
+  "pao2_link.r2": 0.991,
+  "cal.ols.n_rows": 125,
+  "cal.ols.severity_levels": [
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35
+  ],
+  "cal.ols.r2": 0.9317,
+  "cal.ols.resid_sd_mmHg": 2.199,
+  "cal.ols.resid_sd_ddof0_mmHg": 2.136,
+  "cal.ols.coef.intercept": 103.481,
+  "cal.ols.coef.sev": -102.7535,
+  "cal.ols.coef.sex": -0.3345,
+  "cal.ols.coef.age": 0.0589,
+  "cal.ols.coef.bmi": -0.2407,
+  "cal.ols.coef.copd": -5.0461,
+  "cal.ols.coef.fib": -2.7216,
+  "cal.ols.rule_accuracy_vs_label": 0.936,
+  "cal.pilot_rows.observed_success": 0.576,
+  "cal.pilot_rows.predicted_success": 0.544,
+  "cal.pilot_v2.success_at_sev0.15": 1.0,
+  "cal.pilot_v2.success_at_sev0.2": 1.0,
+  "cal.pilot_v2.success_at_sev0.25": 0.88,
+  "cal.pilot_v2.success_at_sev0.3": 0.0,
+  "cal.pilot_v2.success_at_sev0.35": 0.0,
+  "cal.pilot_v2_all.success_at_sev0.05": 1.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.05": 91.62,
+  "cal.pilot_v2_all.success_at_sev0.1": 1.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.1": 88.85,
+  "cal.pilot_v2_all.success_at_sev0.15": 1.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.15": 84.78,
+  "cal.pilot_v2_all.success_at_sev0.2": 1.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.2": 80.27,
+  "cal.pilot_v2_all.success_at_sev0.25": 0.88,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.25": 72.87,
+  "cal.pilot_v2_all.success_at_sev0.3": 0.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.3": 64.25,
+  "cal.pilot_v2_all.success_at_sev0.35": 0.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.35": 63.6,
+  "cal.pilot_v2_all.success_at_sev0.4": 0.0,
+  "cal.pilot_v2_all.median_trial120_pao2_at_sev0.4": 62.18,
+  "cal.replay.rehearsal_seed777_n200.predicted_success": 0.81,
+  "cal.replay.full_seed20261010_n5000.predicted_success": 0.7904,
+  "cal.replay.full_default_retire.predicted_success": 0.9322,
+  "cal.replay.rehearsal_default_retire.predicted_success": 0.915,
+  "cal.replay.default_retire": {
+   "fast": 0.8,
+   "medium": 0.55,
+   "slow": 0.25
+  },
+  "cal.replay.calibrated_retire": {
+   "fast": 0.565,
+   "medium": 0.315,
+   "slow": 0.015
+  },
+  "cal.replay.retire_offset_fast": -0.235,
+  "cal.replay.retire_offset_medium": -0.235,
+  "cal.replay.retire_offset_slow": -0.235,
+  "cal.replay.full.entry_sev_median": 0.171,
+  "cal.replay.full_default.entry_sev_median": 0.0975,
+  "cal.observed.rehearsal_success": 0.82,
+  "cal.observed.rehearsal_n": 200,
+  "cal.observed.v2_success": 0.8004,
+  "cal.replay.full.rule_accuracy_vs_observed_label": 0.96,
+  "cal.replay.rehearsal.rule_accuracy_vs_observed_label": 0.96,
+  "cal.replay.profile_match_200.age": "200/200",
+  "cal.replay.profile_match_200.weight": "200/200",
+  "cal.replay.profile_match_200.height": "200/200",
+  "cal.replay.profile_match_200.has_copd": "200/200",
+  "cal.replay.profile_match_200.all_four": 200,
+  "cal.replay.profile_match_5000.age": 5000,
+  "cal.replay.profile_match_5000.weight": 5000,
+  "cal.replay.profile_match_5000.height": 5000,
+  "cal.replay.profile_match_5000.has_copd": 5000,
+  "cal.replay.profile_match_5000.sex": 5000,
+  "cal.replay.profile_match_5000.has_pulmonary_fibrosis": 5000,
+  "cal.replay.entry_sev_match_5000(abs<1e-9)": 5000,
+  "cal.replay.entry_sev_match_rehearsal_200(abs<1e-9)": 200,
+  "gen.ELSO_DEFAULTS": {
+   "blood_flow_L_min": 4.0,
+   "fdo2_steps": [
+    0.8,
+    0.6,
+    0.4,
+    0.21
+   ],
+   "fdo2_min_spo2_pct": 92.0,
+   "fdo2_min_pao2_mmHg": 70.0,
+   "sweep_full_L_min": 4.0,
+   "sweep_step_L_min": 1.0,
+   "sweep_goal_L_min": 1.0,
+   "min_ph": 7.25,
+   "max_rr_bpm": 28.0,
+   "off_sweep_checkpoints_min": [
+    15,
+    30,
+    60,
+    120
+   ],
+   "decannulation_min_pao2_mmHg": 70.0,
+   "ready_min_pao2_mmHg": 70.0,
+   "patient_fio2": 0.21,
+   "patient_model": "profile",
+   "comorbidity_conditions": true,
+   "step_minutes": 5.0
+  },
+  "gen.MEMBRANE_PCO2_MMHG": 35.0,
+  "gen.MEMBRANE_PO2_SLOPE": 713.0,
+  "gen.MEMBRANE_PO2_OFFSET": 40.0,
+  "gen.COPD_BRONCHITIS_SEVERITY": 0.2,
+  "gen.COPD_EMPHYSEMA_SEVERITY": 0.3,
+  "gen.FIBROSIS_SEVERITY": 0.2,
+  "gen.PULSE_AGE_RANGE": [
+   18,
+   65
+  ],
+  "gen.PULSE_BMI_RANGE": [
+   16.0,
+   30.0
+  ],
+  "gen.DEFAULT_ENTRY_RETIRE": {
+   "fast": 0.8,
+   "medium": 0.55,
+   "slow": 0.25
+  },
+  "ds.n_rows": 5000,
+  "ds.n_cols": 949,
+  "ds.unique_ids": 5000,
+  "ds.duplicate_ids": 0,
+  "ds.ids_equal_VV_0001_to_VV_5000": true,
+  "ds.success_rate": 0.8004,
+  "ds.n_success": 4002,
+  "ds.success_block_1_1000": 0.794,
+  "ds.success_block_1001_2000": 0.811,
+  "ds.success_block_2001_3000": 0.804,
+  "ds.success_block_3001_4000": 0.791,
+  "ds.success_block_4001_5000": 0.802,
+  "ds.failure_reason[Off-sweep PaO# # < # mmHg [ELSO T#]]": 998,
+  "ds.n_failure_reason_nonnull": 998,
+  "ds.protocol_phase_reached.completed": 5000,
+  "ds.n_per_step_vital_cols": 98,
+  "ds.missing_in_per_step_vitals": 0,
+  "ds.nonfinite_numeric_cells(inf)": 0,
+  "ds.nan_numeric_cells_total": 1825000,
+  "ds.pao2_min_all_steps": 53.09,
+  "ds.pao2_max_all_steps": 115.44,
+  "ds.pao2_min_13_protocol_steps_excl_final": 57.62,
+  "ds.pao2_max_13_protocol_steps_excl_final": 115.44,
+  "ds.pao2_min_incl_baseline": 52.5,
+  "ds.baseline_pao2_min": 52.5,
+  "ds.final_pao2_min": 53.09,
+  "ds.n_all_nan_columns(unused_v1_step_cols)": 365,
+  "ds.fs_paco2_min": 38.03,
+  "ds.fs_paco2_max": 41.4,
+  "ds.ph_min_all_steps": 7.387,
+  "ds.ph_min_incl_baseline": 7.387,
+  "ds.ph_max_incl_baseline": 7.436,
+  "ds.ph_max_all_steps": 7.436,
+  "ds.rr_min_all_steps": 9.06,
+  "ds.rr_max_all_steps": 24.0,
+  "ds.frac_paco2_rises_first_sweep_step": 0.9776,
+  "ds.median_paco2_change_first_sweep_step": 0.321,
+  "ds.n_distinct_trial120_pao2": 5000,
+  "ds.trial120_pao2_min": 57.69,
+  "ds.trial120_pao2_max": 94.85,
+  "ds.entry_sev_min": 0.052,
+  "ds.entry_sev_max": 0.3935,
+  "ds.entry_sev_median": 0.171,
+  "ds.age_min": 18,
+  "ds.age_max": 65,
+  "ds.bmi_min": 16.03,
+  "ds.bmi_max": 30.0,
+  "ds.male_fraction": 0.5038,
+  "ds.copd_condition_fraction": 0.287,
+  "ds.fibrosis_condition_fraction": 0.1808,
+  "ds.has_copd_eq_condition": true,
+  "ds.has_fibrosis_eq_condition": true,
+  "ds.const.injury_mode": "frozen",
+  "ds.const.ecmo_actuation": "v2",
+  "ds.const.protocol": "elso",
+  "ds.const.blood_flow_L_min": 4.0,
+  "ds.const.sweep_full_L_min": 4.0,
+  "ds.const.patient_fio2": 0.21,
+  "ds.const.step_minutes": 5.0,
+  "ds.const.pulse_patient_model": "profile",
+  "ds.const.generation_seed": 20261010,
+  "ds.const.pulse_available": 1,
+  "ds.patient_seed_rule_holds": true,
+  "manifest.generator_sha256": "d8492790c5ba5f00028b00139d9a1810248fb76af50ca519fef8f41f31562e0c",
+  "manifest.driver_sha256": "2ee17965ee231a65c3fd44158c5f40ff7ec678931c602bc84836c6bafbdee8a5",
+  "manifest.pulse": "git REL_4_3_2 e8a36497b8ba78e788dc201a6baf74e1c297c56f | Pulse_VERSION 4.3.2 | python @ /root/pulse-source/src/python/pulse",
+  "manifest.started": "2026-10-12T16:11:06",
+  "manifest.finished": "2026-10-13T12:21:37",
+  "manifest.wall_s": 72631.2,
+  "manifest.workers": 85,
+  "manifest.errors": 0,
+  "manifest.patients_written": 5000,
+  "manifest.output_sha256": "1962d15e452b79b8c7edd32e75d7b4da6f0aaf766356fca0a5b48eca3c10bb2f",
+  "manifest.patients_per_hour": 247.8,
+  "manifest.mean_wall_s_per_patient": 1225.5,
+  "manifest.cpu_count": 256,
+  "manifest.seed_rule": "patient i (0-based, global) uses random.seed(seed+i) and np.random.seed(seed+i)",
+  "manifest.args.seed": 20261010,
+  "manifest.args.entry_retire": "0.565,0.315,0.015",
+  "prov.csv_sha256_computed": "1962d15e452b79b8c7edd32e75d7b4da6f0aaf766356fca0a5b48eca3c10bb2f",
+  "prov.csv_sha256_matches_manifest": true,
+  "prov.local_generator_sha256": "d8492790c5ba5f00028b00139d9a1810248fb76af50ca519fef8f41f31562e0c",
+  "prov.local_generator_matches_manifest": true,
+  "prov.local_driver_sha256": "2ee17965ee231a65c3fd44158c5f40ff7ec678931c602bc84836c6bafbdee8a5",
+  "prov.local_driver_matches_manifest": true
+ },
+ "agreement": {
+  "e2_full_support_rho0": {
+   "file": 0.999,
+   "recomputed": 0.999,
+   "match": true
+  },
+  "e3_rho0.04_cv_auc_mean_20seed": {
+   "file": 0.923,
+   "recomputed": 0.923,
+   "match": true
+  },
+  "e3_rho0.04_cv_auc_sd_20seed": {
+   "file": 0.004,
+   "recomputed": 0.004,
+   "match": true
+  },
+  "e3_rho0.04_seed3010_vs_20seed_mean(file)": {
+   "file": 0.923,
+   "recomputed": 0.931,
+   "match": false
+  },
+  "e6_auc": {
+   "file": 0.938,
+   "recomputed": 0.938,
+   "match": true
+  },
+  "e6_brier": {
+   "file": 0.046,
+   "recomputed": 0.046,
+   "match": true
+  },
+  "e6_acc": {
+   "file": 0.951,
+   "recomputed": 0.951,
+   "match": true
+  },
+  "e6_TP": {
+   "file": 776,
+   "recomputed": 776,
+   "match": true
+  },
+  "e6_TN": {
+   "file": 175,
+   "recomputed": 175,
+   "match": true
+  },
+  "e6_FP": {
+   "file": 38,
+   "recomputed": 38,
+   "match": true
+  },
+  "e6_FN": {
+   "file": 11,
+   "recomputed": 11,
+   "match": true
+  },
+  "e6_n_perturbed_in_test": {
+   "file": 35,
+   "recomputed": 35,
+   "match": true
+  },
+  "e6_acc_vs_clean_labels": {
+   "file": 0.984,
+   "recomputed": 0.984,
+   "match": true
+  },
+  "e6_recall_fail": {
+   "file": 0.822,
+   "recomputed": 0.822,
+   "match": true
+  },
+  "e6_recall_wean": {
+   "file": 0.986,
+   "recomputed": 0.986,
+   "match": true
+  }
+ },
+ "generator_import_stdout": "Pulse engine not available: No module named 'PyPulse'\nRunning in simulation mode with synthetic data",
+ "generator_PULSE_AVAILABLE_at_import": false,
+ "gen.ELSO_DEFAULTS_source_comments": {
+  "blood_flow_L_min": "# --- blood flow ------------------------------------------------------------------\n# [ELSO T7] weaning is done \"with preserved higher blood flows\"; flow \"maintained at\n# > 1 L/min per cannula\". [GRANT] weaning proceeds at a flow of \"3-4 L per minute\".\n# MODELLING CHOICE: 4.0 L/min = upper end of Grant's range (ELSO: \"higher\" flows),\n# held constant for the whole protocol. The generator's two cannulae satisfy ELSO's\n# > 1 L/min per cannula.",
+  "fdo2_steps": "# --- FdO2 wean (ELSO Table 7, step 1) ---------------------------------------------\n# [ELSO T7] \"Stepwise reduction in FDO2 from 1.0 to 0.21 in decrements of\n# approximately 20%\". Read as absolute 0.2 decrements (the only reading that reaches\n# 0.21 in ~20% steps from 1.0): 1.0 -> 0.8 -> 0.6 -> 0.4 -> 0.21.",
+  "fdo2_min_spo2_pct": "# [ELSO T7] \"Maintain acceptable SpO2 > 92% or PaO2 of at least >= 70 mmHg\".",
+  "fdo2_min_pao2_mmHg": "",
+  "sweep_full_L_min": "# --- sweep wean (ELSO Table 7, step 2) --------------------------------------------\n# [ELSO T7] \"Stepwise reduction in sweep gas flow rate by 0.5 - 1 L/min to goal of\n# 1 L/min\". [GRANT] decannulation candidacy at \"sweep ... 1 L per minute\".\n# MODELLING CHOICE: 1 L/min decrements (upper end of ELSO's 0.5-1).\n# MODELLING CHOICE: full support = 4 L/min of sweep. ELSO gives no starting sweep for\n# weaning, only that sweep \"typically ranges from 1-9+ LPM\" [ELSO]. 4 L/min is the\n# value at which ELSO's 1 L/min decrements to ELSO's 1 L/min goal reproduce this\n# generator's existing sweep fractions exactly (4/3/2/1/0 L/min = 100/75/50/25/0%),\n# so sweep columns stay comparable with the v1 dataset. Tunable (--sweep-full-L).",
+  "sweep_step_L_min": "",
+  "sweep_goal_L_min": "",
+  "min_ph": "# --- \"acceptable pH\" and \"excessive work of breathing\" ----------------------------\n# [ELSO T7] requires \"acceptable pH based on the patient's clinical condition without\n# excessive work of breathing\" but gives no number for either.\n# pH: [ELSO Table 1] lists \"Hypercapnic respiratory failure (pH < 7.25)\" as an\n# INDICATION for VV ECMO (same threshold in [GRANT] Table 1). A patient below 7.25\n# off support therefore meets ELSO's own criterion for needing ECMO: fail if pH < 7.25.",
+  "max_rr_bpm": "# Work of breathing: [ELSO Table 5] weaning-readiness criterion \"Respiratory rate\n# <= 28 bpm\" (listed for intubated patients; ELSO gives no RR number for\n# non-intubated patients). Used as the work-of-breathing proxy: fail if RR > 28.",
+  "off_sweep_checkpoints_min": "# --- off-sweep challenge (ELSO Table 7, step 3) and decannulation (step 4) --------\n# [ELSO T7] \"trial off sweep gas for 2-3 hours or longer\"; \"Monitor SpO2\"; \"Check ABG\n# off sweep gas after allotted time\". 2 h = ELSO's lower bound (also inside [BROMAN]:\n# Regensburg 30-60 min, Karolinska \"hours\" to overnight).\n# MODELLING CHOICE: monitoring checkpoints at 15/30/60/120 min (ELSO sets only the\n# total); the outcome is decided on the ABG \"after allotted time\" (the 120-min row).",
+  "decannulation_min_pao2_mmHg": "# [ELSO T7 step 4] \"Confirm off-sweep gas ABG demonstrates PaO2 >= 70 mmHg and\n# acceptable pH ... without excessive work of breathing\".",
+  "ready_min_pao2_mmHg": "# --- readiness (ELSO Table 5, non-intubated column) -------------------------------\n# [ELSO Table 5] non-intubated: \"PaO2 >= 70 mmHg on no more than a moderate amount of\n# supplemental O2\" and \"acceptable pH ... without excessive work of breathing\".\n# The Pulse patient breathes spontaneously without a ventilator, so ELSO's\n# non-intubated column applies. Imaging criteria cannot be simulated and are omitted.",
+  "patient_fio2": "# MODELLING CHOICE: the patient breathes room air (FiO2 0.21; no supplemental O2 is\n# delivered to the engine). This is also the FiO2 used for P/F bookkeeping, so P/F\n# columns are true PaO2/0.21 (v1 divided by FiO2 values never delivered).",
+  "patient_model": "# --- patient model ----------------------------------------------------------------\n# Build each Pulse patient from the profile (sex, age, weight, height) instead of the two\n# standard patient files, and model COPD / pulmonary fibrosis as Pulse conditions. See\n# PulseSimulator.patient_model for the severities used and their source.",
+  "comorbidity_conditions": "",
+  "step_minutes": "# --- simulation step length --------------------------------------------------------\n# MODELLING CHOICE (compute budget, not clinical): 5 min of physiology per step.\n# Clinically [ELSO] \"weaning may occur over several hours to days\" and [GRANT] runs\n# daily trials; this generator cannot simulate days per patient at cohort scale."
+ },
+ "gen.ELSO_DEFAULTS_trailing_comment": "",
+ "gen.ELSO_DEFAULTS_unattached_comments": [
+  "# Sweep (L/min) -> membrane CO2-clearance fraction used by the v2 oxygenator model.\n# MODELLING CHOICE: linear, fraction = sweep / sweep_full. [ELSO] states only that\n# \"CO2 removal increases with increasing sweep gas flow\"; the shape is not given."
+ ],
+ "gen.ELSO_header_comment": "# =============================================================================\n# ELSO VV-ECMO weaning protocol\n# =============================================================================\n# Primary source:\n#   [ELSO] Tonna JE, Abrams D, Brodie D, et al. Management of Adult Patients Supported with\n#          Venovenous Extracorporeal Membrane Oxygenation (VV ECMO): Guideline from the\n#          Extracorporeal Life Support Organization (ELSO). ASAIO J 2021;67(6):601-610.\n#          doi:10.1097/MAT.0000000000001432.  Table 7 = \"Suggested approach to weaning from\n#          VV ECMO via reduction of gas flow with preserved higher blood flows\".\n# Supporting sources:\n#   [GRANT]  Grant AA, et al. A weaning protocol for venovenous ECMO with a review of the\n#            literature. Artif Organs 2018;42(6):605-610. doi:10.1111/aor.13087.\n#   [BROMAN] Broman LM, Malfertheiner MV, Montisci A, Pappalardo F. Weaning from veno-venous\n#            ECMO: how I do it. J Thorac Dis 2018;10(Suppl 5):S692-S697. doi:10.21037/jtd.2017.09.95\n#\n# Every number below is either quoted from a source (tag in brackets) or marked\n# MODELLING CHOICE with the reason. Nothing else is tunable without changing this table.",
+ "gen.source_comment.membrane": "    # v2 membrane model. Pulse's ECMO substance \"Concentration\" is DISSOLVED gas (arterial O2\n    # ~0.004 mg/mL, CO2 ~0.055 mg/mL at 40 mmHg), so the oxygenator outlet is specified by\n    # partial pressure and converted with the engine's own solubility, read at attachment.\n    #   outlet PCO2 = PvCO2 - sweep * (PvCO2 - MEMBRANE_PCO2_MMHG)      sweep gas governs CO2\n    #   outlet PO2  = max(PvO2, MEMBRANE_PO2_SLOPE * FdO2 - MEMBRANE_PO2_OFFSET)   FdO2 governs O2\n    #   sweep == 0  -> outlet = venous (gas off; circuit returns blood unchanged)\n    # Tunable from the driver (--membrane-pco2 / --membrane-po2-slope). Calibrate on the pilot.\n    MEMBRANE_PCO2_MMHG = 35.0\n    MEMBRANE_PO2_SLOPE = 713.0\n    MEMBRANE_PO2_OFFSET = 40.0",
+ "gen.source_comment.comorbidity": "    # Severities for the comorbidity conditions. MODELLING CHOICE: no clinical source maps a\n    # registry \"has COPD\" flag to a Pulse severity. These are the values Kitware uses in the\n    # Pulse 4.3.2 examples (python/pulse/howto/HowTo_COPD.py: bronchitis 0.2, emphysema 0.3\n    # per lung; HowTo_PulmonaryFibrosis.py: severity 0.2).\n    COPD_BRONCHITIS_SEVERITY = 0.2\n    COPD_EMPHYSEMA_SEVERITY = 0.3\n    FIBROSIS_SEVERITY = 0.2",
+ "gen.source_comment.pulse_limits": "# Pulse 4.3.2 refuses to initialise patients outside these limits (engine error messages,\n# verified locally 2026-10-12): \"Maximum age allowed is 65 years\"; minimum adult age 18\n# (\"We do not model pediatrics\"); BMI \"Maximum BMI allowed is 30 kg/m^2\" and a lower bound of\n# 16 kg/m^2 (\"Severly underweight patients must be modeled by adding/using a condition\");\n# height \"must be between 4.5 and 7.0 ft\". Profiles generated with pulse_valid=True stay inside.\nPULSE_AGE_RANGE = (18, 65)\nPULSE_BMI_RANGE = (16.0, 30.0)",
+ "gen.source_comment.entry_retire": "# \u2500\u2500 v2: lung injury at trial entry \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n# In v1 ('scheduled') injury is retired on every protocol step as a linear function\n# of a hidden recovery latent (ards = initial - recovery_per_step * step_count), so\n# every trajectory delta is a readout of that latent and PaCO2 falls when sweep gas\n# is withdrawn. In v2 ('frozen') injury is set ONCE at trial entry and held fixed for\n# the whole weaning trial: lungs do not heal over the hours of a trial, so each step\n# is the engine's response to the support settings given a fixed injury.\nDEFAULT_ENTRY_RETIRE = {'fast': 0.80, 'medium': 0.55, 'slow': 0.25}  # calibrate with pilot",
+ "numbers": [
+  {
+   "key": "e1.not_ready_elso_table_5.n",
+   "value": "0",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.not_ready_elso_table_5.served_as",
+   "value": "observed",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.decompensates_during_fdo2_wean.n",
+   "value": "0",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.decompensates_during_fdo2_wean.served_as",
+   "value": "observed",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.decompensates_at_first_sweep_step_4_3_l_min.n",
+   "value": "0",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.decompensates_at_first_sweep_step_4_3_l_min.served_as",
+   "value": "observed",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.fails_later_in_the_sweep_wean.n",
+   "value": "0",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.fails_later_in_the_sweep_wean.served_as",
+   "value": "predicted",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.fails_the_off_sweep_challenge_elso_step_4.n",
+   "value": "998",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.fails_the_off_sweep_challenge_elso_step_4.served_as",
+   "value": "predicted",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.weans.n",
+   "value": "4002",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e1.weans.served_as",
+   "value": "predicted",
+   "source": "experiments/v2/e1_failure_budget.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.demographics_only.n_features",
+   "value": "8",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.demographics_only.auc_rho0",
+   "value": "0.961",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.demographics_only.auc_rho004_mean",
+   "value": "0.888",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.demographics_only.auc_rho004_sd",
+   "value": "0.006",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.n_features",
+   "value": "7",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho0",
+   "value": "0.999",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho004_mean",
+   "value": "0.922",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.full_support_vitals_flow_4.0_sweep_4_l_min_fdo2_1.0.auc_rho004_sd",
+   "value": "0.005",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.after_fdo2_wean_to_0.21_full_sweep.n_features",
+   "value": "7",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho0",
+   "value": "1.0",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho004_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.after_fdo2_wean_to_0.21_full_sweep.auc_rho004_sd",
+   "value": "0.005",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.values_at_first_sweep_step_3_l_min.n_features",
+   "value": "7",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.values_at_first_sweep_step_3_l_min.auc_rho0",
+   "value": "1.0",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.values_at_first_sweep_step_3_l_min.auc_rho004_mean",
+   "value": "0.922",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.values_at_first_sweep_step_3_l_min.auc_rho004_sd",
+   "value": "0.005",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.sweep_step_response_deltas_only.n_features",
+   "value": "7",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.sweep_step_response_deltas_only.auc_rho0",
+   "value": "0.999",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.sweep_step_response_deltas_only.auc_rho004_mean",
+   "value": "0.919",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.sweep_step_response_deltas_only.auc_rho004_sd",
+   "value": "0.006",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.deployed_set_29.n_features",
+   "value": "29",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.deployed_set_29.auc_rho0",
+   "value": "1.0",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.deployed_set_29.auc_rho004_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e2.deployed_set_29.auc_rho004_sd",
+   "value": "0.004",
+   "source": "experiments/v2/e2_signal_location.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.induced_rate",
+   "value": "0.0",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.cv_auc_mean",
+   "value": "1.0",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.cv_auc_sd",
+   "value": "0.0",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.auc_vs_clean_labels",
+   "value": "1.0",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.02.induced_rate",
+   "value": "0.0196",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.02.cv_auc_mean",
+   "value": "0.959",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.02.cv_auc_sd",
+   "value": "0.004",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.02.auc_vs_clean_labels",
+   "value": "0.999",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.04.induced_rate",
+   "value": "0.0392",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.04.cv_auc_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.04.cv_auc_sd",
+   "value": "0.004",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.04.auc_vs_clean_labels",
+   "value": "0.999",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.05.induced_rate",
+   "value": "0.0497",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.05.cv_auc_mean",
+   "value": "0.906",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.05.cv_auc_sd",
+   "value": "0.005",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.05.auc_vs_clean_labels",
+   "value": "0.999",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.08.induced_rate",
+   "value": "0.079",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.08.cv_auc_mean",
+   "value": "0.861",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.08.cv_auc_sd",
+   "value": "0.007",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.08.auc_vs_clean_labels",
+   "value": "0.998",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.1.induced_rate",
+   "value": "0.0984",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.1.cv_auc_mean",
+   "value": "0.833",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.1.cv_auc_sd",
+   "value": "0.008",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.1.auc_vs_clean_labels",
+   "value": "0.998",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.15.induced_rate",
+   "value": "0.1486",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.15.cv_auc_mean",
+   "value": "0.771",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.15.cv_auc_sd",
+   "value": "0.007",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e3.rho0.15.auc_vs_clean_labels",
+   "value": "0.998",
+   "source": "experiments/v2/e3_reserve_band.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.rho0.cv_auc_mean",
+   "value": "0.9998",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.rho0.cv_auc_sd",
+   "value": "0.0",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.rho0.04.cv_auc_mean",
+   "value": "0.9232",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.rho0.04.cv_auc_sd",
+   "value": "0.0044",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.25.rho0.cv_auc_mean",
+   "value": "0.9991",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.25.rho0.cv_auc_sd",
+   "value": "0.0001",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.25.rho0.04.cv_auc_mean",
+   "value": "0.9212",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.25.rho0.04.cv_auc_sd",
+   "value": "0.0051",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.5.rho0.cv_auc_mean",
+   "value": "0.9985",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.5.rho0.cv_auc_sd",
+   "value": "0.0001",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.5.rho0.04.cv_auc_mean",
+   "value": "0.9207",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam0.5.rho0.04.cv_auc_sd",
+   "value": "0.0055",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.rho0.cv_auc_mean",
+   "value": "0.9969",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.rho0.cv_auc_sd",
+   "value": "0.0002",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.rho0.04.cv_auc_mean",
+   "value": "0.9191",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.rho0.04.cv_auc_sd",
+   "value": "0.006",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.5.rho0.cv_auc_mean",
+   "value": "0.9945",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.5.rho0.cv_auc_sd",
+   "value": "0.0002",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.5.rho0.04.cv_auc_mean",
+   "value": "0.9167",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam1.5.rho0.04.cv_auc_sd",
+   "value": "0.006",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam2.rho0.cv_auc_mean",
+   "value": "0.9915",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam2.rho0.cv_auc_sd",
+   "value": "0.0003",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam2.rho0.04.cv_auc_mean",
+   "value": "0.9139",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e4.lam2.rho0.04.cv_auc_sd",
+   "value": "0.0059",
+   "source": "experiments/v2/e4_noise_sweep.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.auc",
+   "value": "0.939",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.delong_p_vs_lr",
+   "value": "0.936",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.brier",
+   "value": "0.038",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.acc",
+   "value": "0.961",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.seed_mean",
+   "value": "0.924",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.extremely_randomized_trees.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.auc",
+   "value": "0.939",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.delong_p_vs_lr",
+   "value": "0.923",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.brier",
+   "value": "0.037",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.acc",
+   "value": "0.962",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.seed_mean",
+   "value": "0.925",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.random_forest.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.logistic_reg._deployed.auc",
+   "value": "0.938",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.logistic_reg._deployed.brier",
+   "value": "0.046",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.logistic_reg._deployed.acc",
+   "value": "0.951",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.logistic_reg._deployed.seed_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.logistic_reg._deployed.seed_sd",
+   "value": "0.01",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.auc",
+   "value": "0.938",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.delong_p_vs_lr",
+   "value": "0.987",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.brier",
+   "value": "0.037",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.acc",
+   "value": "0.962",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.seed_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.xgboost.seed_sd",
+   "value": "0.014",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.auc",
+   "value": "0.935",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.delong_p_vs_lr",
+   "value": "0.538",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.brier",
+   "value": "0.105",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.acc",
+   "value": "0.887",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.seed_mean",
+   "value": "0.918",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gaussian_naive_bayes.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.auc",
+   "value": "0.935",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.delong_p_vs_lr",
+   "value": "0.633",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.brier",
+   "value": "0.042",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.acc",
+   "value": "0.952",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.seed_mean",
+   "value": "0.925",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.svm_rbf.seed_sd",
+   "value": "0.014",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.auc",
+   "value": "0.933",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.delong_p_vs_lr",
+   "value": "0.382",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.brier",
+   "value": "0.039",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.acc",
+   "value": "0.96",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.seed_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.gradient_boosting.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.auc",
+   "value": "0.927",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.delong_p_vs_lr",
+   "value": "0.141",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.brier",
+   "value": "0.037",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.acc",
+   "value": "0.961",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.seed_mean",
+   "value": "0.922",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.lightgbm.seed_sd",
+   "value": "0.012",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.auc",
+   "value": "0.923",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.delong_p_vs_lr",
+   "value": "0.009",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.brier",
+   "value": "0.052",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.acc",
+   "value": "0.94",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.seed_mean",
+   "value": "0.917",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.k_nn_k_25.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.auc",
+   "value": "0.911",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.delong_p_vs_lr",
+   "value": "0.002",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.brier",
+   "value": "0.063",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.acc",
+   "value": "0.933",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.seed_mean",
+   "value": "0.913",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.mlp_64_32_16.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.majority_baseline.auc",
+   "value": "0.5",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.majority_baseline.brier",
+   "value": "0.168",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e5.majority_baseline.acc",
+   "value": "0.787",
+   "source": "experiments/v2/e5_model_comparison.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.rho",
+   "value": "0.04",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.reserve_seed",
+   "value": "3010",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.n_train",
+   "value": "4000",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.n_test",
+   "value": "1000",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.test_positive_rate",
+   "value": "0.787",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.cohort_positive_rate",
+   "value": "0.8004",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.auc",
+   "value": "0.938",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.auc_ci95.lo",
+   "value": "0.913",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.auc_ci95.hi",
+   "value": "0.962",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.brier",
+   "value": "0.046",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.acc_at_0_5",
+   "value": "0.951",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.youden_threshold",
+   "value": "0.731",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.recall_wean",
+   "value": "0.986",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.recall_fail",
+   "value": "0.822",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.TP",
+   "value": "776",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.TN",
+   "value": "175",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.FP",
+   "value": "38",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.FN",
+   "value": "11",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.false_go_share_of_true_failures",
+   "value": "0.178",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.n_perturbed_in_test",
+   "value": "35",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.share_of_errors_from_perturbed",
+   "value": "0.694",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.error_rate_perturbed",
+   "value": "0.971",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.error_rate_clean",
+   "value": "0.016",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.false_go_from_perturbed",
+   "value": "24",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.acc_vs_clean_labels",
+   "value": "0.984",
+   "source": "experiments/v2/e6_headline.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_spo2",
+   "value": "1.6705",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_hr",
+   "value": "-1.2889",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_hr",
+   "value": "-1.2807",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_spo2",
+   "value": "1.1114",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_spo2",
+   "value": "0.974",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_paco2",
+   "value": "0.9018",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_pao2",
+   "value": "-0.8654",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_ph",
+   "value": "-0.8513",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_pao2",
+   "value": "-0.8086",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.bsa",
+   "value": "0.4964",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_pao2",
+   "value": "0.2905",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sex",
+   "value": "0.2872",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_paco2",
+   "value": "-0.2846",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_ph",
+   "value": "0.2277",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_hr",
+   "value": "0.1865",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.has_pulmonary_fibrosis",
+   "value": "-0.1573",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_rr",
+   "value": "-0.1542",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_rr",
+   "value": "-0.1531",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.ards_severity",
+   "value": "-0.124",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.days_on_ecmo",
+   "value": "0.0653",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.has_copd",
+   "value": "0.065",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.age",
+   "value": "0.0645",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_rr",
+   "value": "-0.0452",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_ph",
+   "value": "-0.0451",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.etiology",
+   "value": "-0.0227",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.d_map",
+   "value": "0.0211",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.pre_map",
+   "value": "-0.0114",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_map",
+   "value": "-0.0077",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e6.coef.sw_paco2",
+   "value": "0.0005",
+   "source": "experiments/v2/e6_coefficients.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.demographics_only",
+   "value": "0.961",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.plus_trial_response",
+   "value": "1.0",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.delta",
+   "value": "0.039",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.04.demographics_only",
+   "value": "0.888",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.04.plus_trial_response",
+   "value": "0.923",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_included.rho0.04.delta",
+   "value": "0.035",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.demographics_only",
+   "value": "0.897",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.plus_trial_response",
+   "value": "1.0",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.delta",
+   "value": "0.103",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.04.demographics_only",
+   "value": "0.835",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.04.plus_trial_response",
+   "value": "0.923",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e7.ards_excluded.rho0.04.delta",
+   "value": "0.088",
+   "source": "experiments/v2/e7_ablation.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.full_support_only.held_out_auc",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.full_support_only.delong_p_vs_deployed",
+   "value": "0.79",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.full_support_only.seed_mean",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.full_support_only.seed_sd",
+   "value": "0.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.fdo2_wean.held_out_auc",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.fdo2_wean.delong_p_vs_deployed",
+   "value": "0.284",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.fdo2_wean.seed_mean",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.fdo2_wean.seed_sd",
+   "value": "0.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.first_sweep_step.held_out_auc",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.first_sweep_step.seed_mean",
+   "value": "1.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.first_sweep_step.seed_sd",
+   "value": "0.0",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.full_support_only.held_out_auc",
+   "value": "0.935",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.full_support_only.delong_p_vs_deployed",
+   "value": "0.26",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.full_support_only.seed_mean",
+   "value": "0.922",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.full_support_only.seed_sd",
+   "value": "0.01",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.fdo2_wean.held_out_auc",
+   "value": "0.935",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.fdo2_wean.delong_p_vs_deployed",
+   "value": "0.307",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.fdo2_wean.seed_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.fdo2_wean.seed_sd",
+   "value": "0.01",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.first_sweep_step.held_out_auc",
+   "value": "0.938",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.first_sweep_step.seed_mean",
+   "value": "0.923",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.04.first_sweep_step.seed_sd",
+   "value": "0.01",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.full_support_only.held_out_auc",
+   "value": "0.839",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.full_support_only.delong_p_vs_deployed",
+   "value": "0.692",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.full_support_only.seed_mean",
+   "value": "0.828",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.full_support_only.seed_sd",
+   "value": "0.014",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.fdo2_wean.held_out_auc",
+   "value": "0.843",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.fdo2_wean.delong_p_vs_deployed",
+   "value": "0.261",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.fdo2_wean.seed_mean",
+   "value": "0.828",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.fdo2_wean.seed_sd",
+   "value": "0.015",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.first_sweep_step.held_out_auc",
+   "value": "0.837",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.first_sweep_step.seed_mean",
+   "value": "0.829",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "e8.rho0.1.first_sweep_step.seed_sd",
+   "value": "0.013",
+   "source": "experiments/v2/e8_boundary.csv (read by c2_evidence.py)"
+  },
+  {
+   "key": "check.deployed_n_features",
+   "value": "29",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e2.full_support.rho0.cv_auc",
+   "value": "0.9994",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.seed3010.induced_rate",
+   "value": "0.0376",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.seed3010.cv_auc",
+   "value": "0.9313",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.seed3010.cv_auc_6dp",
+   "value": "0.93132",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.seed3010.rank_among_20_seeds(1=highest)",
+   "value": "1",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.20seed.cv_auc_mean",
+   "value": "0.9231",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.20seed.cv_auc_sd",
+   "value": "0.0039",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.20seed.cv_auc_min",
+   "value": "0.9165",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e3.rho0.04.20seed.cv_auc_max",
+   "value": "0.9313",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.n_train",
+   "value": "4000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.n_test",
+   "value": "1000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.auc",
+   "value": "0.9385",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.auc_6dp",
+   "value": "0.93846",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.brier",
+   "value": "0.0462",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.acc_at_0_5",
+   "value": "0.951",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.TP",
+   "value": "776",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.TN",
+   "value": "175",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.FP",
+   "value": "38",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.FN",
+   "value": "11",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.recall_wean",
+   "value": "0.986",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.recall_fail",
+   "value": "0.8216",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.n_perturbed_in_test",
+   "value": "35",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.test_positive_rate",
+   "value": "0.787",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "check.e6.acc_vs_clean_labels",
+   "value": "0.984",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.bf_4_0L_pao2",
+   "value": "0.9871",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.bf_4_0L_pao2",
+   "value": "0.9871",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.fdo2_21pct_pao2",
+   "value": "0.9997",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.fdo2_21pct_pao2",
+   "value": "0.9997",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.sg_75pct_pao2",
+   "value": "0.9999",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.sg_75pct_pao2",
+   "value": "0.9999",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.entry_ards_severity",
+   "value": "0.9897",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.entry_ards_severity",
+   "value": "0.0103",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.age",
+   "value": "0.5017",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.age",
+   "value": "0.4983",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.pulse_copd_condition",
+   "value": "0.5993",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.pulse_copd_condition",
+   "value": "0.4007",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.pulse_fibrosis_condition",
+   "value": "0.8058",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.pulse_fibrosis_condition",
+   "value": "0.1942",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.bf_4_0L_paco2",
+   "value": "0.9139",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.bf_4_0L_paco2",
+   "value": "0.0861",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc.sg_75pct_paco2",
+   "value": "0.9259",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "uni_auc_raw.sg_75pct_paco2",
+   "value": "0.0741",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.n",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.pearson_r",
+   "value": "0.9955",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.slope",
+   "value": "1.1725",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.intercept",
+   "value": "-16.939",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.resid_sd_mmHg",
+   "value": "0.874",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.resid_sd_ddof0_mmHg",
+   "value": "0.874",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.frac_pred_within_1sd_of_70",
+   "value": "0.047",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.n_pred_within_1sd_of_70",
+   "value": "235",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.frac_obs_within_1sd_of_70",
+   "value": "0.0456",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.fdo2_21pct_pao2_threshold_for_70",
+   "value": "74.15",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "pao2_link.r2",
+   "value": "0.991",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.n_rows",
+   "value": "125",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.severity_levels",
+   "value": "[0.15, 0.2, 0.25, 0.3, 0.35]",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.r2",
+   "value": "0.9317",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.resid_sd_mmHg",
+   "value": "2.199",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.resid_sd_ddof0_mmHg",
+   "value": "2.136",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.intercept",
+   "value": "103.481",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.sev",
+   "value": "-102.7535",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.sex",
+   "value": "-0.3345",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.age",
+   "value": "0.0589",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.bmi",
+   "value": "-0.2407",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.copd",
+   "value": "-5.0461",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.coef.fib",
+   "value": "-2.7216",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.ols.rule_accuracy_vs_label",
+   "value": "0.936",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_rows.observed_success",
+   "value": "0.576",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_rows.predicted_success",
+   "value": "0.544",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2.success_at_sev0.15",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2.success_at_sev0.2",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2.success_at_sev0.25",
+   "value": "0.88",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2.success_at_sev0.3",
+   "value": "0.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2.success_at_sev0.35",
+   "value": "0.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.05",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.05",
+   "value": "91.62",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.1",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.1",
+   "value": "88.85",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.15",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.15",
+   "value": "84.78",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.2",
+   "value": "1.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.2",
+   "value": "80.27",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.25",
+   "value": "0.88",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.25",
+   "value": "72.87",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.3",
+   "value": "0.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.3",
+   "value": "64.25",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.35",
+   "value": "0.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.35",
+   "value": "63.6",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.success_at_sev0.4",
+   "value": "0.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.pilot_v2_all.median_trial120_pao2_at_sev0.4",
+   "value": "62.18",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.rehearsal_seed777_n200.predicted_success",
+   "value": "0.81",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.full_seed20261010_n5000.predicted_success",
+   "value": "0.7904",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.full_default_retire.predicted_success",
+   "value": "0.9322",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.rehearsal_default_retire.predicted_success",
+   "value": "0.915",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.default_retire",
+   "value": "{'fast': 0.8, 'medium': 0.55, 'slow': 0.25}",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.calibrated_retire",
+   "value": "{'fast': 0.565, 'medium': 0.315, 'slow': 0.015}",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.retire_offset_fast",
+   "value": "-0.235",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.retire_offset_medium",
+   "value": "-0.235",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.retire_offset_slow",
+   "value": "-0.235",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.full.entry_sev_median",
+   "value": "0.171",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.full_default.entry_sev_median",
+   "value": "0.0975",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.observed.rehearsal_success",
+   "value": "0.82",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.observed.rehearsal_n",
+   "value": "200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.observed.v2_success",
+   "value": "0.8004",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.full.rule_accuracy_vs_observed_label",
+   "value": "0.96",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.rehearsal.rule_accuracy_vs_observed_label",
+   "value": "0.96",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_200.age",
+   "value": "200/200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_200.weight",
+   "value": "200/200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_200.height",
+   "value": "200/200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_200.has_copd",
+   "value": "200/200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_200.all_four",
+   "value": "200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.age",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.weight",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.height",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.has_copd",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.sex",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.profile_match_5000.has_pulmonary_fibrosis",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.entry_sev_match_5000(abs<1e-9)",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "cal.replay.entry_sev_match_rehearsal_200(abs<1e-9)",
+   "value": "200",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.ELSO_DEFAULTS",
+   "value": "{'blood_flow_L_min': 4.0, 'fdo2_steps': [0.8, 0.6, 0.4, 0.21], 'fdo2_min_spo2_pct': 92.0, 'fdo2_min_pao2_mmHg': 70.0, 'sweep_full_L_min': 4.0, 'sweep_step_L_min': 1.0, 'sweep_goal_L_min': 1.0, 'min_ph': 7.25, 'max_rr_bpm': 28.0, 'off_sweep_checkpoints_min': [15, 30, 60, 120], 'decannulation_min_pao2_mmHg': 70.0, 'ready_min_pao2_mmHg': 70.0, 'patient_fio2': 0.21, 'patient_model': 'profile', 'comorbidity_conditions': True, 'step_minutes': 5.0}",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.MEMBRANE_PCO2_MMHG",
+   "value": "35.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.MEMBRANE_PO2_SLOPE",
+   "value": "713.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.MEMBRANE_PO2_OFFSET",
+   "value": "40.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.COPD_BRONCHITIS_SEVERITY",
+   "value": "0.2",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.COPD_EMPHYSEMA_SEVERITY",
+   "value": "0.3",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.FIBROSIS_SEVERITY",
+   "value": "0.2",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.PULSE_AGE_RANGE",
+   "value": "[18, 65]",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.PULSE_BMI_RANGE",
+   "value": "[16.0, 30.0]",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "gen.DEFAULT_ENTRY_RETIRE",
+   "value": "{'fast': 0.8, 'medium': 0.55, 'slow': 0.25}",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_rows",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_cols",
+   "value": "949",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.unique_ids",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.duplicate_ids",
+   "value": "0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.ids_equal_VV_0001_to_VV_5000",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_rate",
+   "value": "0.8004",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_success",
+   "value": "4002",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_block_1_1000",
+   "value": "0.794",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_block_1001_2000",
+   "value": "0.811",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_block_2001_3000",
+   "value": "0.804",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_block_3001_4000",
+   "value": "0.791",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.success_block_4001_5000",
+   "value": "0.802",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.failure_reason[Off-sweep PaO# # < # mmHg [ELSO T#]]",
+   "value": "998",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_failure_reason_nonnull",
+   "value": "998",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.protocol_phase_reached.completed",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_per_step_vital_cols",
+   "value": "98",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.missing_in_per_step_vitals",
+   "value": "0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.nonfinite_numeric_cells(inf)",
+   "value": "0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.nan_numeric_cells_total",
+   "value": "1825000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.pao2_min_all_steps",
+   "value": "53.09",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.pao2_max_all_steps",
+   "value": "115.44",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.pao2_min_13_protocol_steps_excl_final",
+   "value": "57.62",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.pao2_max_13_protocol_steps_excl_final",
+   "value": "115.44",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.pao2_min_incl_baseline",
+   "value": "52.5",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.baseline_pao2_min",
+   "value": "52.5",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.final_pao2_min",
+   "value": "53.09",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_all_nan_columns(unused_v1_step_cols)",
+   "value": "365",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.fs_paco2_min",
+   "value": "38.03",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.fs_paco2_max",
+   "value": "41.4",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.ph_min_all_steps",
+   "value": "7.387",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.ph_min_incl_baseline",
+   "value": "7.387",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.ph_max_incl_baseline",
+   "value": "7.436",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.ph_max_all_steps",
+   "value": "7.436",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.rr_min_all_steps",
+   "value": "9.06",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.rr_max_all_steps",
+   "value": "24.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.frac_paco2_rises_first_sweep_step",
+   "value": "0.9776",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.median_paco2_change_first_sweep_step",
+   "value": "0.321",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.n_distinct_trial120_pao2",
+   "value": "5000",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.trial120_pao2_min",
+   "value": "57.69",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.trial120_pao2_max",
+   "value": "94.85",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.entry_sev_min",
+   "value": "0.052",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.entry_sev_max",
+   "value": "0.3935",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.entry_sev_median",
+   "value": "0.171",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.age_min",
+   "value": "18",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.age_max",
+   "value": "65",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.bmi_min",
+   "value": "16.03",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.bmi_max",
+   "value": "30.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.male_fraction",
+   "value": "0.5038",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.copd_condition_fraction",
+   "value": "0.287",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.fibrosis_condition_fraction",
+   "value": "0.1808",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.has_copd_eq_condition",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.has_fibrosis_eq_condition",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.injury_mode",
+   "value": "frozen",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.ecmo_actuation",
+   "value": "v2",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.protocol",
+   "value": "elso",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.blood_flow_L_min",
+   "value": "4.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.sweep_full_L_min",
+   "value": "4.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.patient_fio2",
+   "value": "0.21",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.step_minutes",
+   "value": "5.0",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.pulse_patient_model",
+   "value": "profile",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.generation_seed",
+   "value": "20261010",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.const.pulse_available",
+   "value": "1",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "ds.patient_seed_rule_holds",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "manifest.generator_sha256",
+   "value": "d8492790c5ba5f00028b00139d9a1810248fb76af50ca519fef8f41f31562e0c",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.driver_sha256",
+   "value": "2ee17965ee231a65c3fd44158c5f40ff7ec678931c602bc84836c6bafbdee8a5",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.pulse",
+   "value": "git REL_4_3_2 e8a36497b8ba78e788dc201a6baf74e1c297c56f | Pulse_VERSION 4.3.2 | python @ /root/pulse-source/src/python/pulse",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.started",
+   "value": "2026-10-12T16:11:06",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.finished",
+   "value": "2026-10-13T12:21:37",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.wall_s",
+   "value": "72631.2",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.workers",
+   "value": "85",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.errors",
+   "value": "0",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.patients_written",
+   "value": "5000",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.output_sha256",
+   "value": "1962d15e452b79b8c7edd32e75d7b4da6f0aaf766356fca0a5b48eca3c10bb2f",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.patients_per_hour",
+   "value": "247.8",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.mean_wall_s_per_patient",
+   "value": "1225.5",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.cpu_count",
+   "value": "256",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.seed_rule",
+   "value": "patient i (0-based, global) uses random.seed(seed+i) and np.random.seed(seed+i)",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.args.seed",
+   "value": "20261010",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "manifest.args.entry_retire",
+   "value": "0.565,0.315,0.015",
+   "source": "data/vv_ecmo_pulse_v2_5000.manifest.json (read by c2_evidence.py)"
+  },
+  {
+   "key": "prov.csv_sha256_computed",
+   "value": "1962d15e452b79b8c7edd32e75d7b4da6f0aaf766356fca0a5b48eca3c10bb2f",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "prov.csv_sha256_matches_manifest",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "prov.local_generator_sha256",
+   "value": "d8492790c5ba5f00028b00139d9a1810248fb76af50ca519fef8f41f31562e0c",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "prov.local_generator_matches_manifest",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "prov.local_driver_sha256",
+   "value": "2ee17965ee231a65c3fd44158c5f40ff7ec678931c602bc84836c6bafbdee8a5",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  },
+  {
+   "key": "prov.local_driver_matches_manifest",
+   "value": "True",
+   "source": "experiments/v2/evidence/c2_evidence.py -> c2_evidence.json"
+  }
+ ]
+}

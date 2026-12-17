@@ -1,0 +1,117 @@
+{
+ "data": "data/rehearsal_v22.csv",
+ "checks": {
+  "file sha256 = manifest": {
+   "pass": true,
+   "detail": "47ed555bae32c700"
+  },
+  "generator / driver": {
+   "pass": true,
+   "detail": "cad1829b / 65fa008c"
+  },
+  "Pulse release": {
+   "pass": true,
+   "detail": "git REL_4_3_2 e8a36497b8ba78e788dc201a6b"
+  },
+  "retire fractions": {
+   "pass": true,
+   "detail": "{'fast': 0.37, 'medium': 0.12, 'slow': -0.18}"
+  },
+  "effective FiO2": {
+   "pass": true,
+   "detail": "0.3"
+  },
+  "errors == 0": {
+   "pass": true,
+   "detail": "errors=0, written=200"
+  },
+  "one row per patient": {
+   "pass": true,
+   "detail": "200 unique of 200"
+  },
+  "patient seeds": {
+   "pass": true,
+   "detail": "seed 777 + index"
+  },
+  "profiles reproduce from the seeds": {
+   "pass": true,
+   "detail": "200 of 200"
+  },
+  "entry severities reproduce from the seeds": {
+   "pass": true,
+   "detail": "200 of 200"
+  },
+  "delivered FiO2 read-back": {
+   "pass": true,
+   "detail": "min 0.300000 max 0.300000"
+  },
+  "patient_fio2 / gas-off refresh columns": {
+   "pass": true,
+   "detail": "[np.float64(0.3)] / [np.float64(60.0)]"
+  },
+  "no missing / non-finite in the 98 per-step vitals": {
+   "pass": true,
+   "detail": "0 bad cells"
+  },
+  "all patients complete the protocol": {
+   "pass": true,
+   "detail": "{'completed': 200}"
+  },
+  "every failure is off-sweep PaO2 < 70": {
+   "pass": true,
+   "detail": "44 failures"
+  },
+  "label == ELSO step-4 rule on the 120-min reading": {
+   "pass": true,
+   "detail": "min pH 7.373, max RR 21.7"
+  },
+  "gas-off outlet = venous PO2 (<= 0.05 mmHg)": {
+   "pass": true,
+   "detail": "max 0.0494 (v2 defect: 7.2)"
+  },
+  "labels stable between 60 and 120 min": {
+   "pass": true,
+   "detail": "0 differ; 60->120 drift within 2 mmHg of 70: -0.129..0.238 (n=23)"
+  }
+ },
+ "all_pass": true,
+ "success_by_block_of_1000": [
+  0.78
+ ],
+ "n": 200,
+ "success": 0.78,
+ "success_copd": 0.5178571428571429,
+ "success_no_copd": 0.8819444444444444,
+ "entry_severity": {
+  "min": 0.0935,
+  "q25": 0.1785,
+  "median": 0.23049999999999995,
+  "q75": 0.29125,
+  "max": 0.3985,
+  "share_le_0.20": 0.335
+ },
+ "age": [
+  18,
+  65
+ ],
+ "bmi": [
+  16.2,
+  29.9
+ ],
+ "male_share": 0.505,
+ "copd_share": 0.28,
+ "fibrosis_share": 0.155,
+ "wall_h": 0.9,
+ "patients_per_hour": 228.4,
+ "workers": 73,
+ "resumed": null,
+ "calibration": {
+  "predicted_before_run": 0.785737870561291,
+  "predicted_rule_before_run": 0.78,
+  "observed": 0.78,
+  "model_expected_on_actual_severities": 0.785737870561291,
+  "patient_agreement": 0.98,
+  "offsweep_pao2_residual_mean": -0.45984178847089896,
+  "offsweep_pao2_residual_sd": 2.357848979548392
+ }
+}

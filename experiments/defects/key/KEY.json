@@ -1,0 +1,159 @@
+{
+ "created_utc": "2026-11-29T23:27:53+00:00",
+ "runs": {
+  "R01": {
+   "description": "COPD and fibrosis not applied",
+   "flags": [
+    "--no-comorbidities"
+   ],
+   "hook": null,
+   "id": "H4_inputs_mild",
+   "start": 0
+  },
+  "R02": {
+   "description": "gas-off outlet re-matched only every 30 min",
+   "flags": [
+    "--gasoff-refresh-s",
+    "1800"
+   ],
+   "hook": null,
+   "id": "H3_stale_mild",
+   "start": 0
+  },
+  "R03": {
+   "description": "clean control, same patients as the defect runs",
+   "flags": [],
+   "hook": null,
+   "id": "clean_same",
+   "start": 0
+  },
+  "R04": {
+   "description": "unit error: weight passed to the engine in lb, all patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 1.0,
+    "type": "weight_lb"
+   },
+   "id": "N3_unit_strong",
+   "start": 0
+  },
+  "R05": {
+   "description": "hidden recovery class heals the lungs at every protocol step (v1 rates)",
+   "flags": [],
+   "hook": {
+    "strength": 1.0,
+    "type": "latent_healing"
+   },
+   "id": "H1_latent_strong",
+   "start": 0
+  },
+  "R06": {
+   "description": "actuator sign error: each FdO2 wean step f applied as 1.21 - f, all patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 1.0,
+    "type": "fdo2_sign"
+   },
+   "id": "N1_sign_strong",
+   "start": 0
+  },
+  "R07": {
+   "description": "sweep and FdO2 wean steps silently not applied, all patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 1.0,
+    "type": "silent_actuation"
+   },
+   "id": "H2_silent_strong",
+   "start": 0
+  },
+  "R08": {
+   "description": "patients built from standard files; COPD and fibrosis not applied",
+   "flags": [
+    "--patient-model",
+    "file",
+    "--no-comorbidities"
+   ],
+   "hook": null,
+   "id": "H4_inputs_strong",
+   "start": 0
+  },
+  "R09": {
+   "description": "as H1 at 30% of the rate",
+   "flags": [],
+   "hook": {
+    "strength": 0.3,
+    "type": "latent_healing"
+   },
+   "id": "H1_latent_mild",
+   "start": 0
+  },
+  "R10": {
+   "description": "time offset: every reading reports the vitals of 2 readings earlier",
+   "flags": [],
+   "hook": {
+    "lag": 2,
+    "type": "reading_lag"
+   },
+   "id": "N2_lag_strong",
+   "start": 0
+  },
+  "R11": {
+   "description": "as N1 in 25% of patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 0.25,
+    "type": "fdo2_sign"
+   },
+   "id": "N1_sign_mild",
+   "start": 0
+  },
+  "R12": {
+   "description": "clean control, 100 different patients",
+   "flags": [],
+   "hook": null,
+   "id": "clean_new",
+   "start": 100
+  },
+  "R13": {
+   "description": "time offset of 1 reading",
+   "flags": [],
+   "hook": {
+    "lag": 1,
+    "type": "reading_lag"
+   },
+   "id": "N2_lag_mild",
+   "start": 0
+  },
+  "R14": {
+   "description": "gas-off outlet never re-matched to venous blood",
+   "flags": [
+    "--gasoff-refresh-s",
+    "0"
+   ],
+   "hook": null,
+   "id": "H3_stale_strong",
+   "start": 0
+  },
+  "R15": {
+   "description": "as H2 in 25% of patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 0.25,
+    "type": "silent_actuation"
+   },
+   "id": "H2_silent_mild",
+   "start": 0
+  },
+  "R16": {
+   "description": "as N3 in 25% of patients",
+   "flags": [],
+   "hook": {
+    "prevalence": 0.25,
+    "type": "weight_lb"
+   },
+   "id": "N3_unit_mild",
+   "start": 0
+  }
+ }
+}

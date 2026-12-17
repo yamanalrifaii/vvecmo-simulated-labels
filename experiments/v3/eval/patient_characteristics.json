@@ -1,0 +1,162 @@
+{
+ "v2.2 (5,000)": {
+  "n": 5000,
+  "age": {
+   "median_iqr": [
+    41.5,
+    30.0,
+    54.0
+   ],
+   "min": 18.0,
+   "max": 65.0
+  },
+  "weight": {
+   "median_iqr": [
+    70.8,
+    62.8,
+    79.1
+   ],
+   "min": 50.0,
+   "max": 114.3
+  },
+  "height": {
+   "median_iqr": [
+    171.3,
+    164.4,
+    178.625
+   ],
+   "min": 150.0,
+   "max": 200.0
+  },
+  "bmi": {
+   "median_iqr": [
+    24.464,
+    21.569,
+    27.016
+   ],
+   "min": 16.032,
+   "max": 29.998
+  },
+  "days_on_ecmo": {
+   "median_iqr": [
+    18.0,
+    11.0,
+    24.0
+   ],
+   "min": 5.0,
+   "max": 30.0
+  },
+  "entry_ards_severity": {
+   "median_iqr": [
+    0.232,
+    0.179,
+    0.292
+   ],
+   "min": 0.072,
+   "max": 0.399
+  },
+  "sex": {
+   "1": 2519,
+   "0": 2481
+  },
+  "ards_severity": {
+   "2": 2277,
+   "1": 1986,
+   "0": 737
+  },
+  "etiology": {
+   "aspiration": 1032,
+   "covid": 1027,
+   "pneumonia": 1003,
+   "trauma": 989,
+   "sepsis": 949
+  },
+  "recovery_rate": {
+   "2": 2375,
+   "1": 1637,
+   "0": 988
+  },
+  "has_copd": 1435,
+  "has_pulmonary_fibrosis": 904
+ },
+ "initialized on Pulse 4.4.0 (4,973)": {
+  "n": 4973,
+  "age": {
+   "median_iqr": [
+    41.0,
+    30.0,
+    54.0
+   ],
+   "min": 18.0,
+   "max": 65.0
+  },
+  "weight": {
+   "median_iqr": [
+    70.8,
+    62.7,
+    79.1
+   ],
+   "min": 50.0,
+   "max": 114.3
+  },
+  "height": {
+   "median_iqr": [
+    171.3,
+    164.4,
+    178.6
+   ],
+   "min": 150.0,
+   "max": 200.0
+  },
+  "bmi": {
+   "median_iqr": [
+    24.458,
+    21.555,
+    27.01
+   ],
+   "min": 16.032,
+   "max": 29.998
+  },
+  "days_on_ecmo": {
+   "median_iqr": [
+    18.0,
+    11.0,
+    24.0
+   ],
+   "min": 5.0,
+   "max": 30.0
+  },
+  "entry_ards_severity": {
+   "median_iqr": [
+    0.233,
+    0.18,
+    0.292
+   ],
+   "min": 0.072,
+   "max": 0.399
+  },
+  "sex": {
+   "1": 2503,
+   "0": 2470
+  },
+  "ards_severity": {
+   "2": 2274,
+   "1": 1970,
+   "0": 729
+  },
+  "etiology": {
+   "aspiration": 1025,
+   "covid": 1021,
+   "pneumonia": 997,
+   "trauma": 985,
+   "sepsis": 945
+  },
+  "recovery_rate": {
+   "2": 2359,
+   "1": 1631,
+   "0": 983
+  },
+  "has_copd": 1428,
+  "has_pulmonary_fibrosis": 899
+ }
+}

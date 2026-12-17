@@ -1,0 +1,284 @@
+{
+ "dataset": "v2.2 (data/vv_ecmo_pulse_v22_5000.csv)",
+ "script": "experiments/v2/evidence/figures/fig_failures_before_after_v22.py",
+ "provenance": {
+  "v22_dataset": {
+   "path": "data/vv_ecmo_pulse_v22_5000.csv",
+   "sha256": "5e2abb2578da23f30cf1c20f84f36c3deb9731f9cc2297c01e47de8da85b67bb",
+   "sha256_matches_manifest": true,
+   "generator_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+   "driver_sha256": "65fa008caf040399e432cf03ac441d8e6067a5d3a26c11fe415e0bb139fcd52b",
+   "started": "2026-10-20T08:52:52",
+   "severity_grid": null,
+   "patients_written": 5000,
+   "errors": 0
+  },
+  "pilot_standard_files": {
+   "path": "data/pilot_grid.csv",
+   "sha256": "06a4bc8fb9b056e84e7f346e61031e86e04e1fdb7b01965bbecf6985b0f70805",
+   "sha256_matches_manifest": true,
+   "generator_sha256": "c2ecaaf28e72fcba539f332d59460ea1bd0f39ea736500d96667b5c752c99731",
+   "driver_sha256": "71a54f6bcd4d57d91cbbca679c886eba028e5a8184618741fde540f2c47c72ba",
+   "started": "2026-10-12T02:31:09",
+   "severity_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+   ],
+   "patients_written": 200,
+   "errors": 0,
+   "patient_fio2_column": [
+    0.21
+   ],
+   "ambient_o2_fraction_readback": "column absent",
+   "gasoff_refresh_s": "column absent (no refresh: pre-v2.1)",
+   "pulse_patient_model": "column absent (standard files)"
+  },
+  "pilot_v22_own_profile": {
+   "path": "data/pilot_grid_v22.csv",
+   "sha256": "528925dbfaf95475eb73d9d0902bdae088c930e0d4da05d72dbf519537568661",
+   "sha256_matches_manifest": true,
+   "generator_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+   "driver_sha256": "65fa008caf040399e432cf03ac441d8e6067a5d3a26c11fe415e0bb139fcd52b",
+   "started": "2026-10-19T17:47:44",
+   "severity_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+   ],
+   "patients_written": 200,
+   "errors": 0,
+   "patient_fio2_column": [
+    0.3
+   ],
+   "ambient_o2_fraction_readback": [
+    0.3
+   ],
+   "gasoff_refresh_s": [
+    60.0
+   ],
+   "pulse_patient_model": [
+    "profile"
+   ]
+  },
+  "v1_dataset": {
+   "path": "data/vv_ecmo_pulse_5000.csv",
+   "sha256": "8e6fc91704bb8c4a96509f92220b39fbeb27f288f36cebc3c081649733281563",
+   "cohort": "experiments/review_response.py cohort()"
+  },
+  "v22_check_full": {
+   "file": "experiments/v2/evidence/check_full_vv_ecmo_pulse_v22_5000.json",
+   "all_pass": false,
+   "failed_checks": [
+    "gas-off outlet = venous PO2 (<= 0.05 mmHg)"
+   ],
+   "sha256_check_detail": "5e2abb2578da23f3"
+  }
+ },
+ "v1_cohort_n": 3957,
+ "v1_cohort_info": {
+  "flow": 45,
+  "sweep": 998,
+  "n": 3957
+ },
+ "v22_n": 5000,
+ "a_v1_n": 3957,
+ "a_v22_n": 5000,
+ "a_v1_frac_rising": 0.006317917614354309,
+ "a_v22_frac_rising": 1.0,
+ "a_v1_n_rising": 25,
+ "a_v22_n_rising": 5000,
+ "a_v1_median": -9.307393119346699,
+ "a_v22_median": 0.42964331784445164,
+ "a_v22_iqr": [
+  0.36422843790781734,
+  0.499897020924676
+ ],
+ "a_v22_min": 0.02332302044290202,
+ "a_v22_max": 1.3239037887092167,
+ "b_v1_n": 3957,
+ "b_v22_n": 5000,
+ "b_v1_median": 788.752494469653,
+ "b_v22_median": 104.9710575821064,
+ "b_v1_max": 4433.814078527789,
+ "b_v22_min": 73.73653856926789,
+ "b_v22_max": 142.78341949660577,
+ "b_v22_iqr": [
+  87.30889150639624,
+  118.70822115172058
+ ],
+ "b_v1_frac_above_700": 0.565832701541572,
+ "b_v22_frac_above_700": 0.0,
+ "b_v1_n_above_700": 2239,
+ "b_v22_n_above_700": 0,
+ "b_reference_line_mmHg": 700.0,
+ "b_caption_pio2_humidified_100pct_O2_mmHg": 713.0,
+ "c_standard_files_distinct": {
+  "0.05": 2,
+  "0.1": 2,
+  "0.15": 2,
+  "0.2": 2,
+  "0.25": 2,
+  "0.3": 2,
+  "0.35": 2,
+  "0.4": 2
+ },
+ "c_profile_v22_distinct": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "c_patients_per_severity_standard": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "c_patients_per_severity_profile_v22": {
+  "0.05": 25,
+  "0.1": 25,
+  "0.15": 25,
+  "0.2": 25,
+  "0.25": 25,
+  "0.3": 25,
+  "0.35": 25,
+  "0.4": 25
+ },
+ "c_patients_per_severity": 25,
+ "c_standard_one_value_per_sex": true,
+ "c_standard_total_distinct": 16,
+ "c_profile_v22_total_distinct": 200,
+ "c_pilot_patients": [
+  200,
+  200
+ ],
+ "unchanged_inputs_equal_v2_figure_numbers": {
+  "v1_cohort_n": true,
+  "v1_cohort_info": true,
+  "a_v1_n": true,
+  "a_v1_frac_rising": true,
+  "a_v1_n_rising": true,
+  "a_v1_median": true,
+  "b_v1_n": true,
+  "b_v1_median": true,
+  "b_v1_max": true,
+  "b_v1_frac_above_700": true,
+  "c_standard_files_distinct": true,
+  "c_patients_per_severity_standard": true,
+  "c_standard_one_value_per_sex": true
+ },
+ "v2_figure_values_for_comparison": {
+  "source": "experiments/v2/evidence/figures/fig_failures_before_after_numbers.json",
+  "v2_n": 5000,
+  "a_v2_frac_rising": 0.9776,
+  "a_v2_n_rising": 4888,
+  "a_v2_median": 0.32107255120543243,
+  "b_v2_median": 84.98510504261021,
+  "b_v2_max": 97.98675393156726,
+  "b_v2_frac_above_700": 0.0,
+  "c_profile_distinct": {
+   "0.05": 25,
+   "0.1": 25,
+   "0.15": 25,
+   "0.2": 25,
+   "0.25": 25,
+   "0.3": 25,
+   "0.35": 25,
+   "0.4": 25
+  }
+ },
+ "layout_check": [],
+ "shown_on_figure": {
+  "a_xticklabels": [
+   "v1\nn=3,957",
+   "v2.2\nn=5,000"
+  ],
+  "a_texts": [
+   "0.6%\nrise",
+   "100.0%\nrise"
+  ],
+  "b_xticklabels": [
+   "v1\nn=3,957",
+   "v2.2\nn=5,000"
+  ],
+  "b_reference_note": "700 mmHg:\nnear the PO$_2$\nof 100% O$_2$",
+  "b_texts": [
+   "56.6%\n> 700",
+   "0.0%\n> 700"
+  ],
+  "c_bar_labels": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "c_ylabel": "Distinct off-sweep PaO$_2$\nvalues (of 25 patients)",
+  "c_xticklabels": [
+   "",
+   "0.10",
+   "",
+   "0.20",
+   "",
+   "0.30",
+   "",
+   "0.40"
+  ],
+  "c_legend": [
+   "Standard files",
+   "Own profile"
+  ]
+ },
+ "caption_numbers": {
+  "a_v1_cohort_n": 3957,
+  "a_v1_pct_rise": "0.6%",
+  "a_v22_pct_rise": "100.0%",
+  "a_v22_n_rise": "5,000 of 5,000",
+  "b_reference_line": "700 mmHg",
+  "b_pio2_100pct_O2": "713 mmHg",
+  "b_v1_pct_above_700": "56.6%",
+  "b_v22_pct_above_700": "0.0%",
+  "b_v22_n_above_700": "0 of 5,000",
+  "c_patients_per_fixed_severity": 25,
+  "c_severities": [
+   "0.05",
+   "0.10",
+   "0.15",
+   "0.20",
+   "0.25",
+   "0.30",
+   "0.35",
+   "0.40"
+  ]
+ },
+ "caption_notes": [
+  "Panel (c): the standard-file pilot (data/pilot_grid.csv) was generated by the pre-profile v2 development generator c2ecaaf2 on room air (patient_fio2 0.21, no gas-off refresh); the own-profile pilot is v2.2 Pilot A (data/pilot_grid_v22.csv: generator cad1829b, FiO2 0.30, gas-off refresh 60 s). The bars therefore differ in generator version as well as in the patient model. Same 8 fixed severities and 25 patients each.",
+  "Panel (b): v2.2 patients breathe FiO2 0.30 for the whole protocol, so first-step PaO2 is higher than in v2; the 700 mmHg note was moved above the dashed line to keep it clear of the v2.2 strip."
+ ],
+ "outputs": {
+  "paper/methods/figures/fig_failures_before_after.pdf": "12c4bc07a4455f66f2495b8c2feece7707664c78b63db136b143cb96c7980561",
+  "paper/methods/figures/fig_failures_before_after.png": "2e948cc3eb812340974110d239723c16bc63e3a40dd7cfbcaf5c560f9b73d99b"
+ }
+}

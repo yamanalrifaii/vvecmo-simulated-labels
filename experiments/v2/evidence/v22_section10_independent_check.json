@@ -1,0 +1,1663 @@
+{
+ "script": "experiments/v2/evidence/v22_section10_independent_check.py",
+ "independence": "written from FACTS.md section 10 definitions and the raw CSV; the section-10 scripts and their outputs were not read, imported or run",
+ "dataset": "data/vv_ecmo_pulse_v22_5000.csv",
+ "dataset_sha256": "5e2abb2578da23f30cf1c20f84f36c3deb9731f9cc2297c01e47de8da85b67bb",
+ "manifest_sha256_match": true,
+ "generator": "simulations/generate_labeled_dataset.v22_cad1829b.py",
+ "generator_sha256": "cad1829ba011dbaf03ecbea1ea212eb141ee3e9f41fccd61c39b62e57464e804",
+ "n_checks": 201,
+ "n_pass": 196,
+ "n_mismatch": 5,
+ "checks": [
+  {
+   "section": "timing",
+   "facts_text": "generator file sha256 == manifest generator_sha256",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "switch-off -> _adv_gasoff(step_s) -> sg_0pct reading -> checkpoints counted from that reading -> label on last",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS",
+   "note": "time advances between switch-off and label: ['_adv_gasoff(step_s)', '_adv_gasoff((m - prev) * 60)']"
+  },
+  {
+   "section": "timing",
+   "facts_text": "sg_0pct read 5 min after switch-off",
+   "written": 5,
+   "recomputed": 5.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "trial_15min read 20 min after switch-off",
+   "written": 20,
+   "recomputed": 20.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "trial_30min read 35 min after switch-off",
+   "written": 35,
+   "recomputed": 35.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "trial_60min read 65 min after switch-off",
+   "written": 65,
+   "recomputed": 65.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "trial_120min read 125 min after switch-off",
+   "written": 125,
+   "recomputed": 125.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "label read 125 min after switch-off",
+   "written": 125,
+   "recomputed": 125.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "label read 2 h after the first off-sweep reading (min)",
+   "written": 120,
+   "recomputed": 120.0,
+   "result": "PASS"
+  },
+  {
+   "section": "timing",
+   "facts_text": "\"same code path in v2 d8492790 and v2.1 af4d6edf\" (step_s before sg_0pct reading; (m - prev)*60 loop)",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "FdO2 steps and 1 L/min sweep steps have one reading each, 5 min after the change",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "full-support reading taken 5 min after ECMO attachment",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "readings at full sweep 4 L/min and flow 4.0 L/min",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaCO2 125-min minus 5-min median -0.02 mmHg",
+   "written": -0.02,
+   "recomputed": -0.016835,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaCO2 125-5 IQR lower -0.07",
+   "written": -0.07,
+   "recomputed": -0.0673528,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaCO2 125-5 IQR upper +0.05",
+   "written": 0.05,
+   "recomputed": 0.0509579,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaCO2 125-5 range min -0.41",
+   "written": -0.41,
+   "recomputed": -0.41166955,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaCO2 125-5 range max +0.61",
+   "written": 0.61,
+   "recomputed": 0.61341407,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "sweep-off step (1 L/min -> off, at 5 min) PaCO2 median +1.36",
+   "written": 1.36,
+   "recomputed": 1.35794276,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "sweep-off step PaCO2 IQR lower 0.94",
+   "written": 0.94,
+   "recomputed": 0.94275251,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "sweep-off step PaCO2 IQR upper 1.64",
+   "written": 1.64,
+   "recomputed": 1.64387132,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "largest PaCO2 change after 5 min at any checkpoint: median 0.10",
+   "written": 0.1,
+   "recomputed": 0.10137516,
+   "result": "PASS",
+   "note": "per patient max |reading - 5-min reading| over 20/35/65/125 min"
+  },
+  {
+   "section": "10a",
+   "facts_text": "largest PaCO2 change after 5 min: p99 0.40",
+   "written": 0.4,
+   "recomputed": 0.3986086,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "largest PaCO2 change after 5 min: max 0.61",
+   "written": 0.61,
+   "recomputed": 0.61341407,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full sweep (FdO2 0.21) -> off PaCO2 +2.47 at 5 min (median)",
+   "written": 2.47,
+   "recomputed": 2.46560372,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 at 5 min IQR lower 2.24",
+   "written": 2.24,
+   "recomputed": 2.23695125,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 at 5 min IQR upper 2.61",
+   "written": 2.61,
+   "recomputed": 2.61195944,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 +2.48 at 125 min (median)",
+   "written": 2.48,
+   "recomputed": 2.47867183,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 at 125 min IQR lower 2.22",
+   "written": 2.22,
+   "recomputed": 2.21897908,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 at 125 min IQR upper 2.62",
+   "written": 2.62,
+   "recomputed": 2.61472957,
+   "result": "MISMATCH",
+   "note": "rounding: correct rounding to 2 dp gives 2.61; the written value is obtained only by rounding twice (2.615 -> 2.62)"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 rising in 100% at 5 min",
+   "written": 100.0,
+   "recomputed": 100.0,
+   "result": "PASS",
+   "note": "strict: every patient"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off PaCO2 rising in 100% at 125 min",
+   "written": 100.0,
+   "recomputed": 100.0,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off RR +3.61/min at 5 min",
+   "written": 3.61,
+   "recomputed": 3.60539245,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off RR +3.64/min at 125 min",
+   "written": 3.64,
+   "recomputed": 3.64436273,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off pH -0.024 at 5 min",
+   "written": -0.024,
+   "recomputed": -0.02351795,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "full->off pH -0.024 at 125 min",
+   "written": -0.024,
+   "recomputed": -0.02361138,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "rr 125 vs 5 min median +0.07",
+   "written": 0.07,
+   "recomputed": 0.07316003,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "rr 125 vs 5 min max |change| 0.37",
+   "written": 0.37,
+   "recomputed": 0.37319003,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ph 125 vs 5 min median +0.0",
+   "written": 0.0,
+   "recomputed": 0.00015602,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ph 125 vs 5 min max |change| 0.006",
+   "written": 0.006,
+   "recomputed": 0.0055027,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "spo2 125 vs 5 min median +0.06",
+   "written": 0.06,
+   "recomputed": 0.05556587,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "spo2 125 vs 5 min max |change| 0.14",
+   "written": 0.14,
+   "recomputed": 0.14081131,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 min median -3.80 bpm",
+   "written": -3.8,
+   "recomputed": -3.79554741,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 IQR lower -5.08",
+   "written": -5.08,
+   "recomputed": -5.08419882,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 IQR upper -2.30",
+   "written": -2.3,
+   "recomputed": -2.30132305,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 range min -10.07",
+   "written": -10.07,
+   "recomputed": -10.0690505,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 range max +1.15",
+   "written": 1.15,
+   "recomputed": 1.15144669,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR sweep-off step itself median +1.10",
+   "written": 1.1,
+   "recomputed": 1.09545648,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "HR 5->125 change larger (in magnitude) than the sweep-off step",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaO2 5->125 median +0.54",
+   "written": 0.54,
+   "recomputed": 0.53590581,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaO2 5->125 IQR lower 0.06",
+   "written": 0.06,
+   "recomputed": 0.06181677,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaO2 5->125 IQR upper 0.88",
+   "written": 0.88,
+   "recomputed": 0.88234087,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaO2 5->125 range min -0.68",
+   "written": -0.68,
+   "recomputed": -0.67506401,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "PaO2 5->125 range max +1.83",
+   "written": 1.83,
+   "recomputed": 1.83433741,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "MAP 5->125 median +0.18",
+   "written": 0.18,
+   "recomputed": 0.17857332,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ELSO rule at 125 min == stored label (differ count)",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ELSO rule read at 5 min differs from stored label in 18 patients",
+   "written": 18,
+   "recomputed": 18,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ELSO rule read at 20 min differs from stored label in 16 patients",
+   "written": 16,
+   "recomputed": 16,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ELSO rule read at 35 min differs from stored label in 12 patients",
+   "written": 12,
+   "recomputed": 12,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "ELSO rule read at 65 min differs from stored label in 9 patients",
+   "written": 9,
+   "recomputed": 9,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "within 2 mmHg of 70 (n = 432)",
+   "written": 432,
+   "recomputed": 432,
+   "result": "PASS",
+   "note": "|PaO2(125 min) - 70| <= 2"
+  },
+  {
+   "section": "10a",
+   "facts_text": "within 2 mmHg: PaO2 5->125 median +0.015",
+   "written": 0.015,
+   "recomputed": 0.0154319,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "within 2 mmHg: range min -0.58",
+   "written": -0.58,
+   "recomputed": -0.57748903,
+   "result": "PASS"
+  },
+  {
+   "section": "10a",
+   "facts_text": "within 2 mmHg: range max +0.59",
+   "written": 0.59,
+   "recomputed": 0.58903386,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "SpO2 min over all off-sweep readings 91.39%",
+   "written": 91.39,
+   "recomputed": 91.38692642,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "the SpO2-minimum patient is an ELSO failure",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "ELSO failures at 125 min: median SpO2 93.45%",
+   "written": 93.45,
+   "recomputed": 93.45180826,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "ELSO failures at 125 min: SpO2 range min 91.39",
+   "written": 91.39,
+   "recomputed": 91.38692642,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "ELSO failures at 125 min: SpO2 range max 94.68",
+   "written": 94.68,
+   "recomputed": 94.68443345,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "RR max over off-sweep readings 23.44/min",
+   "written": 23.44,
+   "recomputed": 23.4375,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "PaCO2 max over off-sweep readings 44.47 mmHg",
+   "written": 44.47,
+   "recomputed": 44.47163473,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "0 patients with PaCO2 above 45",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "pH min over off-sweep readings 7.372",
+   "written": 7.372,
+   "recomputed": 7.37177092,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "largest HR change 9.6% vs sg_25pct",
+   "written": 9.6,
+   "recomputed": 9.60417573,
+   "result": "PASS",
+   "note": "max over patients and the 5 off-sweep readings"
+  },
+  {
+   "section": "10b",
+   "facts_text": "largest HR change 11.6% vs fdo2_21pct",
+   "written": 11.6,
+   "recomputed": 11.55767115,
+   "result": "PASS",
+   "note": "max over patients and the 5 off-sweep readings"
+  },
+  {
+   "section": "10b",
+   "facts_text": "largest HR change 9.2% vs bf_4_0L",
+   "written": 9.2,
+   "recomputed": 9.19325752,
+   "result": "PASS",
+   "note": "max over patients and the 5 off-sweep readings"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: SpO2 < 88% (ECMO-Free, Gannon 2021), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: SpO2 < 90% (Worku), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: RR > 35 (ECMO-Free, Gannon 2021), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: RR > 30 (Lazzari), final reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: RR > 30 (Lazzari), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: HR change > 20% strict (every off-sweep reading vs 1 L/min reading)",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: HR change > 20% lenient (any reading vs any of 3 references)",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: pH < 7.30 (ECMO-Free) at 35/125 min",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: pH < 7.30 (ECMO-Free) any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: pH <= 7.25 (Lazzari), final reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: pH <= 7.25 (Lazzari), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: PaCO2 > 60 (Lazzari), any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: PaCO2 > 45 with pH < 7.3 (Worku), same reading, any",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "fires in 0 of 5,000: PaCO2 > 45 alone, any reading",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "PaO2 < 70 at the final reading: 1,038",
+   "written": 1038,
+   "recomputed": 1038,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "PaO2 < 70 at the final reading == the label (failures)",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "PaO2 < 70 at any off-sweep reading: 1,058",
+   "written": 1058,
+   "recomputed": 1058,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "20 weans dip below 70 earlier",
+   "written": 20,
+   "recomputed": 20,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "every final-reading PaO2 failure is in the any-reading set",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "ECMO-Free-style relabelled success 1.000",
+   "written": 1.0,
+   "recomputed": 1.0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "ECMO-Free-style: all 1,038 failures become weans",
+   "written": 1038,
+   "recomputed": 1038,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "Gannon-2021-style relabelled success 1.000",
+   "written": 1.0,
+   "recomputed": 1.0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "Gannon-2021-style: all 1,038 failures become weans",
+   "written": 1038,
+   "recomputed": 1038,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "Worku-style relabelled success 1.000",
+   "written": 1.0,
+   "recomputed": 1.0,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "Worku-style: all 1,038 failures become weans",
+   "written": 1038,
+   "recomputed": 1038,
+   "result": "PASS"
+  },
+  {
+   "section": "10b",
+   "facts_text": "Lazzari-style (final reading) labels differing from stored labels: 0",
+   "written": 0,
+   "recomputed": 0,
+   "result": "PASS",
+   "note": "assumes the Lazzari-style set includes PaO2 < 70 at the final reading; FACTS 10b does not state Lazzari's oxygenation criterion and the saved Lazzari source is abstract-only"
+  },
+  {
+   "section": "10c",
+   "facts_text": "prescribed outlet PCO2 35.0 mmHg at every FdO2 step, max deviation 0",
+   "written": 0.0,
+   "recomputed": 0.0,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "venous CO2 content change FdO2 1.0 -> 0.21 median -1e-6 mg/mL",
+   "written": -1e-06,
+   "recomputed": -7.7e-07,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "venous CO2 content change IQR lower -2.3e-5",
+   "written": -2.3e-05,
+   "recomputed": -2.272e-05,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "venous CO2 content change IQR upper +4.3e-5",
+   "written": 4.3e-05,
+   "recomputed": 4.328e-05,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "PaCO2 full support -> FdO2 0.21 median +0.32",
+   "written": 0.32,
+   "recomputed": 0.31559727,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "IQR lower 0.08",
+   "written": 0.08,
+   "recomputed": 0.08421026,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "IQR upper 0.88",
+   "written": 0.88,
+   "recomputed": 0.87954467,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "range min -0.59",
+   "written": -0.59,
+   "recomputed": -0.59336823,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "range max +2.42",
+   "written": 2.42,
+   "recomputed": 2.41498684,
+   "result": "MISMATCH",
+   "note": "rounding: correct rounding to 2 dp gives 2.41; the written value is obtained only by rounding twice (2.415 -> 2.42)"
+  },
+  {
+   "section": "10c",
+   "facts_text": "rising in 80.6%",
+   "written": 80.6,
+   "recomputed": 80.62,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "to FdO2 0.4: median +0.41",
+   "written": 0.41,
+   "recomputed": 0.4073748,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "to FdO2 0.4: IQR lower 0.14",
+   "written": 0.14,
+   "recomputed": 0.14399764,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "to FdO2 0.4: IQR upper 0.99",
+   "written": 0.99,
+   "recomputed": 0.99147528,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step median bf_4_0L -> fdo2_80pct: +0.25",
+   "written": 0.25,
+   "recomputed": 0.25350175,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step rising bf_4_0L -> fdo2_80pct: 90.5%",
+   "written": 90.5,
+   "recomputed": 90.46,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step median fdo2_80pct -> fdo2_60pct: +0.06",
+   "written": 0.06,
+   "recomputed": 0.05985508,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step rising fdo2_80pct -> fdo2_60pct: 63.3%",
+   "written": 63.3,
+   "recomputed": 63.26,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step median fdo2_60pct -> fdo2_40pct: -0.04",
+   "written": -0.04,
+   "recomputed": -0.04009958,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step rising fdo2_60pct -> fdo2_40pct: 33.9%",
+   "written": 33.9,
+   "recomputed": 33.92,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step median fdo2_40pct -> fdo2_21pct: -0.08",
+   "written": -0.08,
+   "recomputed": -0.07610384,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "per-step rising fdo2_40pct -> fdo2_21pct: 18.8%",
+   "written": 18.8,
+   "recomputed": 18.78,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "RR change (FdO2 1.0 -> 0.21) median +0.08/min",
+   "written": 0.08,
+   "recomputed": 0.07849294,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "pH change median -0.003",
+   "written": -0.003,
+   "recomputed": -0.00310956,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "HR change median +4.2 bpm",
+   "written": 4.2,
+   "recomputed": 4.22319463,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "HR rises in 100%",
+   "written": 100.0,
+   "recomputed": 100.0,
+   "result": "PASS",
+   "note": "strict: every patient"
+  },
+  {
+   "section": "10c",
+   "facts_text": "PaO2 change median -22.1",
+   "written": -22.1,
+   "recomputed": -22.12840496,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "first sweep step's PaCO2 rise median +0.43",
+   "written": 0.43,
+   "recomputed": 0.42964332,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "|FdO2 shift| / |first sweep step| median 0.83",
+   "written": 0.83,
+   "recomputed": 0.83237228,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "FdO2 shift larger in 44.6% of patients",
+   "written": 44.6,
+   "recomputed": 44.58,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "lambda-1 PaCO2 error SD 2.55 mmHg (sigma_1 at the FdO2 0.21 reading, median)",
+   "written": 2.55,
+   "recomputed": 2.55102041,
+   "result": "PASS",
+   "note": "sigma_1 constant 5/1.96 when PaCO2 < 62.5; max PaCO2 at FdO2 0.21 / full support: 42.31 / 41.05"
+  },
+  {
+   "section": "10c",
+   "facts_text": "FdO2 shift = 0.13 of sigma_1 (median shift / sigma_1)",
+   "written": 0.13,
+   "recomputed": 0.12371413,
+   "result": "MISMATCH",
+   "note": "median shift 0.3156 / sigma_1 2.5510; 0.13 follows from the rounded 0.32 / 2.55 (= 0.1255); median |shift| / sigma_1 = 0.1314"
+  },
+  {
+   "section": "10c",
+   "facts_text": "Spearman 0.49 with entry severity",
+   "written": 0.49,
+   "recomputed": 0.48760442,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "median shift ELSO failures +0.72",
+   "written": 0.72,
+   "recomputed": 0.71583957,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "median shift weans +0.26",
+   "written": 0.26,
+   "recomputed": 0.26457673,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "univariate AUC 0.654 (oriented)",
+   "written": 0.654,
+   "recomputed": 0.65410392,
+   "result": "PASS",
+   "note": "raw AUC for success = 0.3459 (higher shift -> failure)"
+  },
+  {
+   "section": "10c",
+   "facts_text": "attachment lowers PaCO2 by median 2.75 (change -2.75)",
+   "written": -2.75,
+   "recomputed": -2.7475411,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "attachment change IQR lower -3.07",
+   "written": -3.07,
+   "recomputed": -3.07036682,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "attachment change IQR upper -2.40",
+   "written": -2.4,
+   "recomputed": -2.40029821,
+   "result": "PASS"
+  },
+  {
+   "section": "10c",
+   "facts_text": "Spearman -0.21 between attachment change and first-FdO2-step change",
+   "written": -0.21,
+   "recomputed": -0.20820249,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR reproduces E3 at 0.04: mean 0.926 (E3 csv)",
+   "written": 0.926,
+   "recomputed": 0.92630449,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR reproduces E3 at 0.04: SD 0.005 (E3 csv)",
+   "written": 0.005,
+   "recomputed": 0.00458265,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR reproduces E3 at 0.10: mean 0.838 (E3 csv)",
+   "written": 0.838,
+   "recomputed": 0.83836898,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR reproduces E3 at 0.10: SD 0.009 (E3 csv)",
+   "written": 0.009,
+   "recomputed": 0.00870884,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NCAR: model CV AUC mean 0.926",
+   "written": 0.926,
+   "recomputed": 0.92630449,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NCAR: SD 0.005",
+   "written": 0.005,
+   "recomputed": 0.00458265,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NCAR: (a+b)/2 0.928",
+   "written": 0.928,
+   "recomputed": 0.92760182,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NCAR: oracle 0.927",
+   "written": 0.927,
+   "recomputed": 0.92667088,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_w2f: model CV AUC mean 0.92",
+   "written": 0.92,
+   "recomputed": 0.92006666,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_w2f: SD 0.005",
+   "written": 0.005,
+   "recomputed": 0.005029,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_w2f: (a+b)/2 0.92",
+   "written": 0.92,
+   "recomputed": 0.91999572,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_w2f: oracle 0.919",
+   "written": 0.919,
+   "recomputed": 0.91936954,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_f2w: model CV AUC mean 0.975",
+   "written": 0.975,
+   "recomputed": 0.97496559,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_f2w: SD 0.002",
+   "written": 0.002,
+   "recomputed": 0.00207372,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_f2w: (a+b)/2 0.976",
+   "written": 0.976,
+   "recomputed": 0.97633822,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NAR_f2w: oracle 0.976",
+   "written": 0.976,
+   "recomputed": 0.9759803,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s1: model CV AUC mean 0.995",
+   "written": 0.995,
+   "recomputed": 0.99452587,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s1: SD 0.0004",
+   "written": 0.0004,
+   "recomputed": 0.00043828,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s1: (a+b)/2 0.934",
+   "written": 0.934,
+   "recomputed": 0.93359285,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s1: oracle 0.995",
+   "written": 0.995,
+   "recomputed": 0.99509799,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s2: model CV AUC mean 0.99",
+   "written": 0.99,
+   "recomputed": 0.98977192,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s2: SD 0.001",
+   "written": 0.001,
+   "recomputed": 0.0008556,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s2: (a+b)/2 0.936",
+   "written": 0.936,
+   "recomputed": 0.93600862,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s2: oracle 0.991",
+   "written": 0.991,
+   "recomputed": 0.99047953,
+   "result": "MISMATCH",
+   "note": "rounding: correct rounding to 3 dp gives 0.99; the written value is obtained only by rounding twice (0.9905 -> 0.991)"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s5: model CV AUC mean 0.98",
+   "written": 0.98,
+   "recomputed": 0.98028539,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s5: SD 0.001",
+   "written": 0.001,
+   "recomputed": 0.00127051,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s5: (a+b)/2 0.938",
+   "written": 0.938,
+   "recomputed": 0.93811965,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s5: oracle 0.981",
+   "written": 0.981,
+   "recomputed": 0.98130457,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s10: model CV AUC mean 0.969",
+   "written": 0.969,
+   "recomputed": 0.9694326,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s10: SD 0.003",
+   "written": 0.003,
+   "recomputed": 0.00272554,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s10: (a+b)/2 0.937",
+   "written": 0.937,
+   "recomputed": 0.93715609,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "table rho 0.04 NNAR_s10: oracle 0.972",
+   "written": 0.972,
+   "recomputed": 0.97173242,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NCAR: model CV AUC 0.838",
+   "written": 0.838,
+   "recomputed": 0.83836898,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NAR_w2f: model CV AUC 0.837",
+   "written": 0.837,
+   "recomputed": 0.8373978,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NAR_f2w: model CV AUC 0.942",
+   "written": 0.942,
+   "recomputed": 0.94198285,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR_s1: model CV AUC 0.985",
+   "written": 0.985,
+   "recomputed": 0.98458044,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR_s2: model CV AUC 0.975",
+   "written": 0.975,
+   "recomputed": 0.97536502,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR_s5: model CV AUC 0.953",
+   "written": 0.953,
+   "recomputed": 0.95308104,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR_s10: model CV AUC 0.929",
+   "written": 0.929,
+   "recomputed": 0.9291531,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NCAR SD 0.009",
+   "written": 0.009,
+   "recomputed": 0.00870884,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR (a+b)/2 min 0.842",
+   "written": 0.842,
+   "recomputed": 0.84243925,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "rho 0.10 NNAR (a+b)/2 max 0.850",
+   "written": 0.85,
+   "recomputed": 0.84947193,
+   "result": "MISMATCH",
+   "note": "rounding: correct rounding to 3 dp gives 0.849; the written value is obtained only by rounding twice (0.8495 -> 0.85)"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR/NAR: mean model - (a+b)/2 lower end -0.002",
+   "written": -0.002,
+   "recomputed": -0.00185979,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR/NAR: mean model - (a+b)/2 upper end +0.0001",
+   "written": 0.0001,
+   "recomputed": 7.094e-05,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR/NAR: affine identity mean residual lower -0.0007",
+   "written": -0.0007,
+   "recomputed": -0.00073284,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NCAR/NAR: affine identity mean residual upper +0.0008",
+   "written": 0.0008,
+   "recomputed": 0.00082568,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "level depends on flip direction: NAR w->f 0.920",
+   "written": 0.92,
+   "recomputed": 0.92006666,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "level depends on flip direction: NAR f->w 0.975",
+   "written": 0.975,
+   "recomputed": 0.97496559,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR: model exceeds (a+b)/2 by +0.032 (min) at 0.04",
+   "written": 0.032,
+   "recomputed": 0.03227651,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR: model exceeds (a+b)/2 by +0.061 (max) at 0.04",
+   "written": 0.061,
+   "recomputed": 0.06093302,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR: model exceeds (a+b)/2 by +0.083 (min) at 0.10",
+   "written": 0.083,
+   "recomputed": 0.08292015,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR: model exceeds (a+b)/2 by +0.142 (max) at 0.10",
+   "written": 0.142,
+   "recomputed": 0.14214119,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "within 0.0023 of the oracle under every mechanism (max |mean model - oracle|)",
+   "written": 0.0023,
+   "recomputed": 0.00229982,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "mean model minus oracle lower -0.0023 (all mechanisms, both rho)",
+   "written": -0.0023,
+   "recomputed": -0.00229982,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "mean model minus oracle upper +0.0007 (all mechanisms, both rho)",
+   "written": 0.0007,
+   "recomputed": 0.00069712,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR mean model minus oracle lower -0.0023",
+   "written": -0.0023,
+   "recomputed": -0.00229982,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "NNAR mean model minus oracle upper +0.0002",
+   "written": 0.0002,
+   "recomputed": 0.00023449,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "model AUC against clean labels >= 0.997 under every mechanism (20-seed mean per mechanism and rho)",
+   "written": true,
+   "recomputed": true,
+   "result": "PASS",
+   "note": "min of mechanism means = 0.99710 (NNAR s=1, rho 0.10); individual runs go down to 0.99597, so the claim holds for means, not for every run"
+  },
+  {
+   "section": "10d",
+   "facts_text": "at 4% flipped labels CV AUC ranges from 0.920",
+   "written": 0.92,
+   "recomputed": 0.92006666,
+   "result": "PASS"
+  },
+  {
+   "section": "10d",
+   "facts_text": "at 4% flipped labels CV AUC ranges to 0.995",
+   "written": 0.995,
+   "recomputed": 0.99452587,
+   "result": "PASS"
+  }
+ ],
+ "wording_concerns": [
+  "Header: \"Source wording for the published criteria: section 8 entries added 2026-10-23\" - section 8 has no entry for gannon2021, gannon2026ecmofree, worku2026, lazzari2022 or frenay2014 (dangling pointer).",
+  "Header: \"full texts under refs/src_2026-10-23/\" - lazzari2022 holds only the PubMed abstract and landing pages; the Lazzari thresholds (RR > 30, pH <= 7.25, PaCO2 > 60) are not traceable to saved source text.",
+  "10b: \"Lazzari-style (final reading): identical to the stored labels\" holds only if the Lazzari set includes PaO2 < 70, which 10b never states; without it 1038 labels differ.",
+  "10b: Gannon 2021 states SpO2 \"< 88%\" / RR \"> 35\" in its text but \"<= 88%\" / \">= 35\" in its Table 2 (no effect here: min SpO2 91.39, max RR 23.44).",
+  "10c Reading: \"as large as the direction test's signal\" overstates: median |FdO2 shift| / |first sweep step| = 0.83, FdO2 shift larger in only 44.6% (\"comparable\" fits).",
+  "10d: \"stays within 0.0023 of the oracle\" and \"clean-label AUC >= 0.997 under every mechanism\" hold for 20-seed means only; single runs: model minus oracle -0.0093 to +0.0103, clean-label AUC down to 0.9960."
+ ],
+ "side_values": {
+  "alt_within_2mmHg_counts": {
+   "|PaO2_125-70|<2": 432,
+   "|PaO2_5-70|<=2": 444
+  },
+  "lazzari_style_without_pao2_differ": 1038,
+  "alt_sigma_ratios": {
+   "median(shift/sigma_1)": 0.1237,
+   "median(|shift|)/sigma_1": 0.1314,
+   "median(shift)/sigma_1(full support)": 0.1237
+  },
+  "spearman_attachment_vs_total_fdo2_shift": -0.8738,
+  "nnar_runs": {
+   "NNAR per-run model-minus-oracle min": -0.00397,
+   "NNAR per-run model-minus-oracle max": 0.00079,
+   "all per-run model-minus-oracle min": -0.00934,
+   "all per-run max": 0.01028
+  },
+  "reserve_summary": [
+   {
+    "rho": 0.04,
+    "mech": "NAR_f2w",
+    "auc": 0.97497,
+    "sd": 0.00207,
+    "ab2": 0.97634,
+    "oracle": 0.97598,
+    "clean_min": 0.99878,
+    "clean_mean": 0.9991,
+    "m_ab": -0.00137,
+    "m_or": -0.00101,
+    "resid": -0.00052,
+    "n_flip": 196.85
+   },
+   {
+    "rho": 0.04,
+    "mech": "NAR_w2f",
+    "auc": 0.92007,
+    "sd": 0.00503,
+    "ab2": 0.92,
+    "oracle": 0.91937,
+    "clean_min": 0.9989,
+    "clean_mean": 0.9991,
+    "m_ab": 7e-05,
+    "m_or": 0.0007,
+    "resid": 0.00083,
+    "n_flip": 197.9
+   },
+   {
+    "rho": 0.04,
+    "mech": "NCAR",
+    "auc": 0.9263,
+    "sd": 0.00458,
+    "ab2": 0.9276,
+    "oracle": 0.92667,
+    "clean_min": 0.999,
+    "clean_mean": 0.99916,
+    "m_ab": -0.0013,
+    "m_or": -0.00037,
+    "resid": -0.00058,
+    "n_flip": 196.0
+   },
+   {
+    "rho": 0.04,
+    "mech": "NNAR_s1",
+    "auc": 0.99453,
+    "sd": 0.00044,
+    "ab2": 0.93359,
+    "oracle": 0.9951,
+    "clean_min": 0.9992,
+    "clean_mean": 0.99946,
+    "m_ab": 0.06093,
+    "m_or": -0.00057,
+    "resid": 0.0614,
+    "n_flip": 199.25
+   },
+   {
+    "rho": 0.04,
+    "mech": "NNAR_s10",
+    "auc": 0.96943,
+    "sd": 0.00273,
+    "ab2": 0.93716,
+    "oracle": 0.97173,
+    "clean_min": 0.99888,
+    "clean_mean": 0.99919,
+    "m_ab": 0.03228,
+    "m_or": -0.0023,
+    "resid": 0.03298,
+    "n_flip": 197.0
+   },
+   {
+    "rho": 0.04,
+    "mech": "NNAR_s2",
+    "auc": 0.98977,
+    "sd": 0.00086,
+    "ab2": 0.93601,
+    "oracle": 0.99048,
+    "clean_min": 0.99918,
+    "clean_mean": 0.99943,
+    "m_ab": 0.05376,
+    "m_or": -0.00071,
+    "resid": 0.05426,
+    "n_flip": 198.3
+   },
+   {
+    "rho": 0.04,
+    "mech": "NNAR_s5",
+    "auc": 0.98029,
+    "sd": 0.00127,
+    "ab2": 0.93812,
+    "oracle": 0.9813,
+    "clean_min": 0.99884,
+    "clean_mean": 0.9993,
+    "m_ab": 0.04217,
+    "m_or": -0.00102,
+    "resid": 0.04278,
+    "n_flip": 200.15
+   },
+   {
+    "rho": 0.1,
+    "mech": "NAR_f2w",
+    "auc": 0.94198,
+    "sd": 0.00281,
+    "ab2": 0.94384,
+    "oracle": 0.94351,
+    "clean_min": 0.99831,
+    "clean_mean": 0.99873,
+    "m_ab": -0.00186,
+    "m_or": -0.00153,
+    "resid": -0.00073,
+    "n_flip": 501.35
+   },
+   {
+    "rho": 0.1,
+    "mech": "NAR_w2f",
+    "auc": 0.8374,
+    "sd": 0.00537,
+    "ab2": 0.83892,
+    "oracle": 0.83877,
+    "clean_min": 0.99847,
+    "clean_mean": 0.99882,
+    "m_ab": -0.00152,
+    "m_or": -0.00138,
+    "resid": -0.00073,
+    "n_flip": 493.65
+   },
+   {
+    "rho": 0.1,
+    "mech": "NCAR",
+    "auc": 0.83837,
+    "sd": 0.00871,
+    "ab2": 0.83923,
+    "oracle": 0.83938,
+    "clean_min": 0.99854,
+    "clean_mean": 0.99889,
+    "m_ab": -0.00086,
+    "m_or": -0.00101,
+    "resid": -0.0001,
+    "n_flip": 491.85
+   },
+   {
+    "rho": 0.1,
+    "mech": "NNAR_s1",
+    "auc": 0.98458,
+    "sd": 0.00059,
+    "ab2": 0.84244,
+    "oracle": 0.98435,
+    "clean_min": 0.99597,
+    "clean_mean": 0.9971,
+    "m_ab": 0.14214,
+    "m_or": 0.00023,
+    "resid": 0.14413,
+    "n_flip": 498.2
+   },
+   {
+    "rho": 0.1,
+    "mech": "NNAR_s10",
+    "auc": 0.92915,
+    "sd": 0.00414,
+    "ab2": 0.84623,
+    "oracle": 0.93113,
+    "clean_min": 0.99802,
+    "clean_mean": 0.99872,
+    "m_ab": 0.08292,
+    "m_or": -0.00198,
+    "resid": 0.08381,
+    "n_flip": 493.4
+   },
+   {
+    "rho": 0.1,
+    "mech": "NNAR_s2",
+    "auc": 0.97537,
+    "sd": 0.00138,
+    "ab2": 0.8448,
+    "oracle": 0.97611,
+    "clean_min": 0.99721,
+    "clean_mean": 0.99791,
+    "m_ab": 0.13057,
+    "m_or": -0.00074,
+    "resid": 0.132,
+    "n_flip": 498.05
+   },
+   {
+    "rho": 0.1,
+    "mech": "NNAR_s5",
+    "auc": 0.95308,
+    "sd": 0.0027,
+    "ab2": 0.84947,
+    "oracle": 0.95451,
+    "clean_min": 0.9981,
+    "clean_mean": 0.99871,
+    "m_ab": 0.10361,
+    "m_or": -0.00143,
+    "resid": 0.10451,
+    "n_flip": 492.0
+   }
+  ]
+ }
+}

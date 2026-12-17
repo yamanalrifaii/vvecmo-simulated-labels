@@ -1,0 +1,214 @@
+{
+ "v22_full": {
+  "label_column": "weaning_success",
+  "success_copd": 0.551,
+  "success_no_copd": 0.89,
+  "entry_severity_median_copd": 0.276,
+  "entry_severity_median_no_copd": 0.217,
+  "unadjusted": {
+   "intercept": {
+    "coef": 2.088,
+    "ci95": [
+     1.983,
+     2.193
+    ]
+   },
+   "copd": {
+    "coef": -1.886,
+    "ci95": [
+     -2.033,
+     -1.738
+    ]
+   }
+  },
+  "adjusted": {
+   "intercept": {
+    "coef": 26.433,
+    "ci95": [
+     24.28,
+     28.585
+    ]
+   },
+   "severity": {
+    "coef": -75.932,
+    "ci95": [
+     -82.198,
+     -69.666
+    ]
+   },
+   "copd": {
+    "coef": -4.322,
+    "ci95": [
+     -4.758,
+     -3.887
+    ]
+   },
+   "fibrosis": {
+    "coef": -2.375,
+    "ci95": [
+     -2.745,
+     -2.005
+    ]
+   }
+  }
+ },
+ "v22_pilotA": {
+  "label_column": "weaning_success",
+  "fit": {
+   "intercept": {
+    "coef": 17.194,
+    "ci95": [
+     10.964,
+     23.424
+    ]
+   },
+   "severity": {
+    "coef": -52.961,
+    "ci95": [
+     -71.903,
+     -34.018
+    ]
+   },
+   "copd": {
+    "coef": -2.405,
+    "ci95": [
+     -4.003,
+     -0.807
+    ]
+   },
+   "fibrosis": {
+    "coef": -2.006,
+    "ci95": [
+     -3.899,
+     -0.113
+    ]
+   }
+  },
+  "cells_success_over_n": {
+   "0.25|copd=0": "16/16",
+   "0.25|copd=1": "9/9",
+   "0.30|copd=0": "7/16",
+   "0.30|copd=1": "0/9",
+   "0.35|copd=0": "7/18",
+   "0.35|copd=1": "0/7",
+   "0.40|copd=0": "0/14",
+   "0.40|copd=1": "0/11"
+  }
+ },
+ "v3_spontaneous": {
+  "fit": {
+   "intercept": {
+    "coef": 24.907,
+    "ci95": [
+     14.472,
+     35.342
+    ]
+   },
+   "severity": {
+    "coef": -68.943,
+    "ci95": [
+     -97.949,
+     -39.936
+    ]
+   },
+   "copd": {
+    "coef": 1.461,
+    "ci95": [
+     -0.406,
+     3.328
+    ]
+   },
+   "fibrosis": {
+    "coef": 3.022,
+    "ci95": [
+     -0.405,
+     6.45
+    ]
+   }
+  },
+  "cells_success_over_n": {
+   "0.30|copd=0": "16/16",
+   "0.30|copd=1": "8/9",
+   "0.35|copd=0": "14/18",
+   "0.35|copd=1": "6/6",
+   "0.40|copd=0": "0/14",
+   "0.40|copd=1": "4/11",
+   "0.45|copd=0": "0/14",
+   "0.45|copd=1": "0/11"
+  }
+ },
+ "v3_mechanism_medians": {
+  "0.35": {
+   "copd=0": {
+    "baseline_pao2": 69.211,
+    "baseline_paco2": 42.025,
+    "baseline_ve_lmin": 8.63,
+    "baseline_rr": 18.693,
+    "baseline_vd_vt_clin": 0.663,
+    "off_5min_pao2": 71.838,
+    "off_125min_pao2": 70.991,
+    "off_125min_paco2": 42.375,
+    "off_125min_ve_lmin": 8.701,
+    "off_125min_rr": 18.751,
+    "off_125min_vt_ml": 466.559,
+    "off_125min_co": 6.579,
+    "off_125min_hr": 95.29,
+    "off_125min_vd_vt_clin": 0.658,
+    "off_125min_spo2": 0.949
+   },
+   "copd=1": {
+    "baseline_pao2": 70.583,
+    "baseline_paco2": 42.773,
+    "baseline_ve_lmin": 8.606,
+    "baseline_rr": 18.929,
+    "baseline_vd_vt_clin": 0.645,
+    "off_5min_pao2": 72.987,
+    "off_125min_pao2": 72.019,
+    "off_125min_paco2": 42.965,
+    "off_125min_ve_lmin": 8.566,
+    "off_125min_rr": 18.871,
+    "off_125min_vt_ml": 453.926,
+    "off_125min_co": 6.414,
+    "off_125min_hr": 96.078,
+    "off_125min_vd_vt_clin": 0.631,
+    "off_125min_spo2": 0.951
+   }
+  },
+  "0.40": {
+   "copd=0": {
+    "baseline_pao2": 65.442,
+    "baseline_paco2": 42.227,
+    "baseline_ve_lmin": 9.088,
+    "baseline_rr": 18.869,
+    "baseline_vd_vt_clin": 0.673,
+    "off_5min_pao2": 67.778,
+    "off_125min_pao2": 67.011,
+    "off_125min_paco2": 42.606,
+    "off_125min_ve_lmin": 9.153,
+    "off_125min_rr": 18.869,
+    "off_125min_vt_ml": 488.102,
+    "off_125min_co": 6.641,
+    "off_125min_hr": 108.406,
+    "off_125min_vd_vt_clin": 0.667,
+    "off_125min_spo2": 0.941
+   },
+   "copd=1": {
+    "baseline_pao2": 67.64,
+    "baseline_paco2": 42.975,
+    "baseline_ve_lmin": 7.491,
+    "baseline_rr": 21.429,
+    "baseline_vd_vt_clin": 0.657,
+    "off_5min_pao2": 69.845,
+    "off_125min_pao2": 69.186,
+    "off_125min_paco2": 43.218,
+    "off_125min_ve_lmin": 7.511,
+    "off_125min_rr": 21.429,
+    "off_125min_vt_ml": 334.16,
+    "off_125min_co": 6.09,
+    "off_125min_hr": 98.407,
+    "off_125min_vd_vt_clin": 0.645,
+    "off_125min_spo2": 0.946
+   }
+  }
+ }
+}

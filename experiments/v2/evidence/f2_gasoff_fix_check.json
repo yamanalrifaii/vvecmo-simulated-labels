@@ -1,0 +1,56 @@
+{
+ "generator_sha256": "af4d6edfe9cea0f8c4a51714ae58c606ece365c25d5bb38cd1b5d2b2b44a5d90",
+ "patients": [
+  266,
+  4631,
+  4402,
+  1660,
+  4740,
+  437,
+  870,
+  3676
+ ],
+ "max_abs_fixed_minus_armB": {
+  "fixed_minus_armB_sg_0pct_pao2": 7.105427357601002e-15,
+  "fixed_minus_armB_trial_120min_pao2": 0.0,
+  "fixed_minus_armB_trial_120min_paco2": 7.105427357601002e-15,
+  "fixed_minus_armB_trial_120min_pvo2": 0.0,
+  "fixed_minus_armB_trial_120min_rx_po2": 0.0,
+  "fixed_minus_armB_trial_120min_spo2": 1.4210854715202004e-14,
+  "fixed_minus_armB_weaning_success": 0.0
+ },
+ "fixed_rx_minus_pvo2_120_range": [
+  -0.003491029127502543,
+  0.004350790051809383
+ ],
+ "labels_fixed": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "labels_armB": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0
+ ],
+ "labels_v2": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0
+ ]
+}

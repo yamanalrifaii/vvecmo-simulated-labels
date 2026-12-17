@@ -1,0 +1,23 @@
+{
+ "cohort_n": 3957,
+ "cohort_info": {
+  "flow": 45,
+  "sweep": 998,
+  "n": 3957
+ },
+ "sg75_pao2_frac_gt700": 0.565832701541572,
+ "sg75_pao2_median": 788.752494469653,
+ "sg75_pao2_max": 4433.814078527789,
+ "first_sweep_dpao2_median": 653.9947645279403,
+ "flow_ramp_pao2_pooled_median": 135.18597734994947,
+ "flow_ramp_pao2_pooled_max": 144.47037892178122,
+ "flow_ramp_dpao2_median": -0.7173202015520985,
+ "fdo2_21_over_90_pao2_median_ratio": 1.0014869817821244,
+ "fdo2_90_pao2_median": 353.41674344044014,
+ "fdo2_21_pao2_median": 363.5884374818949,
+ "trial_last_pao2_median": 402.87441201452384,
+ "trial_last_pao2_n": 3608,
+ "bf5_paco2_median": 125.79138759943628,
+ "bf5_rr_median": 61.224489795918345,
+ "bf5_rr_max": 85.71428571428578
+}

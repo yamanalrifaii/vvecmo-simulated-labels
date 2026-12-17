@@ -1,0 +1,354 @@
+{
+  "pulse_bin": "/Users/yamanalrifai/pulse-install/bin/",
+  "ards_severity_per_lung": 0.3,
+  "copd_bronchitis": 0.2,
+  "copd_emphysema": 0.3,
+  "fibrosis": 0.2,
+  "cases": [
+    {
+      "case_id": "male_age80",
+      "sex": "male",
+      "age_yr": 80,
+      "weight_kg": 82.0,
+      "height_cm": 178.0,
+      "bmi": 25.88,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "rejected (max age 65)",
+      "log_file": "pulse_limits_logs/male_age80.log",
+      "initialized": false,
+      "wall_s": 0.0,
+      "error_warn_lines_all": [
+        "[ERROR] [0(s)] Patient age of 80 years is too old. We do not model geriatrics. Maximum age allowed is 65 years.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[ERROR] [0(s)] Patient age of 80 years is too old. We do not model geriatrics. Maximum age allowed is 65 years.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "male_age66",
+      "sex": "male",
+      "age_yr": 66,
+      "weight_kg": 82.0,
+      "height_cm": 178.0,
+      "bmi": 25.88,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "rejected (max age 65)",
+      "log_file": "pulse_limits_logs/male_age66.log",
+      "initialized": false,
+      "wall_s": 0.0,
+      "error_warn_lines_all": [
+        "[ERROR] [0(s)] Patient age of 66 years is too old. We do not model geriatrics. Maximum age allowed is 65 years.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[ERROR] [0(s)] Patient age of 66 years is too old. We do not model geriatrics. Maximum age allowed is 65 years.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "female_age18",
+      "sex": "female",
+      "age_yr": 18,
+      "weight_kg": 68.0,
+      "height_cm": 165.0,
+      "bmi": 24.98,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "ok",
+      "log_file": "pulse_limits_logs/female_age18.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 112.28744172587515,
+        "PaO2_mmHg": 57.80499543894845,
+        "PaCO2_mmHg": 40.29927650816998,
+        "RR_bpm": 18.98734177215194
+      },
+      "initial_patient": {
+        "age_yr": 18.0,
+        "weight_kg": 67.96136066506844,
+        "height_cm": 165.0,
+        "bmi": 24.977043158861335
+      },
+      "wall_s": 129.4,
+      "error_warn_lines_all": [],
+      "error_warn_lines_patient": []
+    },
+    {
+      "case_id": "male_145kg_178cm",
+      "sex": "male",
+      "age_yr": 44,
+      "weight_kg": 145.0,
+      "height_cm": 178.0,
+      "bmi": 45.76,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "rejected (BMI 45.8 > 30)",
+      "log_file": "pulse_limits_logs/male_145kg_178cm.log",
+      "initialized": false,
+      "wall_s": 0.0,
+      "error_warn_lines_all": [
+        "[ERROR] [0(s)] Patient Body Mass Index (BMI) of 45.7644  kg/m^2 is too high. Obese patients must be modeled by adding/using a condition. Maximum BMI allowed is 30 kg/m^2.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 45.7644 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[ERROR] [0(s)] Patient Body Mass Index (BMI) of 45.7644  kg/m^2 is too high. Obese patients must be modeled by adding/using a condition. Maximum BMI allowed is 30 kg/m^2.",
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 45.7644 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "female_46kg_165cm",
+      "sex": "female",
+      "age_yr": 44,
+      "weight_kg": 46.0,
+      "height_cm": 165.0,
+      "bmi": 16.9,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "warning only (BMI 16.9)",
+      "log_file": "pulse_limits_logs/female_46kg_165cm.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 108.00558524066412,
+        "PaO2_mmHg": 60.84343023502197,
+        "PaCO2_mmHg": 41.0915782884738,
+        "RR_bpm": 20.270270270270306
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 45.98645585024482,
+        "height_cm": 165.0,
+        "bmi": 16.896235078053255
+      },
+      "wall_s": 130.9,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 16.8962 kg/m^2 is underweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 16.8962 kg/m^2 is underweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "female_41kg_165cm",
+      "sex": "female",
+      "age_yr": 44,
+      "weight_kg": 41.0,
+      "height_cm": 165.0,
+      "bmi": 15.06,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "rejected (BMI 15.1)",
+      "log_file": "pulse_limits_logs/female_41kg_165cm.log",
+      "initialized": false,
+      "wall_s": 0.0,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 15.0597 kg/m^2 is underweight. No guarantees of model validity.",
+        "[ERROR] [0(s)] Patient Body Mass Index (BMI) of 15.0597 kg/m^2 is too low. Severly underweight patients must be modeled by adding/using a condition. Maximum BMI allowed is 16 kg/m^2."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 15.0597 kg/m^2 is underweight. No guarantees of model validity.",
+        "[ERROR] [0(s)] Patient Body Mass Index (BMI) of 15.0597 kg/m^2 is too low. Severly underweight patients must be modeled by adding/using a condition. Maximum BMI allowed is 16 kg/m^2."
+      ]
+    },
+    {
+      "case_id": "male_95kg_205cm",
+      "sex": "male",
+      "age_yr": 44,
+      "weight_kg": 95.0,
+      "height_cm": 205.0,
+      "bmi": 22.61,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "ok",
+      "log_file": "pulse_limits_logs/male_95kg_205cm.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 109.63414732301823,
+        "PaO2_mmHg": 58.30380159226824,
+        "PaCO2_mmHg": 42.33775360961632,
+        "RR_bpm": 17.045454545454575
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 94.95372102252507,
+        "height_cm": 205.0,
+        "bmi": 22.605591909577633
+      },
+      "wall_s": 129.9,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient height of 205 cm is outside of typical ranges - above 97th percentile(163 cm). No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient height of 205 cm is outside of typical ranges - above 97th percentile(163 cm). No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "male_82kg_ards",
+      "sex": "male",
+      "age_yr": 44,
+      "weight_kg": 82.0,
+      "height_cm": 178.0,
+      "bmi": 25.88,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": false,
+      "expectation": "ok (reference)",
+      "log_file": "pulse_limits_logs/male_82kg_ards.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 107.96687742163957,
+        "PaO2_mmHg": 59.028052940132774,
+        "PaCO2_mmHg": 41.69103586666805,
+        "RR_bpm": 17.543859649122844
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 81.9918071583856,
+        "height_cm": 178.0,
+        "bmi": 25.88057063502083
+      },
+      "wall_s": 124.7,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "male_82kg_copd",
+      "sex": "male",
+      "age_yr": 44,
+      "weight_kg": 82.0,
+      "height_cm": 178.0,
+      "bmi": 25.88,
+      "ards_severity_per_lung": 0.3,
+      "copd": true,
+      "fibrosis": false,
+      "expectation": "ok, differs from ARDS only",
+      "log_file": "pulse_limits_logs/male_82kg_copd.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 126.94916959210077,
+        "PaO2_mmHg": 55.150741168602806,
+        "PaCO2_mmHg": 41.66534134983523,
+        "RR_bpm": 17.964071856287468
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 81.9918071583856,
+        "height_cm": 178.0,
+        "bmi": 25.88057063502083
+      },
+      "wall_s": 124.8,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    },
+    {
+      "case_id": "female_68kg_fibrosis",
+      "sex": "female",
+      "age_yr": 44,
+      "weight_kg": 68.0,
+      "height_cm": 165.0,
+      "bmi": 24.98,
+      "ards_severity_per_lung": 0.3,
+      "copd": false,
+      "fibrosis": true,
+      "expectation": "ok",
+      "log_file": "pulse_limits_logs/female_68kg_fibrosis.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 127.65730706380518,
+        "PaO2_mmHg": 55.65286907101134,
+        "PaCO2_mmHg": 40.74039344460662,
+        "RR_bpm": 19.86754966887421
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 68.00081388891726,
+        "height_cm": 165.0,
+        "bmi": 24.977043158861335
+      },
+      "wall_s": 127.8,
+      "error_warn_lines_all": [],
+      "error_warn_lines_patient": []
+    },
+    {
+      "case_id": "male_82kg_copd_fibrosis",
+      "sex": "male",
+      "age_yr": 44,
+      "weight_kg": 82.0,
+      "height_cm": 178.0,
+      "bmi": 25.88,
+      "ards_severity_per_lung": 0.3,
+      "copd": true,
+      "fibrosis": true,
+      "expectation": "vitals identical to +COPD?",
+      "log_file": "pulse_limits_logs/male_82kg_copd_fibrosis.log",
+      "initialized": true,
+      "sim_time_s": 119.99999999999326,
+      "vitals_after_120s": {
+        "HR_bpm": 126.94916959210077,
+        "PaO2_mmHg": 55.150741168602806,
+        "PaCO2_mmHg": 41.66534134983523,
+        "RR_bpm": 17.964071856287468
+      },
+      "initial_patient": {
+        "age_yr": 44.0,
+        "weight_kg": 81.9918071583856,
+        "height_cm": 178.0,
+        "bmi": 25.88057063502083
+      },
+      "wall_s": 87.7,
+      "error_warn_lines_all": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ],
+      "error_warn_lines_patient": [
+        "[WARN] [0(s)] Patient Body Mass Index (BMI) of 25.8806 kg/m^2 is overweight. No guarantees of model validity."
+      ]
+    }
+  ],
+  "copd_vs_copd_plus_fibrosis": {
+    "HR_bpm": {
+      "copd": 126.94916959210077,
+      "copd_fibrosis": 126.94916959210077,
+      "abs_diff": 0.0
+    },
+    "PaO2_mmHg": {
+      "copd": 55.150741168602806,
+      "copd_fibrosis": 55.150741168602806,
+      "abs_diff": 0.0
+    },
+    "PaCO2_mmHg": {
+      "copd": 41.66534134983523,
+      "copd_fibrosis": 41.66534134983523,
+      "abs_diff": 0.0
+    },
+    "RR_bpm": {
+      "copd": 17.964071856287468,
+      "copd_fibrosis": 17.964071856287468,
+      "abs_diff": 0.0
+    },
+    "all_identical": true
+  }
+}

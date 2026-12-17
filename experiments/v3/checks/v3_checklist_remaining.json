@@ -1,0 +1,57 @@
+{
+ "v3 spontaneous": {
+  "patients": 4973,
+  "distinct_full_support_tuples": 4973,
+  "distinct_final_offsweep_pao2_4dp": 4930,
+  "patients_all_readbacks_as_recorded": 4973,
+  "readings_per_patient": 14,
+  "readback_flags_checked": [
+   "readback_sweep_ok",
+   "readback_flow_ok",
+   "readback_fio2_ok"
+  ],
+  "labels_matching_recorded_failure_times": 4973
+ },
+ "v3 ventilated, fixed pressure": {
+  "patients": 4973,
+  "distinct_full_support_tuples": 4973,
+  "distinct_final_offsweep_pao2_4dp": 4960,
+  "patients_all_readbacks_as_recorded": 4973,
+  "readings_per_patient": 14,
+  "readback_flags_checked": [
+   "readback_sweep_ok",
+   "readback_flow_ok",
+   "readback_fio2_ok",
+   "readback_circuit_ok"
+  ],
+  "labels_matching_recorded_failure_times": 4973
+ },
+ "v3 ventilated, pressure per patient": {
+  "patients": 4973,
+  "distinct_full_support_tuples": 4973,
+  "distinct_final_offsweep_pao2_4dp": 4957,
+  "patients_all_readbacks_as_recorded": 4973,
+  "readings_per_patient": 14,
+  "readback_flags_checked": [
+   "readback_sweep_ok",
+   "readback_flow_ok",
+   "readback_fio2_ok",
+   "readback_circuit_ok"
+  ],
+  "labels_matching_recorded_failure_times": 4973
+ },
+ "run C (metabolic rate from PBW)": {
+  "patients": 4971,
+  "distinct_full_support_tuples": 4971,
+  "distinct_final_offsweep_pao2_4dp": 4963,
+  "patients_all_readbacks_as_recorded": 4971,
+  "readings_per_patient": 14,
+  "readback_flags_checked": [
+   "readback_sweep_ok",
+   "readback_flow_ok",
+   "readback_fio2_ok",
+   "readback_circuit_ok"
+  ],
+  "labels_matching_recorded_failure_times": 4971
+ }
+}

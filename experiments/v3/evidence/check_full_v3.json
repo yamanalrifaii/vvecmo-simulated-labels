@@ -1,0 +1,924 @@
+{
+ "spontaneous": {
+  "integrity": {
+   "csv_sha256": "1eeb042639610319afd72fa83408b49d6ec0c8d433d679dfaa8766cef346c5d7",
+   "csv_bytes": 48046122,
+   "csv_sha256_matches_manifest": true,
+   "code_hashes_expected": true,
+   "pulse_commit_expected": true,
+   "pulse_version_column": [
+    "4.4.0"
+   ],
+   "label_rule_version": [
+    "v3.1-sustained"
+   ],
+   "overrides": {},
+   "platform": "Linux-6.8.0-146-generic-x86_64-with-glibc2.39",
+   "sessions": [
+    {
+     "started": "2026-10-25T15:11:49",
+     "rows_already_done": 0,
+     "workers": 120
+    },
+    {
+     "started": "2026-10-25T18:25:57",
+     "rows_already_done": 172,
+     "workers": 64,
+     "finished": "2026-10-26T20:30:16",
+     "wall_s": 93858.8,
+     "rows_written": 4801,
+     "errors": 27
+    }
+   ],
+   "rows": 4973,
+   "columns": 609,
+   "ids_unique": true,
+   "error_lines": 29,
+   "error_patients": [
+    "VV_0082",
+    "VV_0174",
+    "VV_0511",
+    "VV_0590",
+    "VV_0909",
+    "VV_1802",
+    "VV_1829",
+    "VV_1873",
+    "VV_1901",
+    "VV_2083",
+    "VV_2347",
+    "VV_2475",
+    "VV_2495",
+    "VV_2531",
+    "VV_3061",
+    "VV_3347",
+    "VV_3349",
+    "VV_3581",
+    "VV_3674",
+    "VV_3713",
+    "VV_3787",
+    "VV_3816",
+    "VV_4025",
+    "VV_4091",
+    "VV_4275",
+    "VV_4660",
+    "VV_4853"
+   ],
+   "error_messages": [
+    "RuntimeError('initialize_engine failed')"
+   ],
+   "rows_plus_failures_cover_all": true,
+   "rows_and_failures_disjoint": true,
+   "box_archive": {
+    "file": "data/v3/from_box/full_spont_2026-10-26/full_spont_v3.tgz",
+    "sha256": "ccb235d0c1ac70d9f7b8018c9846a75a40ee855d06aa8f509de141163ea7ee19",
+    "bytes": 491329328,
+    "timeseries_files": 4973,
+    "log_files": 5000,
+    "csv_identical_to_canonical": true
+   }
+  },
+  "pairing": {
+   "seed_rule": true,
+   "equal_to_v22": {
+    "age": true,
+    "sex": true,
+    "weight": true,
+    "height": true,
+    "bsa": true,
+    "ards_class": true,
+    "etiology": true,
+    "days_on_ecmo": true,
+    "has_copd": true,
+    "has_pulmonary_fibrosis": true,
+    "recovery_rate": true,
+    "entry_severity": true,
+    "entry_severity_left": true,
+    "entry_severity_right": true
+   },
+   "entry_severity_max_abs_diff_v22": 0.0
+  },
+  "actuation": {
+   "readback_ok": {
+    "readback_sweep_ok": 4973,
+    "readback_flow_ok": 4973,
+    "readback_fio2_ok": 4973
+   },
+   "fio2_readback_baseline": {
+    "n": 4973,
+    "min": 0.3,
+    "p25": 0.3,
+    "median": 0.3,
+    "p75": 0.3,
+    "max": 0.3
+   },
+   "circuit_readback_ok": 0,
+   "ypiece_ml": {
+    "n": 0,
+    "min": null,
+    "p25": null,
+    "median": null,
+    "p75": null,
+    "max": null
+   },
+   "connection_ml": {
+    "n": 0,
+    "min": null,
+    "p25": null,
+    "median": null,
+    "p75": null,
+    "max": null
+   },
+   "vital_cells_checked": 974708,
+   "vital_cells_nonfinite": 0
+  },
+  "labels": {
+   "rates": {
+    "label_elso_end": 0.9443,
+    "label_elso_end_med": 0.9445,
+    "label_elso_continuous": 0.9429,
+    "label_elso_sustained": 0.9441,
+    "label_elso_full_protocol": 0.9381,
+    "label_elso_full_protocol_sustained": 0.9431
+   },
+   "sustained_failures": 278,
+   "sustained_label_equals_no_sustained_failure": true,
+   "first_sustained_criterion": {
+    "PaO2 < 70": 278
+   },
+   "minutes_to_sustained_failure": {
+    "n": 278,
+    "min": 0.5,
+    "p25": 1.0,
+    "median": 1.0,
+    "p75": 5.88,
+    "max": 124.0
+   },
+   "agreement_sustained_vs_end": 0.9994,
+   "pre_challenge": {
+    "fail_readiness": 0,
+    "fail_fdo2_wean": 28,
+    "fail_sweep_wean": 0,
+    "fail_readiness_med": 0,
+    "fail_fdo2_wean_med": 5,
+    "fail_sweep_wean_med": 0
+   },
+   "engine_flags": {
+    "flag_apnoea_any": 1,
+    "flag_paco2_gt_100_any": 0
+   },
+   "engine_flags_in_sustained_weans": {
+    "flag_apnoea_any": 1,
+    "flag_paco2_gt_100_any": 0
+   },
+   "off_sweep_rr0_sample_in_sustained_weans": 0
+  },
+  "conservation": {
+   "late_from_min": [
+    10.0
+   ],
+   "all": {
+    "o2_max": 0.0389,
+    "co2_max": 0.0053
+   },
+   "sustained_weans": {
+    "o2_max": 0.0389,
+    "co2_max": 0.0053
+   },
+   "runs_above_1_mlmin": 0,
+   "runs_above_1_mlmin_all_failures": true,
+   "runs_above_1_mlmin_paco2_gt_100": 0
+  },
+  "outcome": {
+   "by_entry_severity": {
+    "[0.0, 0.1)": {
+     "n": 97,
+     "success": 1.0
+    },
+    "[0.1, 0.15)": {
+     "n": 503,
+     "success": 1.0
+    },
+    "[0.15, 0.2)": {
+     "n": 1085,
+     "success": 1.0
+    },
+    "[0.2, 0.25)": {
+     "n": 1282,
+     "success": 1.0
+    },
+    "[0.25, 0.3)": {
+     "n": 861,
+     "success": 1.0
+    },
+    "[0.3, 0.35)": {
+     "n": 709,
+     "success": 0.946
+    },
+    "[0.35, 0.4)": {
+     "n": 436,
+     "success": 0.45
+    }
+   },
+   "by_copd": {
+    "0": {
+     "n": 3545,
+     "success": 0.932
+    },
+    "1": {
+     "n": 1428,
+     "success": 0.973
+    }
+   },
+   "v22_agreement": 0.8393,
+   "v22_crosstab": {
+    "v22_0_v3_0": 257,
+    "v22_0_v3_1": 778,
+    "v22_1_v3_0": 21,
+    "v22_1_v3_1": 3917
+   }
+  },
+  "population": {
+   "age": {
+    "n": 4973,
+    "min": 18.0,
+    "p25": 30.0,
+    "median": 41.0,
+    "p75": 54.0,
+    "max": 65.0
+   },
+   "bmi": {
+    "n": 4973,
+    "min": 16.03,
+    "p25": 21.56,
+    "median": 24.46,
+    "p75": 27.01,
+    "max": 30.0
+   },
+   "male": 0.503,
+   "copd": 0.287,
+   "fibrosis": 0.181,
+   "entry_severity": {
+    "n": 4973,
+    "min": 0.0725,
+    "p25": 0.18,
+    "median": 0.233,
+    "p75": 0.2925,
+    "max": 0.3985
+   }
+  },
+  "wall_s": {
+   "n": 4973,
+   "min": 1097.4,
+   "p25": 1229.5,
+   "median": 1244.5,
+   "p75": 1262.1,
+   "max": 9870.4
+  }
+ },
+ "ventilated": {
+  "integrity": {
+   "csv_sha256": "5610b18eeb563e012460d4a8e8101e25ca17825659adce67e2aefd58ea028aeb",
+   "csv_bytes": 49057603,
+   "csv_sha256_matches_manifest": true,
+   "code_hashes_expected": true,
+   "pulse_commit_expected": true,
+   "pulse_version_column": [
+    "4.4.0"
+   ],
+   "label_rule_version": [
+    "v3.1-sustained"
+   ],
+   "overrides": {
+    "vent_ypiece_mL": 10.0,
+    "vent_connection_mL": 10.0
+   },
+   "platform": "Linux-6.8.0-146-generic-x86_64-with-glibc2.39",
+   "sessions": [
+    {
+     "started": "2026-10-26T21:13:19",
+     "rows_already_done": 0,
+     "workers": 64,
+     "finished": "2026-10-28T00:56:22",
+     "wall_s": 99782.8,
+     "rows_written": 4973,
+     "errors": 27
+    }
+   ],
+   "rows": 4973,
+   "columns": 609,
+   "ids_unique": true,
+   "error_lines": 27,
+   "error_patients": [
+    "VV_0082",
+    "VV_0174",
+    "VV_0511",
+    "VV_0590",
+    "VV_0909",
+    "VV_1802",
+    "VV_1829",
+    "VV_1873",
+    "VV_1901",
+    "VV_2083",
+    "VV_2347",
+    "VV_2475",
+    "VV_2495",
+    "VV_2531",
+    "VV_3061",
+    "VV_3347",
+    "VV_3349",
+    "VV_3581",
+    "VV_3674",
+    "VV_3713",
+    "VV_3787",
+    "VV_3816",
+    "VV_4025",
+    "VV_4091",
+    "VV_4275",
+    "VV_4660",
+    "VV_4853"
+   ],
+   "error_messages": [
+    "RuntimeError('initialize_engine failed')"
+   ],
+   "rows_plus_failures_cover_all": true,
+   "rows_and_failures_disjoint": true,
+   "box_archive": {
+    "file": "data/v3/from_box/full_vent_2026-10-28/full_vent_v3.tgz",
+    "sha256": "fe71ef59b57dfadb90c6c43e5f270df628f34be6eee954e16fb9eba7be8dc516",
+    "bytes": 511195562,
+    "timeseries_files": 4973,
+    "log_files": 5000,
+    "csv_identical_to_canonical": true
+   }
+  },
+  "pairing": {
+   "seed_rule": true,
+   "equal_to_v22": {
+    "age": true,
+    "sex": true,
+    "weight": true,
+    "height": true,
+    "bsa": true,
+    "ards_class": true,
+    "etiology": true,
+    "days_on_ecmo": true,
+    "has_copd": true,
+    "has_pulmonary_fibrosis": true,
+    "recovery_rate": true,
+    "entry_severity": true,
+    "entry_severity_left": true,
+    "entry_severity_right": true
+   },
+   "entry_severity_max_abs_diff_v22": 0.0
+  },
+  "actuation": {
+   "readback_ok": {
+    "readback_sweep_ok": 4973,
+    "readback_flow_ok": 4973,
+    "readback_fio2_ok": 4973
+   },
+   "fio2_readback_baseline": {
+    "n": 4973,
+    "min": 0.6,
+    "p25": 0.6,
+    "median": 0.6,
+    "p75": 0.6,
+    "max": 0.6
+   },
+   "circuit_readback_ok": 4973,
+   "ypiece_ml": {
+    "n": 4973,
+    "min": 10.0,
+    "p25": 10.0,
+    "median": 10.0,
+    "p75": 10.0,
+    "max": 10.0
+   },
+   "connection_ml": {
+    "n": 4973,
+    "min": 10.0,
+    "p25": 10.0,
+    "median": 10.0,
+    "p75": 10.0,
+    "max": 10.0
+   },
+   "vital_cells_checked": 974708,
+   "vital_cells_nonfinite": 0
+  },
+  "labels": {
+   "rates": {
+    "label_elso_end": 0.6817,
+    "label_elso_end_med": 0.6821,
+    "label_elso_continuous": 0.6815,
+    "label_elso_sustained": 0.6821,
+    "label_elso_full_protocol": 0.5395,
+    "label_elso_full_protocol_sustained": 0.5355
+   },
+   "sustained_failures": 1581,
+   "sustained_label_equals_no_sustained_failure": true,
+   "first_sustained_criterion": {
+    "RR > 28": 1577,
+    "pH < 7.25 + RR > 28": 4
+   },
+   "minutes_to_sustained_failure": {
+    "n": 1581,
+    "min": 0.5,
+    "p25": 11.5,
+    "median": 19.5,
+    "p75": 35.0,
+    "max": 123.5
+   },
+   "agreement_sustained_vs_end": 0.9996,
+   "pre_challenge": {
+    "fail_readiness": 157,
+    "fail_fdo2_wean": 0,
+    "fail_sweep_wean": 592,
+    "fail_readiness_med": 36,
+    "fail_fdo2_wean_med": 0,
+    "fail_sweep_wean_med": 731
+   },
+   "engine_flags": {
+    "flag_apnoea_any": 2157,
+    "flag_paco2_gt_100_any": 1544
+   },
+   "engine_flags_in_sustained_weans": {
+    "flag_apnoea_any": 659,
+    "flag_paco2_gt_100_any": 0
+   },
+   "off_sweep_rr0_sample_in_sustained_weans": 0
+  },
+  "conservation": {
+   "late_from_min": [
+    10.0
+   ],
+   "all": {
+    "o2_max": 0.3853,
+    "co2_max": 11.5412
+   },
+   "sustained_weans": {
+    "o2_max": 0.0526,
+    "co2_max": 0.0977
+   },
+   "runs_above_1_mlmin": 36,
+   "runs_above_1_mlmin_all_failures": true,
+   "runs_above_1_mlmin_paco2_gt_100": 36
+  },
+  "outcome": {
+   "by_entry_severity": {
+    "[0.0, 0.1)": {
+     "n": 97,
+     "success": 0.979
+    },
+    "[0.1, 0.15)": {
+     "n": 503,
+     "success": 0.901
+    },
+    "[0.15, 0.2)": {
+     "n": 1085,
+     "success": 0.809
+    },
+    "[0.2, 0.25)": {
+     "n": 1282,
+     "success": 0.687
+    },
+    "[0.25, 0.3)": {
+     "n": 861,
+     "success": 0.58
+    },
+    "[0.3, 0.35)": {
+     "n": 709,
+     "success": 0.511
+    },
+    "[0.35, 0.4)": {
+     "n": 436,
+     "success": 0.514
+    }
+   },
+   "by_copd": {
+    "0": {
+     "n": 3545,
+     "success": 0.748
+    },
+    "1": {
+     "n": 1428,
+     "success": 0.52
+    }
+   },
+   "v22_agreement": 0.7004,
+   "v22_crosstab": {
+    "v22_0_v3_0": 563,
+    "v22_0_v3_1": 472,
+    "v22_1_v3_0": 1018,
+    "v22_1_v3_1": 2920
+   }
+  },
+  "population": {
+   "age": {
+    "n": 4973,
+    "min": 18.0,
+    "p25": 30.0,
+    "median": 41.0,
+    "p75": 54.0,
+    "max": 65.0
+   },
+   "bmi": {
+    "n": 4973,
+    "min": 16.03,
+    "p25": 21.56,
+    "median": 24.46,
+    "p75": 27.01,
+    "max": 30.0
+   },
+   "male": 0.503,
+   "copd": 0.287,
+   "fibrosis": 0.181,
+   "entry_severity": {
+    "n": 4973,
+    "min": 0.0725,
+    "p25": 0.18,
+    "median": 0.233,
+    "p75": 0.2925,
+    "max": 0.3985
+   }
+  },
+  "wall_s": {
+   "n": 4973,
+   "min": 1089.5,
+   "p25": 1257.8,
+   "median": 1275.3,
+   "p75": 1293.5,
+   "max": 1855.1
+  }
+ },
+ "ventilated_pct": {
+  "integrity": {
+   "csv_sha256": "426e0e9c6f06e7c25d654ae4514d698d05a41ca8b2a6e8721368f6e2b268f5f4",
+   "csv_bytes": 49503711,
+   "csv_sha256_matches_manifest": true,
+   "code_hashes_expected": true,
+   "pulse_commit_expected": true,
+   "pulse_version_column": [
+    "4.4.0"
+   ],
+   "label_rule_version": [
+    "v3.1-sustained"
+   ],
+   "overrides": {
+    "vent_ypiece_mL": 10.0,
+    "vent_connection_mL": 10.0,
+    "vent_pc_vt_ml_per_kg_pbw": 6.0
+   },
+   "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+   "sessions": [
+    {
+     "started": "2026-11-01T23:02:54",
+     "rows_already_done": 0,
+     "workers": 60,
+     "finished": "2026-11-03T13:19:35",
+     "wall_s": 137801.1,
+     "rows_written": 4973,
+     "errors": 27
+    }
+   ],
+   "rows": 4973,
+   "columns": 615,
+   "ids_unique": true,
+   "error_lines": 27,
+   "error_patients": [
+    "VV_0082",
+    "VV_0174",
+    "VV_0511",
+    "VV_0590",
+    "VV_0909",
+    "VV_1802",
+    "VV_1829",
+    "VV_1873",
+    "VV_1901",
+    "VV_2083",
+    "VV_2347",
+    "VV_2475",
+    "VV_2495",
+    "VV_2531",
+    "VV_3061",
+    "VV_3347",
+    "VV_3349",
+    "VV_3581",
+    "VV_3674",
+    "VV_3713",
+    "VV_3787",
+    "VV_3816",
+    "VV_4025",
+    "VV_4091",
+    "VV_4275",
+    "VV_4660",
+    "VV_4853"
+   ],
+   "error_messages": [
+    "RuntimeError('initialize_engine failed')"
+   ],
+   "rows_plus_failures_cover_all": true,
+   "rows_and_failures_disjoint": true,
+   "box_archive": {
+    "file": "data/v3/from_box/full_ventpct_2026-11-03/full_ventpct_v3.tgz",
+    "sha256": "6cf9019b7faac879c91983d5bd1033ebefaf5f36f0954902473027eedf13d03a",
+    "bytes": 513592200,
+    "timeseries_files": 4973,
+    "log_files": 5000,
+    "csv_identical_to_canonical": true
+   }
+  },
+  "pairing": {
+   "seed_rule": true,
+   "equal_to_v22": {
+    "age": true,
+    "sex": true,
+    "weight": true,
+    "height": true,
+    "bsa": true,
+    "ards_class": true,
+    "etiology": true,
+    "days_on_ecmo": true,
+    "has_copd": true,
+    "has_pulmonary_fibrosis": true,
+    "recovery_rate": true,
+    "entry_severity": true,
+    "entry_severity_left": true,
+    "entry_severity_right": true
+   },
+   "entry_severity_max_abs_diff_v22": 0.0
+  },
+  "actuation": {
+   "readback_ok": {
+    "readback_sweep_ok": 4973,
+    "readback_flow_ok": 4973,
+    "readback_fio2_ok": 4973
+   },
+   "fio2_readback_baseline": {
+    "n": 4973,
+    "min": 0.6,
+    "p25": 0.6,
+    "median": 0.6,
+    "p75": 0.6,
+    "max": 0.6
+   },
+   "circuit_readback_ok": 4973,
+   "ypiece_ml": {
+    "n": 4973,
+    "min": 10.0,
+    "p25": 10.0,
+    "median": 10.0,
+    "p75": 10.0,
+    "max": 10.0
+   },
+   "connection_ml": {
+    "n": 4973,
+    "min": 10.0,
+    "p25": 10.0,
+    "median": 10.0,
+    "p75": 10.0,
+    "max": 10.0
+   },
+   "vital_cells_checked": 974708,
+   "vital_cells_nonfinite": 0
+  },
+  "labels": {
+   "rates": {
+    "label_elso_end": 0.7434,
+    "label_elso_end_med": 0.7438,
+    "label_elso_continuous": 0.7434,
+    "label_elso_sustained": 0.7438,
+    "label_elso_full_protocol": 0.6091,
+    "label_elso_full_protocol_sustained": 0.6055
+   },
+   "sustained_failures": 1274,
+   "sustained_label_equals_no_sustained_failure": true,
+   "first_sustained_criterion": {
+    "RR > 28": 1274
+   },
+   "minutes_to_sustained_failure": {
+    "n": 1274,
+    "min": 7.0,
+    "p25": 20.0,
+    "median": 29.5,
+    "p75": 48.0,
+    "max": 124.0
+   },
+   "agreement_sustained_vs_end": 0.9996,
+   "pre_challenge": {
+    "fail_readiness": 143,
+    "fail_fdo2_wean": 0,
+    "fail_sweep_wean": 567,
+    "fail_readiness_med": 3,
+    "fail_fdo2_wean_med": 0,
+    "fail_sweep_wean_med": 687
+   },
+   "engine_flags": {
+    "flag_apnoea_any": 1525,
+    "flag_paco2_gt_100_any": 1223
+   },
+   "engine_flags_in_sustained_weans": {
+    "flag_apnoea_any": 294,
+    "flag_paco2_gt_100_any": 0
+   },
+   "off_sweep_rr0_sample_in_sustained_weans": 0
+  },
+  "conservation": {
+   "late_from_min": [
+    10.0
+   ],
+   "all": {
+    "o2_max": 0.5019,
+    "co2_max": 36.3207
+   },
+   "sustained_weans": {
+    "o2_max": 0.0317,
+    "co2_max": 0.1145
+   },
+   "runs_above_1_mlmin": 29,
+   "runs_above_1_mlmin_all_failures": true,
+   "runs_above_1_mlmin_paco2_gt_100": 29
+  },
+  "outcome": {
+   "by_entry_severity": {
+    "[0.0, 0.1)": {
+     "n": 97,
+     "success": 0.969
+    },
+    "[0.1, 0.15)": {
+     "n": 503,
+     "success": 0.897
+    },
+    "[0.15, 0.2)": {
+     "n": 1085,
+     "success": 0.816
+    },
+    "[0.2, 0.25)": {
+     "n": 1282,
+     "success": 0.707
+    },
+    "[0.25, 0.3)": {
+     "n": 861,
+     "success": 0.677
+    },
+    "[0.3, 0.35)": {
+     "n": 709,
+     "success": 0.659
+    },
+    "[0.35, 0.4)": {
+     "n": 436,
+     "success": 0.716
+    }
+   },
+   "by_copd": {
+    "0": {
+     "n": 3545,
+     "success": 0.765
+    },
+    "1": {
+     "n": 1428,
+     "success": 0.692
+    }
+   },
+   "v22_agreement": 0.6986,
+   "v22_crosstab": {
+    "v22_0_v3_0": 405,
+    "v22_0_v3_1": 630,
+    "v22_1_v3_0": 869,
+    "v22_1_v3_1": 3069
+   }
+  },
+  "population": {
+   "age": {
+    "n": 4973,
+    "min": 18.0,
+    "p25": 30.0,
+    "median": 41.0,
+    "p75": 54.0,
+    "max": 65.0
+   },
+   "bmi": {
+    "n": 4973,
+    "min": 16.03,
+    "p25": 21.56,
+    "median": 24.46,
+    "p75": 27.01,
+    "max": 30.0
+   },
+   "male": 0.503,
+   "copd": 0.287,
+   "fibrosis": 0.181,
+   "entry_severity": {
+    "n": 4973,
+    "min": 0.0725,
+    "p25": 0.18,
+    "median": 0.233,
+    "p75": 0.2925,
+    "max": 0.3985
+   }
+  },
+  "wall_s": {
+   "n": 4973,
+   "min": 1205.2,
+   "p25": 1406.0,
+   "median": 1471.8,
+   "p75": 1617.4,
+   "max": 7513.6
+  }
+ },
+ "across_arms": {
+  "same_patients": true,
+  "same_initialisation_failures": true,
+  "profiles_identical": {
+   "age": true,
+   "sex": true,
+   "weight": true,
+   "height": true,
+   "bsa": true,
+   "ards_class": true,
+   "etiology": true,
+   "days_on_ecmo": true,
+   "has_copd": true,
+   "has_pulmonary_fibrosis": true,
+   "recovery_rate": true,
+   "entry_severity": true,
+   "entry_severity_left": true,
+   "entry_severity_right": true,
+   "patient_seed": true
+  },
+  "crosstab_sustained": {
+   "both_wean": 3248,
+   "spont_only": 1447,
+   "vent_only": 144,
+   "neither": 134
+  },
+  "initialisation_failures": {
+   "n": 27,
+   "patients": [
+    "VV_0082",
+    "VV_0174",
+    "VV_0511",
+    "VV_0590",
+    "VV_0909",
+    "VV_1802",
+    "VV_1829",
+    "VV_1873",
+    "VV_1901",
+    "VV_2083",
+    "VV_2347",
+    "VV_2475",
+    "VV_2495",
+    "VV_2531",
+    "VV_3061",
+    "VV_3347",
+    "VV_3349",
+    "VV_3581",
+    "VV_3674",
+    "VV_3713",
+    "VV_3787",
+    "VV_3816",
+    "VV_4025",
+    "VV_4091",
+    "VV_4275",
+    "VV_4660",
+    "VV_4853"
+   ],
+   "entry_severity": {
+    "n": 27,
+    "min": 0.1025,
+    "p25": 0.153,
+    "median": 0.17,
+    "p75": 0.224,
+    "max": 0.373
+   },
+   "v22_success": 0.889
+  },
+  "ventilated_pct": {
+   "same_patients": true,
+   "same_initialisation_failures": true,
+   "profiles_identical_to_spontaneous": {
+    "age": true,
+    "sex": true,
+    "weight": true,
+    "height": true,
+    "bsa": true,
+    "ards_class": true,
+    "etiology": true,
+    "days_on_ecmo": true,
+    "has_copd": true,
+    "has_pulmonary_fibrosis": true,
+    "recovery_rate": true,
+    "entry_severity": true,
+    "entry_severity_left": true,
+    "entry_severity_right": true,
+    "patient_seed": true
+   },
+   "crosstab_vs_fixed_pressure": {
+    "both_wean": 2795,
+    "fixed_only": 597,
+    "per_patient_only": 904,
+    "neither": 677
+   },
+   "agreement_with_spontaneous": 0.739
+  }
+ }
+}

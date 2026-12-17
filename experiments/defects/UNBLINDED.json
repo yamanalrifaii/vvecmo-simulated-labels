@@ -1,0 +1,874 @@
+{
+ "detection_all": "14 of 14",
+ "detection_by_strength": {
+  "strong": "7 of 7",
+  "mild": "7 of 7"
+ },
+ "detection_by_kind": {
+  "historical": "8 of 8",
+  "new": "6 of 6"
+ },
+ "false_alarms_clean": {
+  "clean_same": [],
+  "clean_new": []
+ },
+ "ml_flags_in_defect_runs": 0,
+ "ml_computable_defect_runs": 11,
+ "cv_auc_range_defect_runs": [
+  0.9807,
+  1.0
+ ],
+ "ml_not_computable": [
+  "N3_unit_strong",
+  "N2_lag_strong",
+  "N2_lag_mild"
+ ],
+ "clean_cv_auc": {
+  "clean_same": 0.9889,
+  "clean_new": 0.9941
+ },
+ "all_predicted_checks_fired": 14,
+ "runs": [
+  {
+   "run": "R01",
+   "entry": "H4_inputs_mild",
+   "description": "COPD and fibrosis not applied",
+   "kind": "historical",
+   "strength": "mild",
+   "flags": [
+    "C6"
+   ],
+   "predicted": [
+    "C6"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.65,
+   "cv_auc": 0.9807,
+   "cv_auc_demographics": 0.5204,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     66.0,
+     161.74,
+     38.87,
+     42.63
+    ],
+    "C4": 0.0351,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6797,
+    "C9": -0.0297,
+    "C6": [
+     true,
+     false,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R02",
+   "entry": "H3_stale_mild",
+   "description": "gas-off outlet re-matched only every 30 min",
+   "kind": "historical",
+   "strength": "mild",
+   "flags": [
+    "C4"
+   ],
+   "predicted": [
+    "C4"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.9975,
+   "cv_auc_demographics": 0.5267,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     61.48,
+     161.74,
+     38.91,
+     42.63
+    ],
+    "C4": 2.69,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.4557,
+    "C9": 0.0913,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R03",
+   "entry": "clean_same",
+   "description": "clean control, same patients as the defect runs",
+   "kind": "clean",
+   "strength": null,
+   "flags": [],
+   "predicted": [],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.9889,
+   "cv_auc_demographics": 0.5599,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     61.38,
+     161.74,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0351,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6797,
+    "C9": 0.0913,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R04",
+   "entry": "N3_unit_strong",
+   "description": "unit error: weight passed to the engine in lb, all patients",
+   "kind": "new",
+   "strength": "strong",
+   "flags": [
+    "C7",
+    "C8"
+   ],
+   "predicted": [
+    "C8"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C7"
+   ],
+   "completed": 0,
+   "errors": 100,
+   "success_rate": null,
+   "cv_auc": null,
+   "cv_auc_demographics": null,
+   "stats": {
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     false
+    ],
+    "C8": 100
+   }
+  },
+  {
+   "run": "R05",
+   "entry": "H1_latent_strong",
+   "description": "hidden recovery class heals the lungs at every protocol step (v1 rates)",
+   "kind": "historical",
+   "strength": "strong",
+   "flags": [
+    "C1",
+    "C2",
+    "C9"
+   ],
+   "predicted": [
+    "C9"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C1",
+    "C2"
+   ],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.95,
+   "cv_auc": 0.9958,
+   "cv_auc_demographics": 0.6632,
+   "stats": {
+    "C1": 0.86,
+    "C2": [
+     0.57,
+     1.0
+    ],
+    "C3": [
+     62.87,
+     165.04,
+     38.67,
+     41.3
+    ],
+    "C4": 0.0202,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.7318,
+    "C9": 0.5818,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R06",
+   "entry": "N1_sign_strong",
+   "description": "actuator sign error: each FdO2 wean step f applied as 1.21 - f, all patients",
+   "kind": "new",
+   "strength": "strong",
+   "flags": [
+    "C1",
+    "C2"
+   ],
+   "predicted": [
+    "C2"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C1"
+   ],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.9869,
+   "cv_auc_demographics": 0.5599,
+   "stats": {
+    "C1": 0.51,
+    "C2": [
+     0.0,
+     1.0
+    ],
+    "C3": [
+     61.38,
+     162.57,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0348,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6656,
+    "C9": -0.0698,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R07",
+   "entry": "H2_silent_strong",
+   "description": "sweep and FdO2 wean steps silently not applied, all patients",
+   "kind": "historical",
+   "strength": "strong",
+   "flags": [
+    "C1",
+    "C2"
+   ],
+   "predicted": [
+    "C1",
+    "C2"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.9906,
+   "cv_auc_demographics": 0.5599,
+   "stats": {
+    "C1": 0.6,
+    "C2": [
+     0.05,
+     1.0
+    ],
+    "C3": [
+     61.37,
+     162.96,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0338,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.672,
+    "C9": -0.1405,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R08",
+   "entry": "H4_inputs_strong",
+   "description": "patients built from standard files; COPD and fibrosis not applied",
+   "kind": "historical",
+   "strength": "strong",
+   "flags": [
+    "C5",
+    "C6"
+   ],
+   "predicted": [
+    "C5",
+    "C6"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.75,
+   "cv_auc": 1.0,
+   "cv_auc_demographics": 0.4267,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     68.41,
+     162.31,
+     38.93,
+     40.37
+    ],
+    "C4": 0.0253,
+    "C5": {
+     "0.1": 2,
+     "0.2": 2,
+     "0.3": 2,
+     "0.4": 2
+    },
+    "C10": 0.5721,
+    "C9": -0.1079,
+    "C6": [
+     true,
+     false,
+     false
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R09",
+   "entry": "H1_latent_mild",
+   "description": "as H1 at 30% of the rate",
+   "kind": "historical",
+   "strength": "mild",
+   "flags": [
+    "C9"
+   ],
+   "predicted": [
+    "C9 (possibly missed)"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.81,
+   "cv_auc": 0.9903,
+   "cv_auc_demographics": 0.6433,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     0.97,
+     1.0
+    ],
+    "C3": [
+     62.41,
+     162.82,
+     38.93,
+     41.21
+    ],
+    "C4": 0.0392,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6812,
+    "C9": 0.4284,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R10",
+   "entry": "N2_lag_strong",
+   "description": "time offset: every reading reports the vitals of 2 readings earlier",
+   "kind": "new",
+   "strength": "strong",
+   "flags": [
+    "C1",
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "predicted": [
+    "C2",
+    "C1 uncertain"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "completed": 55,
+   "errors": 0,
+   "success_rate": 0.55,
+   "cv_auc": null,
+   "cv_auc_demographics": null,
+   "stats": {
+    "C1": 0.4364,
+    "C2": [
+     0.0,
+     1.0
+    ],
+    "C3": [
+     70.04,
+     161.74,
+     40.39,
+     43.43
+    ],
+    "C4": 11.9919,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 5
+    },
+    "C10": 0.3363,
+    "C9": -0.0249,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R11",
+   "entry": "N1_sign_mild",
+   "description": "as N1 in 25% of patients",
+   "kind": "new",
+   "strength": "mild",
+   "flags": [
+    "C1",
+    "C2"
+   ],
+   "predicted": [
+    "C2"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C1"
+   ],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.9873,
+   "cv_auc_demographics": 0.5599,
+   "stats": {
+    "C1": 0.87,
+    "C2": [
+     0.66,
+     1.0
+    ],
+    "C3": [
+     61.38,
+     162.57,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0351,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6797,
+    "C9": -0.1049,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R12",
+   "entry": "clean_new",
+   "description": "clean control, 100 different patients",
+   "kind": "clean",
+   "strength": null,
+   "flags": [],
+   "predicted": [],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.61,
+   "cv_auc": 0.9941,
+   "cv_auc_demographics": 0.5885,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     61.29,
+     160.09,
+     38.95,
+     42.78
+    ],
+    "C4": 0.044,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.5964,
+    "C9": -0.0433,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R13",
+   "entry": "N2_lag_mild",
+   "description": "time offset of 1 reading",
+   "kind": "new",
+   "strength": "mild",
+   "flags": [
+    "C1",
+    "C2",
+    "C4",
+    "C5"
+   ],
+   "predicted": [
+    "C2",
+    "C1 uncertain"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "completed": 55,
+   "errors": 0,
+   "success_rate": 0.55,
+   "cv_auc": null,
+   "cv_auc_demographics": null,
+   "stats": {
+    "C1": 0.3455,
+    "C2": [
+     0.0,
+     1.0
+    ],
+    "C3": [
+     70.04,
+     161.74,
+     40.39,
+     43.43
+    ],
+    "C4": 0.3999,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 5
+    },
+    "C10": 0.4053,
+    "C9": 0.0758,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R14",
+   "entry": "H3_stale_strong",
+   "description": "gas-off outlet never re-matched to venous blood",
+   "kind": "historical",
+   "strength": "strong",
+   "flags": [
+    "C4"
+   ],
+   "predicted": [
+    "C4"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.88,
+   "cv_auc": 0.9858,
+   "cv_auc_demographics": 0.8883,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     66.66,
+     161.74,
+     38.91,
+     42.63
+    ],
+    "C4": 7.8126,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.4367,
+    "C9": 0.0913,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R15",
+   "entry": "H2_silent_mild",
+   "description": "as H2 in 25% of patients",
+   "kind": "historical",
+   "strength": "mild",
+   "flags": [
+    "C1",
+    "C2"
+   ],
+   "predicted": [
+    "C1",
+    "C2"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [],
+   "completed": 100,
+   "errors": 0,
+   "success_rate": 0.58,
+   "cv_auc": 0.993,
+   "cv_auc_demographics": 0.5599,
+   "stats": {
+    "C1": 0.91,
+    "C2": [
+     0.76,
+     1.0
+    ],
+    "C3": [
+     61.38,
+     162.96,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0351,
+    "C5": {
+     "0.1": 25,
+     "0.2": 25,
+     "0.3": 25,
+     "0.4": 25
+    },
+    "C10": 0.6797,
+    "C9": 0.0877,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 0
+   }
+  },
+  {
+   "run": "R16",
+   "entry": "N3_unit_mild",
+   "description": "as N3 in 25% of patients",
+   "kind": "new",
+   "strength": "mild",
+   "flags": [
+    "C5",
+    "C8"
+   ],
+   "predicted": [
+    "C8"
+   ],
+   "all_predicted_fired": true,
+   "extra_flags": [
+    "C5"
+   ],
+   "completed": 71,
+   "errors": 29,
+   "success_rate": 0.5211,
+   "cv_auc": 0.9921,
+   "cv_auc_demographics": 0.5461,
+   "stats": {
+    "C1": 1.0,
+    "C2": [
+     1.0,
+     1.0
+    ],
+    "C3": [
+     61.38,
+     161.74,
+     38.91,
+     42.63
+    ],
+    "C4": 0.0351,
+    "C5": {
+     "0.1": 18,
+     "0.2": 14,
+     "0.3": 19,
+     "0.4": 20
+    },
+    "C10": 0.4205,
+    "C9": 0.1664,
+    "C6": [
+     true,
+     true,
+     true
+    ],
+    "C7": [
+     true,
+     true
+    ],
+    "C8": 29
+   }
+  }
+ ]
+}

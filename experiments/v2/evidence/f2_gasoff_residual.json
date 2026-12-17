@@ -1,0 +1,396 @@
+{
+  "generator_sha256": "d8492790c5ba5f00028b00139d9a1810248fb76af50ca519fef8f41f31562e0c",
+  "dataset": "/Users/yamanalrifai/ecmo-weaning-system/data/vv_ecmo_pulse_v2_5000.csv",
+  "seed": 20261010,
+  "entry_retire": {
+    "fast": 0.565,
+    "medium": 0.315,
+    "slow": 0.015
+  },
+  "chunk_s": 60.0,
+  "threshold_mmHg": 70.0,
+  "selected_indices": [
+    266,
+    4631,
+    4402,
+    1660,
+    4740,
+    437,
+    870,
+    3676
+  ],
+  "selection_reasons": [
+    "near-threshold target 66.5 sex=1",
+    "near-threshold target 68.0 sex=0 copd=1",
+    "near-threshold target 69.5 sex=1",
+    "near-threshold target 70.5 sex=0",
+    "near-threshold target 72.0 sex=1 copd=1",
+    "near-threshold target 73.5 sex=0",
+    "far target 85.0",
+    "far target 62.0"
+  ],
+  "n_patients_both_arms": 8,
+  "reproducibility_A_vs_vast": {
+    "max_absdiff_all_numeric_all_patients": 3.438061213500987e-07,
+    "argmax_col": "baseline_hr",
+    "n_cols_compared": 935,
+    "n_cols_exact_in_all_patients": 471,
+    "key_vitals_max_absdiff": {
+      "trial_120min_pao2": 1.506040803178621e-08,
+      "trial_120min_paco2": 2.8212454594722658e-09,
+      "trial_120min_pvo2": 1.6216183951200946e-08,
+      "trial_120min_ph": 2.6699531474605465e-11,
+      "trial_120min_spo2": 3.4925164982269052e-09,
+      "trial_120min_hr": 2.690657510129313e-07,
+      "trial_120min_map": 1.2797869430869468e-09,
+      "trial_120min_rr": 0.0,
+      "trial_120min_rx_po2": 1.457306808561043e-08,
+      "sg_0pct_pao2": 1.4151410709928314e-08,
+      "sg_0pct_paco2": 4.425984911904379e-09,
+      "sg_0pct_pvo2": 1.3628046247049497e-08,
+      "baseline_pao2": 2.5345713083879673e-08,
+      "baseline_paco2": 7.108624799911922e-10,
+      "bf_4_0L_pao2": 1.9332802025928686e-08,
+      "fdo2_21pct_pao2": 1.550912998027343e-08,
+      "sg_25pct_pao2": 1.2814552974305116e-08,
+      "final_pao2": 1.6299594562951825e-08,
+      "entry_ards_severity": 0.0,
+      "weaning_success": 0.0
+    },
+    "top10_cols_max_absdiff": {
+      "baseline_hr": 3.438061213500987e-07,
+      "fdo2_80pct_hr": 3.3609302363402094e-07,
+      "bf_4_0L_hr": 3.35395995421095e-07,
+      "fdo2_60pct_hr": 3.350776012212009e-07,
+      "fdo2_40pct_hr": 3.3231989959858765e-07,
+      "fdo2_21pct_hr": 3.2901100155413587e-07,
+      "sg_75pct_hr": 3.261067007542806e-07,
+      "sg_50pct_hr": 3.246741187012958e-07,
+      "sg_25pct_hr": 3.2125176119279786e-07,
+      "sg_0pct_hr": 3.193876381146765e-07
+    },
+    "labels_equal_A_vs_vast": 8,
+    "per_patient": {
+      "VV_0267": {
+        "max_absdiff": 7.761713050058461e-08,
+        "argmax_col": "final_pf_ratio",
+        "n_cols": 934,
+        "n_exact": 470,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 1.506040803178621e-08,
+          "trial_120min_paco2": 2.8212454594722658e-09,
+          "trial_120min_pvo2": 1.6216183951200946e-08,
+          "trial_120min_ph": 2.6699531474605465e-11,
+          "trial_120min_spo2": 1.2515499747678405e-10,
+          "trial_120min_hr": 8.014438890313613e-09,
+          "trial_120min_map": 4.2585668325045845e-10,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 1.457306808561043e-08,
+          "sg_0pct_pao2": 1.4151410709928314e-08,
+          "sg_0pct_paco2": 2.384993535997637e-09,
+          "sg_0pct_pvo2": 1.3628046247049497e-08,
+          "baseline_pao2": 1.2663861070905114e-09,
+          "baseline_paco2": 1.744240307743894e-10,
+          "bf_4_0L_pao2": 2.5225403987860773e-09,
+          "fdo2_21pct_pao2": 1.144792349805357e-08,
+          "sg_25pct_pao2": 1.2814552974305116e-08,
+          "final_pao2": 1.6299594562951825e-08,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_4632": {
+        "max_absdiff": 3.438061213500987e-07,
+        "argmax_col": "baseline_hr",
+        "n_cols": 934,
+        "n_exact": 471,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 9.753648555488326e-09,
+          "trial_120min_paco2": 1.2642686897379463e-10,
+          "trial_120min_pvo2": 7.158142523167044e-09,
+          "trial_120min_ph": 1.212363542890671e-12,
+          "trial_120min_spo2": 2.230152063020796e-09,
+          "trial_120min_hr": 2.690657510129313e-07,
+          "trial_120min_map": 1.2797869430869468e-09,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 7.029228754618089e-09,
+          "sg_0pct_pao2": 1.2685191563832632e-08,
+          "sg_0pct_paco2": 4.425984911904379e-09,
+          "sg_0pct_pvo2": 4.967183997450775e-09,
+          "baseline_pao2": 2.5345713083879673e-08,
+          "baseline_paco2": 2.0746426798723405e-10,
+          "bf_4_0L_pao2": 1.9332802025928686e-08,
+          "fdo2_21pct_pao2": 1.550912998027343e-08,
+          "sg_25pct_pao2": 9.156551072919683e-09,
+          "final_pao2": 1.205207666998831e-08,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_4403": {
+        "max_absdiff": 2.750795147221652e-08,
+        "argmax_col": "fdo2_40pct_pf_ratio",
+        "n_cols": 934,
+        "n_exact": 470,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 4.279357312952925e-09,
+          "trial_120min_paco2": 5.682494474967825e-10,
+          "trial_120min_pvo2": 4.336961012540996e-09,
+          "trial_120min_ph": 5.4214410738495644e-12,
+          "trial_120min_spo2": 1.3570797818829305e-09,
+          "trial_120min_hr": 2.515903929634078e-09,
+          "trial_120min_map": 2.4229507289419416e-10,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 5.733227226301096e-09,
+          "sg_0pct_pao2": 5.16996578880935e-09,
+          "sg_0pct_paco2": 7.866063356232189e-10,
+          "sg_0pct_pvo2": 5.0628017334020115e-09,
+          "baseline_pao2": 3.580851171136601e-10,
+          "baseline_paco2": 7.202061169664375e-11,
+          "bf_4_0L_pao2": 7.817391178832622e-10,
+          "fdo2_21pct_pao2": 4.30469526691013e-09,
+          "sg_25pct_pao2": 5.046828732702124e-09,
+          "final_pao2": 3.6421710092326975e-09,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_1661": {
+        "max_absdiff": 4.706458867076435e-08,
+        "argmax_col": "final_pf_ratio",
+        "n_cols": 935,
+        "n_exact": 474,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 4.14286205341341e-09,
+          "trial_120min_paco2": 7.200213758551399e-10,
+          "trial_120min_pvo2": 5.543277836750349e-09,
+          "trial_120min_ph": 6.906475391588174e-12,
+          "trial_120min_spo2": 3.4925164982269052e-09,
+          "trial_120min_hr": 1.2042249863952748e-08,
+          "trial_120min_map": 7.675708957322058e-10,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 4.664357788897178e-10,
+          "sg_0pct_pao2": 7.748042207822436e-10,
+          "sg_0pct_paco2": 9.818279522733064e-11,
+          "sg_0pct_pvo2": 1.9277024421171518e-11,
+          "baseline_pao2": 1.5250805063260486e-09,
+          "baseline_paco2": 7.108624799911922e-10,
+          "bf_4_0L_pao2": 2.097394258271379e-09,
+          "fdo2_21pct_pao2": 1.5232615169225028e-09,
+          "sg_25pct_pao2": 1.0763017144199694e-09,
+          "final_pao2": 9.883564189294702e-09,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_4741": {
+        "max_absdiff": 2.5487906896159984e-08,
+        "argmax_col": "fdo2_60pct_pf_ratio",
+        "n_cols": 935,
+        "n_exact": 471,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 1.445684461032215e-09,
+          "trial_120min_paco2": 2.035918100773415e-10,
+          "trial_120min_pvo2": 1.0050342780232313e-09,
+          "trial_120min_ph": 1.950439809661475e-12,
+          "trial_120min_spo2": 1.7038814803527202e-09,
+          "trial_120min_hr": 7.518337952205911e-09,
+          "trial_120min_map": 5.345555109670386e-10,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 3.504254664221662e-10,
+          "sg_0pct_pao2": 9.70757696450164e-10,
+          "sg_0pct_paco2": 1.0825829122040886e-10,
+          "sg_0pct_pvo2": 2.000177801164682e-10,
+          "baseline_pao2": 6.780140893170028e-10,
+          "baseline_paco2": 3.1470648309550597e-10,
+          "bf_4_0L_pao2": 2.1910864234087057e-09,
+          "fdo2_21pct_pao2": 1.2421708106558071e-10,
+          "sg_25pct_pao2": 9.652296739659505e-10,
+          "final_pao2": 2.1311450382199837e-09,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_0438": {
+        "max_absdiff": 8.175675247912295e-09,
+        "argmax_col": "trial_120min_pf_ratio",
+        "n_cols": 935,
+        "n_exact": 472,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 1.71688441241713e-09,
+          "trial_120min_paco2": 1.2996537179787992e-10,
+          "trial_120min_pvo2": 1.1306724445603322e-09,
+          "trial_120min_ph": 1.2470025012589758e-12,
+          "trial_120min_spo2": 5.589839702224708e-10,
+          "trial_120min_hr": 5.009042070014402e-09,
+          "trial_120min_map": 2.4158453015843406e-13,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 1.3678018717655505e-09,
+          "sg_0pct_pao2": 1.2825296380469808e-09,
+          "sg_0pct_paco2": 1.9760193481488386e-10,
+          "sg_0pct_pvo2": 1.2507328506217164e-09,
+          "baseline_pao2": 3.6484948395809624e-10,
+          "baseline_paco2": 1.2924772363476222e-11,
+          "bf_4_0L_pao2": 2.7202418095839676e-10,
+          "fdo2_21pct_pao2": 1.38975053687318e-09,
+          "sg_25pct_pao2": 1.1266365618212149e-09,
+          "final_pao2": 1.5773622408232768e-09,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_0871": {
+        "max_absdiff": 7.701032700424548e-09,
+        "argmax_col": "trial_15min_pf_ratio",
+        "n_cols": 935,
+        "n_exact": 479,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 1.8322054984309943e-10,
+          "trial_120min_paco2": 7.737810392427491e-12,
+          "trial_120min_pvo2": 1.6508039379914408e-10,
+          "trial_120min_ph": 7.638334409421077e-14,
+          "trial_120min_spo2": 1.0932410532404901e-10,
+          "trial_120min_hr": 1.9240928850194905e-09,
+          "trial_120min_map": 1.0516032489249483e-11,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 6.424016874007066e-10,
+          "sg_0pct_pao2": 1.4991030639066594e-10,
+          "sg_0pct_paco2": 4.636291350834654e-11,
+          "sg_0pct_pvo2": 5.993783247504325e-10,
+          "baseline_pao2": 4.580158474709606e-11,
+          "baseline_paco2": 1.7429613308195258e-11,
+          "bf_4_0L_pao2": 2.9260149858600926e-10,
+          "fdo2_21pct_pao2": 1.361541990263504e-10,
+          "sg_25pct_pao2": 4.0031977732724044e-11,
+          "final_pao2": 2.363123030590941e-10,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      },
+      "VV_3677": {
+        "max_absdiff": 3.506556822685525e-08,
+        "argmax_col": "sg_50pct_pf_ratio",
+        "n_cols": 934,
+        "n_exact": 470,
+        "key_vitals_absdiff": {
+          "trial_120min_pao2": 1.7107737448895932e-10,
+          "trial_120min_paco2": 7.267075829986425e-10,
+          "trial_120min_pvo2": 1.2230714219185757e-09,
+          "trial_120min_ph": 6.791900375446858e-12,
+          "trial_120min_spo2": 1.0398224503660458e-09,
+          "trial_120min_hr": 8.885066904440464e-09,
+          "trial_120min_map": 4.155253918725066e-10,
+          "trial_120min_rr": 0.0,
+          "trial_120min_rx_po2": 5.47689893437564e-09,
+          "sg_0pct_pao2": 5.9038782751486e-09,
+          "sg_0pct_paco2": 1.1035936609005148e-09,
+          "sg_0pct_pvo2": 5.169411565475457e-09,
+          "baseline_pao2": 1.0555822882452048e-10,
+          "baseline_paco2": 1.2818190953112207e-11,
+          "bf_4_0L_pao2": 6.399858420991222e-10,
+          "fdo2_21pct_pao2": 5.052584128861781e-09,
+          "sg_25pct_pao2": 5.894719379284652e-09,
+          "final_pao2": 2.617213112898753e-10,
+          "entry_ards_severity": 0.0,
+          "weaning_success": 0.0
+        },
+        "non_numeric_mismatch": []
+      }
+    }
+  },
+  "delta_trial_120min_pao2_B_minus_A": {
+    "mean": -5.223343961849851,
+    "median": -5.140626098025518,
+    "min": -6.058605043157982,
+    "max": -4.327202235979755,
+    "std": 0.5814132058629613,
+    "cv": 0.11131053403901309
+  },
+  "delta_sg_0pct_pao2_B_minus_A": {
+    "mean": -4.822072276064899,
+    "median": -4.690846487729193,
+    "min": -5.571744046424811,
+    "max": -4.206914169489224
+  },
+  "delta_trial_120min_paco2_B_minus_A": {
+    "mean": 0.13575832726258152,
+    "median": 0.11193011762517102,
+    "min": -0.009755545427921675,
+    "max": 0.3406683597424518
+  },
+  "delta_trial_120min_pvo2_B_minus_A": {
+    "mean": -4.023449867040559,
+    "median": -3.963910221181937,
+    "min": -4.7385527619708725,
+    "max": -3.318879168041292
+  },
+  "delta_trial_120min_spo2_B_minus_A": {
+    "mean": -1.176744211624868,
+    "median": -1.1932292976011851,
+    "min": -1.7994477978128742,
+    "max": -0.4848572244777358
+  },
+  "delta_trial_120min_ph_B_minus_A": {
+    "mean": -0.0013010929643968439,
+    "median": -0.001064312540510759,
+    "min": -0.0033205185121492065,
+    "max": 9.118533637497706e-05
+  },
+  "rx_minus_pvo2_at_trial_120min": {
+    "vast": {
+      "mean": 7.301384451014252,
+      "min": 6.734403905808236,
+      "max": 7.945858678909779
+    },
+    "A": {
+      "mean": 7.301384450499355,
+      "min": 6.734403905330915,
+      "max": 7.945858683986621
+    },
+    "B": {
+      "mean": 0.0010980664290629605,
+      "min": -0.003491029127502543,
+      "max": 0.004350790051809383
+    }
+  },
+  "labels": {
+    "A_success": 4,
+    "B_success": 1,
+    "n_flip_A_to_B": 3,
+    "flipped_patients": [
+      "VV_1661",
+      "VV_4741",
+      "VV_0438"
+    ],
+    "weaning_success_equals_pao2ge70_A": 8,
+    "weaning_success_equals_pao2ge70_B": 8
+  },
+  "delta_vs_A_pao2_linear_fit": {
+    "slope": 0.0433514681291775,
+    "intercept": -8.295482448907249
+  },
+  "extrapolation_5000": {
+    "assumption": "constant downward shift of off-sweep PaO2 by |median delta| for every patient (equivalent to raising the 70 mmHg threshold); not simulated per patient",
+    "abs_median_delta_mmHg": 5.140626098025518,
+    "n_rows": 5000,
+    "n_success_v2": 4002,
+    "n_flip_success_to_fail_at_median": 955,
+    "frac_of_all_rows": 0.191,
+    "success_rate_v2": 0.8004,
+    "success_rate_after_shift": 0.6094,
+    "n_flip_at_min_abs_delta": 814,
+    "n_flip_at_max_abs_delta": 1098,
+    "range_abs_delta_mmHg": [
+      4.327202235979755,
+      6.058605043157982
+    ],
+    "weaning_success_equals_pao2ge70_in_v2": 5000
+  }
+}

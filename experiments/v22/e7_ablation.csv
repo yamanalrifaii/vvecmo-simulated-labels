@@ -1,0 +1,5 @@
+ards_descriptor,rho,demographics_only,plus_trial_response,delta
+included,0.0,0.969,1.0,0.031
+included,0.04,0.902,0.926,0.024
+excluded,0.0,0.868,1.0,0.131
+excluded,0.04,0.812,0.926,0.114

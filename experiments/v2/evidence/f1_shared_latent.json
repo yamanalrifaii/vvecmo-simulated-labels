@@ -1,0 +1,721 @@
+{
+ "code": {
+  "generate_patient_profile_range": [
+   424,
+   533
+  ],
+  "recovery_score_lines": [
+   475,
+   476,
+   477,
+   478,
+   479,
+   481
+  ],
+  "recovery_rate_assign_lines": [
+   485,
+   487,
+   489,
+   510,
+   512
+  ],
+  "calculate_recovery_per_step_range": [
+   1387,
+   1418
+  ],
+  "base_rates_lines": [
+   1406,
+   1407,
+   1408
+  ],
+  "rate_noise_line": [
+   1414
+  ],
+  "recovery_per_step_call": [
+   1821
+  ],
+  "step_count_increment_lines": [
+   1875,
+   1905,
+   1963,
+   2029
+  ],
+  "severity_update_lines": [
+   1846,
+   1847,
+   1906,
+   1907,
+   1964,
+   1965,
+   2030,
+   2031,
+   2084,
+   2085
+  ],
+  "phase_markers": {
+   "flow_loop": [
+    1843
+   ],
+   "sweep_loop": [
+    1903
+   ],
+   "fdo2_loop": [
+    1961
+   ],
+   "trial_loop": [
+    2024
+   ],
+   "final": [
+    2084
+   ]
+  },
+  "flatten_recovery_rate_line": [
+   2237
+  ],
+  "severity_update_by_phase": {
+   "flow_loop": [
+    1846,
+    1847
+   ],
+   "sweep_loop": [
+    1906,
+    1907
+   ],
+   "fdo2_loop": [
+    1964,
+    1965
+   ],
+   "trial_loop": [
+    2030,
+    2031
+   ],
+   "final": [
+    2084,
+    2085
+   ]
+  },
+  "snippets": {
+   "475": "recovery_score = 0",
+   "476": "recovery_score += (80 - age) / 50  # Younger = higher score",
+   "477": "recovery_score += {'mild': 0.3, 'moderate': 0.15, 'severe': 0}[ards_severity]",
+   "478": "recovery_score += (30 - days_on_ecmo) / 30 * 0.3  # Shorter duration = higher",
+   "479": "recovery_score += {'trauma': 0.2, 'pneumonia': 0.1, 'covid': 0.05,",
+   "481": "recovery_score += random.gauss(0, 0.15)  # Add stochasticity",
+   "485": "recovery_rate = 'fast'",
+   "487": "recovery_rate = 'medium'",
+   "489": "recovery_rate = 'slow'",
+   "510": "recovery_rate = 'medium'",
+   "512": "recovery_rate = 'slow'",
+   "1406": "'fast': 0.10,    # ~0.40 total reduction \u2192 severe 0.55 \u2192 0.15 (should pass)",
+   "1407": "'medium': 0.05,  # ~0.20 total reduction \u2192 severe 0.55 \u2192 0.35 (borderline)",
+   "1408": "'slow': 0.015,   # ~0.06 total reduction \u2192 severe 0.55 \u2192 0.49 (likely fail)",
+   "1414": "rate = base_rate + random.gauss(0, base_rate * 0.2)",
+   "1821": "recovery_per_step = calculate_recovery_per_step(profile, total_protocol_steps)",
+   "1846": "new_ards_left = max(0.05, profile.initial_ards_severity_left - recovery_per_step * step_count)",
+   "1847": "new_ards_right = max(0.05, profile.initial_ards_severity_right - recovery_per_step * step_count)",
+   "1875": "step_count += 1",
+   "1905": "step_count += 1",
+   "1906": "new_ards_left = max(0.05, profile.initial_ards_severity_left - recovery_per_step * step_count)",
+   "1907": "new_ards_right = max(0.05, profile.initial_ards_severity_right - recovery_per_step * step_count)",
+   "1963": "step_count += 1",
+   "1964": "new_ards_left = max(0.05, profile.initial_ards_severity_left - recovery_per_step * step_count)",
+   "1965": "new_ards_right = max(0.05, profile.initial_ards_severity_right - recovery_per_step * step_count)",
+   "2029": "step_count += 0.5  # Slower recovery counting during trial",
+   "2030": "new_ards_left = max(0.05, profile.initial_ards_severity_left - recovery_per_step * step_count)",
+   "2031": "new_ards_right = max(0.05, profile.initial_ards_severity_right - recovery_per_step * step_count)",
+   "2084": "final_ards_left = max(0.05, profile.initial_ards_severity_left - recovery_per_step * step_count)",
+   "2085": "final_ards_right = max(0.05, profile.initial_ards_severity_right - recovery_per_step * step_count)"
+  }
+ },
+ "cohort": {
+  "n_total": 5000,
+  "n": 3957,
+  "success_rate": 0.9095274197624463,
+  "excluded_flow_stage": 45,
+  "excluded_sweep_stage": 998,
+  "n_not_reaching_sg75": 45,
+  "n_bad_flow": 45,
+  "n_reach_sg75": 4955,
+  "all_success_rate": 0.7198
+ },
+ "direction_sweep_bf2_to_sg75": {
+  "cohort": {
+   "spo2": {
+    "n": 3957,
+    "frac_rise": 1.0,
+    "frac_fall": 0.0,
+    "frac_zero": 0.0,
+    "median": 1.2743094017129835,
+    "mean": 1.424624642310106
+   },
+   "paco2": {
+    "n": 3957,
+    "frac_rise": 0.006317917614354309,
+    "frac_fall": 0.9936820823856457,
+    "frac_zero": 0.0,
+    "median": -9.307393119346699,
+    "mean": -12.164065686436773
+   },
+   "ph": {
+    "n": 3957,
+    "frac_rise": 0.9936820823856457,
+    "frac_fall": 0.006317917614354309,
+    "frac_zero": 0.0,
+    "median": 0.06692773540400498,
+    "mean": 0.07807841259429467
+   },
+   "map": {
+    "n": 3957,
+    "frac_rise": 0.5003790750568613,
+    "frac_fall": 0.49962092494313876,
+    "frac_zero": 0.0,
+    "median": 0.0003900296530758851,
+    "mean": -0.17279017299473678
+   },
+   "hr": {
+    "n": 3957,
+    "frac_rise": 0.09502148091988881,
+    "frac_fall": 0.9049785190801112,
+    "frac_zero": 0.0,
+    "median": -2.239289390643009,
+    "mean": -12.030911781203091
+   },
+   "rr": {
+    "n": 3957,
+    "frac_rise": 0.0,
+    "frac_fall": 1.0,
+    "frac_zero": 0.0,
+    "median": -2.4172661870503553,
+    "mean": -5.106716060391498
+   }
+  },
+  "all_reaching_sg75": {
+   "spo2": {
+    "n": 4955,
+    "frac_rise": 1.0,
+    "frac_fall": 0.0,
+    "frac_zero": 0.0,
+    "median": 1.3287617073717968,
+    "mean": 1.7498996148706774
+   },
+   "paco2": {
+    "n": 4955,
+    "frac_rise": 0.005045408678102927,
+    "frac_fall": 0.9949545913218971,
+    "frac_zero": 0.0,
+    "median": -11.208930507168922,
+    "mean": -19.009012029358324
+   },
+   "ph": {
+    "n": 4955,
+    "frac_rise": 0.9949545913218971,
+    "frac_fall": 0.005045408678102927,
+    "frac_zero": 0.0,
+    "median": 0.07868594436341247,
+    "mean": 0.09985633225819554
+   },
+   "map": {
+    "n": 4955,
+    "frac_rise": 0.5150353178607467,
+    "frac_fall": 0.48496468213925326,
+    "frac_zero": 0.0,
+    "median": 0.004754536217788541,
+    "mean": -0.13630323029706296
+   },
+   "hr": {
+    "n": 4955,
+    "frac_rise": 0.07588294651866802,
+    "frac_fall": 0.7769929364278506,
+    "frac_zero": 0.14712411705348133,
+    "median": -1.3916889247920778,
+    "mean": -11.326345601115912
+   },
+   "rr": {
+    "n": 4955,
+    "frac_rise": 0.0,
+    "frac_fall": 1.0,
+    "frac_zero": 0.0,
+    "median": -2.7649769585253274,
+    "mean": -10.95843855777762
+   }
+  }
+ },
+ "direction_flow_bf5_to_bf2": {
+  "cohort": {
+   "spo2": {
+    "n": 3957,
+    "frac_rise": 0.9936820823856457,
+    "frac_fall": 0.006317917614354309,
+    "frac_zero": 0.0,
+    "median": 1.6810746365787708,
+    "mean": 1.7049605278980493
+   },
+   "paco2": {
+    "n": 3957,
+    "frac_rise": 0.0,
+    "frac_fall": 1.0,
+    "frac_zero": 0.0,
+    "median": -61.32070378883304,
+    "mean": -60.57992472717962
+   },
+   "ph": {
+    "n": 3957,
+    "frac_rise": 1.0,
+    "frac_fall": 0.0,
+    "frac_zero": 0.0,
+    "median": 0.2655080825848186,
+    "mean": 0.2559449589574849
+   },
+   "map": {
+    "n": 3957,
+    "frac_rise": 0.16679302501895377,
+    "frac_fall": 0.8332069749810462,
+    "frac_zero": 0.0,
+    "median": -0.3499057299943047,
+    "mean": -0.3915718721211838
+   },
+   "hr": {
+    "n": 3957,
+    "frac_rise": 0.0,
+    "frac_fall": 0.8145059388425575,
+    "frac_zero": 0.18549406115744252,
+    "median": -46.774363721175405,
+    "mean": -45.935593472668124
+   },
+   "rr": {
+    "n": 3957,
+    "frac_rise": 0.0,
+    "frac_fall": 1.0,
+    "frac_zero": 0.0,
+    "median": -36.377952755905476,
+    "mean": -35.25662544508037
+   }
+  },
+  "all_with_bf2": {
+   "spo2": {
+    "n": 4965,
+    "frac_rise": 0.9879154078549849,
+    "frac_fall": 0.012084592145015106,
+    "frac_zero": 0.0,
+    "median": 1.5297153405707746,
+    "mean": 1.5217720261411314
+   },
+   "paco2": {
+    "n": 4965,
+    "frac_rise": 0.0,
+    "frac_fall": 1.0,
+    "frac_zero": 0.0,
+    "median": -49.33662991323191,
+    "mean": -53.50270382052863
+   },
+   "ph": {
+    "n": 4965,
+    "frac_rise": 1.0,
+    "frac_fall": 0.0,
+    "frac_zero": 0.0,
+    "median": 0.23416651010184708,
+    "mean": 0.2190367310507158
+   },
+   "map": {
+    "n": 4965,
+    "frac_rise": 0.23605236656596174,
+    "frac_fall": 0.7639476334340383,
+    "frac_zero": 0.0,
+    "median": -0.2633418221969208,
+    "mean": -0.38825021919485403
+   },
+   "hr": {
+    "n": 4965,
+    "frac_rise": 0.0,
+    "frac_fall": 0.6511581067472306,
+    "frac_zero": 0.3488418932527694,
+    "median": -38.67532947855025,
+    "mean": -36.92525572768147
+   },
+   "rr": {
+    "n": 4965,
+    "frac_rise": 0.0,
+    "frac_fall": 0.9415911379657603,
+    "frac_zero": 0.05840886203423968,
+    "median": -26.0196179659266,
+    "mean": -29.465349336464747
+   }
+  }
+ },
+ "ards_mean_by_step_cohort": {
+  "bf_5_0L": 0.41336669193833714,
+  "bf_4_5L": 0.3457620239528369,
+  "bf_4_0L": 0.28021130201227484,
+  "bf_3_5L": 0.22192820826496917,
+  "bf_3_0L": 0.17553838112924788,
+  "bf_2_5L": 0.14273218894497652,
+  "bf_2_0L": 0.11916607188130213,
+  "sg_75pct": 0.08729358911376747
+ },
+ "ards_drop_bf5_to_sg75_by_recovery_rate": {
+  "0": {
+   "n": 451,
+   "mean": 0.12367018002902083,
+   "median": 0.12372968862941308,
+   "success_rate": 0.30598669623059865
+  },
+  "1": {
+   "n": 1824,
+   "mean": 0.3422718621596034,
+   "median": 0.34516596347054,
+   "success_rate": 0.9835526315789473
+  },
+  "2": {
+   "n": 1682,
+   "mean": 0.3627777289563717,
+   "median": 0.37,
+   "success_rate": 0.9910820451843044
+  }
+ },
+ "ards_drop_bf5_to_sg75_corr_recovery_rate": 0.521906723139355,
+ "latent_from_deltas": {
+  "cv5_r2_shuffled_mean": 0.509920624462203,
+  "cv5_r2_shuffled_sd": 0.028458076161605016,
+  "cv5_r2_unshuffled_mean": 0.5104481732814781,
+  "pearson_r": {
+   "d_spo2": -0.6582292533530294,
+   "d_paco2": 0.556125385313852,
+   "d_ph": -0.5573098037671596,
+   "d_map": 0.1675098832858643,
+   "d_hr": 0.6694647812751836,
+   "d_rr": 0.4587405485238667
+  },
+  "max_abs_r": 0.6694647812751836,
+  "max_abs_r_channel": "d_hr",
+  "corr_label_recovery_rate": 0.5423056121776438
+ },
+ "baseline_screen": {
+  "n": 5000,
+  "success_rate": 0.7198,
+  "ranked": [
+   {
+    "feature": "has_pulmonary_fibrosis",
+    "auc": 0.7664797640870581,
+    "raw_auc": 0.23352023591294194,
+    "n": 5000,
+    "n_unique": 2
+   },
+   {
+    "feature": "age",
+    "auc": 0.6730973926257175,
+    "raw_auc": 0.3269026073742825,
+    "n": 5000,
+    "n_unique": 51
+   },
+   {
+    "feature": "baseline_map",
+    "auc": 0.6178188326164834,
+    "raw_auc": 0.3821811673835166,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_pulse_pressure",
+    "auc": 0.6169832844756822,
+    "raw_auc": 0.6169832844756822,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "ards_severity",
+    "auc": 0.6168884845679434,
+    "raw_auc": 0.38311151543205657,
+    "n": 5000,
+    "n_unique": 3
+   },
+   {
+    "feature": "baseline_spo2",
+    "auc": 0.616497187040813,
+    "raw_auc": 0.616497187040813,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_pao2",
+    "auc": 0.6155416515690872,
+    "raw_auc": 0.6155416515690872,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_pf_ratio",
+    "auc": 0.6155416515690872,
+    "raw_auc": 0.6155416515690872,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_hr",
+    "auc": 0.6150912528442452,
+    "raw_auc": 0.38490874715575485,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_pvo2",
+    "auc": 0.6119384617703505,
+    "raw_auc": 0.6119384617703505,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_svo2",
+    "auc": 0.6116219332081102,
+    "raw_auc": 0.6116219332081102,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "pf_ratio_baseline",
+    "auc": 0.6097812680538789,
+    "raw_auc": 0.6097812680538789,
+    "n": 5000,
+    "n_unique": 1788
+   },
+   {
+    "feature": "baseline_shunt_fraction",
+    "auc": 0.6089003032208764,
+    "raw_auc": 0.39109969677912354,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_cvp",
+    "auc": 0.6084209488756791,
+    "raw_auc": 0.6084209488756791,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "lung_compliance",
+    "auc": 0.6031310941912448,
+    "raw_auc": 0.6031310941912448,
+    "n": 5000,
+    "n_unique": 357
+   },
+   {
+    "feature": "baseline_pcwp",
+    "auc": 0.599949843312412,
+    "raw_auc": 0.599949843312412,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_ph",
+    "auc": 0.5998457220748328,
+    "raw_auc": 0.5998457220748328,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_paco2",
+    "auc": 0.5998360040926588,
+    "raw_auc": 0.4001639959073412,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_cvo2",
+    "auc": 0.598096683609671,
+    "raw_auc": 0.598096683609671,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_rr",
+    "auc": 0.5768071629065017,
+    "raw_auc": 0.42319283709349836,
+    "n": 5000,
+    "n_unique": 100
+   },
+   {
+    "feature": "baseline_hemoglobin",
+    "auc": 0.5731367405372141,
+    "raw_auc": 0.42686325946278597,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_cardiac_index",
+    "auc": 0.5658062087593131,
+    "raw_auc": 0.4341937912406869,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_cao2",
+    "auc": 0.5565610361669582,
+    "raw_auc": 0.5565610361669582,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "days_on_ecmo",
+    "auc": 0.5457346090465688,
+    "raw_auc": 0.4542653909534312,
+    "n": 5000,
+    "n_unique": 26
+   },
+   {
+    "feature": "baseline_creatinine",
+    "auc": 0.5384566337028744,
+    "raw_auc": 0.5384566337028744,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "baseline_lactate",
+    "auc": 0.5359912411231686,
+    "raw_auc": 0.46400875887683135,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "bsa",
+    "auc": 0.5208345604764906,
+    "raw_auc": 0.4791654395235095,
+    "n": 5000,
+    "n_unique": 103
+   },
+   {
+    "feature": "height",
+    "auc": 0.5197379159370743,
+    "raw_auc": 0.4802620840629257,
+    "n": 5000,
+    "n_unique": 470
+   },
+   {
+    "feature": "weight",
+    "auc": 0.5169019509146704,
+    "raw_auc": 0.48309804908532966,
+    "n": 5000,
+    "n_unique": 637
+   },
+   {
+    "feature": "sex",
+    "auc": 0.5142313899153921,
+    "raw_auc": 0.4857686100846079,
+    "n": 5000,
+    "n_unique": 2
+   },
+   {
+    "feature": "baseline_av_o2_diff",
+    "auc": 0.5104343362885915,
+    "raw_auc": 0.5104343362885915,
+    "n": 5000,
+    "n_unique": 4715
+   },
+   {
+    "feature": "etiology",
+    "auc": 0.5048060380004835,
+    "raw_auc": 0.5048060380004835,
+    "n": 5000,
+    "n_unique": 5
+   },
+   {
+    "feature": "has_copd",
+    "auc": 0.5021819844873239,
+    "raw_auc": 0.5021819844873239,
+    "n": 5000,
+    "n_unique": 2
+   }
+  ],
+  "n_ge_090": 0,
+  "n_ge_090_baseline_only": 0,
+  "old_paper_named": {
+   "baseline_shunt_fraction": 0.6089003032208764,
+   "baseline_rr": 0.5768071629065017,
+   "baseline_map": 0.6178188326164834,
+   "baseline_hr": 0.6150912528442452
+  },
+  "nan_counts": {},
+  "snapshot_model": {
+   "n_features": 33,
+   "n_baseline": 21,
+   "n_profile": 12,
+   "fold_aucs": [
+    0.9432287825617826,
+    0.9311210317460317,
+    0.9417361111111112,
+    0.9266021825396826,
+    0.9156150793650794
+   ],
+   "mean": 0.9316606374647375,
+   "sd": 0.010185050078178663,
+   "sd_ddof1": 0.011387232164523519,
+   "imputation": "median (only if NaN present)"
+  }
+ },
+ "demographics_only_rho0": {
+  "n_features": 8,
+  "fold_mean": 0.8859708947485458,
+  "fold_sd": 0.01736075204791106,
+  "pooled_oof_auc": 0.8847297744097136,
+  "fold_aucs": [
+   0.9141396604938271,
+   0.8616126543209875,
+   0.8862617833410601,
+   0.8764475743348983,
+   0.8913928012519561
+  ]
+ },
+ "trial_response_rho0": {
+  "n_features": 26,
+  "fold_mean": 0.9992502746846469,
+  "fold_sd": 0.00030984525224906056,
+  "pooled_oof_auc": 0.9992013610236239,
+  "fold_aucs": [
+   0.9994405864197531,
+   0.9994212962962963,
+   0.9991500540874672,
+   0.998689358372457,
+   0.9995500782472614
+  ]
+ },
+ "trial_response_rho004_cv": {
+  "n_features": 26,
+  "fold_mean": 0.8598757889351513,
+  "fold_sd": 0.010726188082941877,
+  "pooled_oof_auc": 0.8596147267033343,
+  "fold_aucs": [
+   0.8544240895943039,
+   0.8605423850574714,
+   0.8610761390887289,
+   0.8780575539568346,
+   0.8452787769784174
+  ]
+ },
+ "demographics_only_rho004_cv": {
+  "n_features": 8,
+  "fold_mean": 0.778027699330049,
+  "fold_sd": 0.028562688608798875,
+  "pooled_oof_auc": 0.7752847562974146,
+  "fold_aucs": [
+   0.800830675665653,
+   0.7748144157088123,
+   0.7785071942446044,
+   0.8089028776978419,
+   0.7270833333333334
+  ]
+ },
+ "headline_rho004": {
+  "n_features": 26,
+  "n_flipped_total": 141,
+  "n_test": 792,
+  "n_flipped_test": 30,
+  "auc": 0.854211566091954,
+  "brier": 0.041293003183387085,
+  "accuracy": 0.9583333333333334,
+  "TN": 65,
+  "FP": 31,
+  "FN": 2,
+  "TP": 694,
+  "accuracy_vs_clean": 0.9936868686868687,
+  "auc_vs_clean": 0.9989390432098766
+ }
+}

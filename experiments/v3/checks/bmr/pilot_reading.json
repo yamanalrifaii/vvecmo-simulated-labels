@@ -1,0 +1,86 @@
+{
+ "patients": {
+  "shared": 198,
+  "only_in_test": [
+   46
+  ],
+  "only_in_comparator": [
+   82
+  ]
+ },
+ "test": {
+  "n": 198,
+  "success": 0.9595959595959596,
+  "failures": 8,
+  "first_criteria": {
+   "RR > 28": 8
+  },
+  "auc_bmi": 0.6322368421052631,
+  "auc_weight_over_pbw": 0.5348684210526315,
+  "auc_severity_grid": 0.7125,
+  "auc_pbw": 0.6638157894736842,
+  "bmi_median_by_label": {
+   "0": 25.87984197831993,
+   "1": 24.55048263606362
+  }
+ },
+ "comparator": {
+  "n": 198,
+  "success": 0.7272727272727273,
+  "failures": 54,
+  "first_criteria": {
+   "RR > 28": 54
+  },
+  "auc_bmi": 0.9014917695473251,
+  "auc_weight_over_pbw": 0.8541666666666666,
+  "auc_severity_grid": 0.7364326131687242,
+  "auc_pbw": 0.5657793209876544,
+  "bmi_median_by_label": {
+   "0": 27.74877627510412,
+   "1": 23.549690644478908
+  }
+ },
+ "test_all_rows": {
+  "n": 199,
+  "success": 0.9597989949748744,
+  "failures": 8,
+  "first_criteria": {
+   "RR > 28": 8
+  },
+  "auc_bmi": 0.6308900523560209,
+  "auc_weight_over_pbw": 0.5320680628272251,
+  "auc_severity_grid": 0.7104057591623036,
+  "auc_pbw": 0.6655759162303665,
+  "bmi_median_by_label": {
+   "0": 25.87984197831993,
+   "1": 24.563128408092354
+  }
+ },
+ "actuation": {
+  "bmr_readback_ratio": {
+   "min": 1.0,
+   "max": 1.0
+  },
+  "vt_ratio": {
+   "min": 0.9920090021239824,
+   "median": 1.013586152383754,
+   "max": 1.0513611480728864
+  },
+  "bmr_set_over_actual": {
+   "min": 0.8255848114281518,
+   "max": 1.1747277528463558
+  }
+ },
+ "labels_vs_comparator": {
+  "changed": 48,
+  "fail_to_wean": 47,
+  "wean_to_fail": 1
+ },
+ "switched_fail_to_wean": {
+  "n": 47,
+  "weight_over_pbw_median": 1.2486039119104213,
+  "others_weight_over_pbw_median": 1.0615683392819655,
+  "share_in_heaviest_two_quintiles": 0.851063829787234
+ },
+ "reading": "fewer than 30 failures (8): AUC not read (rules M1-M3 not applied)"
+}
