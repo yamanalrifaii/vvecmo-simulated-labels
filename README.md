@@ -1,7 +1,7 @@
 # Hidden defects and engine-version effects in simulator-generated labels
 
 Code and data for *Hidden defects and engine-version effects in simulator-generated labels for machine learning: a case
-study in VV-ECMO weaning prediction* (El Rifai, Turky, Amira). All data are simulated with the Pulse Physiology Engine.
+study in VV-ECMO weaning prediction*. All data are simulated with the Pulse Physiology Engine.
 
 ## Setup
 
